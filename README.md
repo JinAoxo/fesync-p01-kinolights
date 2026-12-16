@@ -37,16 +37,5 @@ ottpick
 ┣  index.html        //메인 페이지
 ┗  README.md
 
-# 규칙 
-1. 브랜치 이름 규칙
-- 완성본 : 'main' or 'master'
-- 이름 규칙 : '태그/작업 내용'
-  기능제작     feat/작업 내용
-  디버깅      fix/작업 내용
-  코드 정리    style/작업 내용
-  문서 수정    docs/작업 내용
-  이미지 추가  chore/작업 내용
-
-2. 커밋 메시지 규칙
-- "feat: 구현 기능"(브랜치랑 같은 태그)
-3. 
+# 규칙
+협업 규칙은 [CONTRIBUTING.md](./CONTRIBUTING.md)에서 확인
