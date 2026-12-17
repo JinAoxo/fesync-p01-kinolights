@@ -1,0 +1,36 @@
+@charset "utf-8";
+
+/*
+ * Breakpoints
+ * 🟡 미확정
+ *
+ * xs: 0px
+ * sm: 576px
+ * md: 768px
+ * lg: 992px
+ * xl: 1200px
+ *
+ * Mobile First
+ */
+
+/* XS: Extra Small — 기본 스타일 적용 */
+
+/* SM: Small */
+@media (min-width: 576px) {
+	/* 공통 반응형 스타일 */
+}
+
+/* MD: Medium */
+@media (min-width: 768px) {
+	/* 공통 반응형 스타일 */
+}
+
+/* LG: Large */
+@media (min-width: 992px) {
+	/* 공통 반응형 스타일 */
+}
+
+/* XL: Extra Large */
+@media (min-width: 1200px) {
+	/* 공통 반응형 스타일 */
+}

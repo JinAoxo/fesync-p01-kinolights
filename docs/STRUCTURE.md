@@ -6,66 +6,49 @@ FE::SYNC 1차 프로젝트의 디렉토리 구성 및 파일 관리 기준입니
 
 ```text
 fesync-p01-kinolights/
-├── .vscode/                 # 개인 개발 환경 (Git 제외)
-│   └── settings.json
-├── assets/                  # 전체 공통 리소스
-│   ├── css/
-│   │   ├── style.css        # 전체 공통 CSS 연결
+├── .vscode/                     # 개인 개발 환경 (Git 제외)
+├── assets/                      # 전체 공통 리소스
+│   ├── css/                     # 공통 스타일 관리
 │   │   ├── reset.css
-│   │   └── common.css
+│   │   ├── common.css
+│   │   ├── user/                # 사용자 공통 CSS
+│   │   │   ├── style.css
+│   │   │   ├── variables.css
+│   │   │   ├── common.css
+│   │   │   └── components.css
+│   │   └── admin/               # 관리자 공통 CSS
+│   │       ├── style.css
+│   │       ├── variables.css
+│   │       ├── common.css
+│   │       └── components.css
 │   ├── images/
-│   │   ├── common/          # 전체 공통 이미지
-│   │   ├── user/            # 사용자 전용 이미지
-│   │   └── admin/           # 관리자 전용 이미지
-│   └── fonts/
-├── user/                    # 사용자 화면
-│   ├── _include/            # 공통 HTML 원본
-│   │   ├── header.html
-│   │   └── footer.html
-│   ├── css/
-│   │   ├── style.css
-│   │   ├── variables.css
-│   │   ├── common.css
-│   │   ├── components.css
-│   │   ├── main.css
-│   │   ├── ranking.css
-│   │   ├── explore.css
-│   │   ├── detail.css
-│   │   └── collection.css
-│   ├── pages/
-│   │   ├── ranking.html
-│   │   ├── explore.html
-│   │   ├── detail.html
-│   │   └── collection.html
-│   └── index.html
-├── admin/                   # 관리자 화면
-│   ├── _include/            # 공통 HTML 원본
-│   │   ├── header.html
-│   │   └── sidebar.html
-│   ├── css/
-│   │   ├── style.css
-│   │   ├── variables.css
-│   │   ├── common.css
-│   │   ├── components.css
-│   │   ├── dashboard.css
-│   │   └── contents.css
-│   ├── pages/
-│   │   ├── contents.html
-│   │   └── contents-form.html
-│   └── index.html
-├── templates/               # 전체 페이지 작업용 HTML 템플릿
-│   ├── user.html
-│   └── admin.html
+│   │   ├── common/
+│   │   ├── user/
+│   │   └── admin/
+│   └── fonts/                   # 웹폰트 사용시 미사용 예정
+├── user/
+│   ├── _include/                # 사용자 공통 HTML 원본
+│   ├── css/                     # 사용자 페이지별 CSS
+│   ├── pages/                   # 사용자 서브 페이지
+│   ├── index.html               # 사용자 메인
+│   └── templates.html           # 페이지 작업용 HTML 예시 템플릿
+├── admin/
+│   ├── _include/                # 관리자 공통 HTML 원본
+│   ├── css/                     # 관리자 페이지별 CSS
+│   ├── pages/                   # 관리자 서브 페이지
+│   ├── index.html               # 관리자 대시보드
+│   └── templates.html           # 페이지 작업용 HTML 예시 템플릿
 ├── docs/
 │   ├── SETUP.md
 │   ├── STRUCTURE.md
+│   ├── CONTRIBUTING.md          # Git 및 협업 규칙
 │   ├── CONVENTION.md
 │   └── DESIGN.md
 ├── .gitignore
 ├── CONTRIBUTING.md
 ├── README.md
-├── index.html               # 프로젝트 진입 페이지
-└── style-guide.html         # 공통 UI 확인 페이지
+├── index.html                   # 프로젝트 진입 페이지
+└── style-guide.html             # 공통 UI 확인 페이지
 ```
 
 > 세부 페이지명 및 공통 HTML 구성은 사이트맵과 레이아웃 확정 후 조정합니다. 문서 위치는 제안 구조이며 기존 문서는 팀 협의 후 이동합니다.

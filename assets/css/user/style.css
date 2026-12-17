@@ -1,0 +1,13 @@
+@charset "utf-8";
+
+/* 전체 공통 스타일 */
+@import url("../style.css");
+
+/* 영역별 공통 스타일 */
+@import url("variables.css");
+@import url("common.css");
+@import url("components.css");
+
+/* 레이아웃 */
+@import url("layout/header.css");
+@import url("layout/footer.css");

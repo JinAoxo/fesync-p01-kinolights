@@ -1,0 +1,94 @@
+@charset "utf-8";
+
+/* Header */
+#header {
+	position: sticky;
+	top: 0;
+	z-index: 10;
+	height: var(--layout-header-height);
+
+	background-color: var(--color-surface);
+	border-bottom: 1px solid var(--color-border);
+}
+
+#header .container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--spacing-24);
+	height: 100%;
+}
+
+#header h1 {
+	flex-shrink: 0;
+	font-size: 0;
+	line-height: 0;
+}
+
+#header h1 img {
+	display: block;
+	width: auto;
+	height: 24px;
+}
+
+#header .gnb {
+	flex: 1;
+	min-width: 0;
+}
+
+#header .gnb ul {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--spacing-4);
+}
+
+#header .gnb a {
+	display: block;
+	padding: var(--spacing-8) var(--spacing-12);
+
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-semibold);
+	line-height: var(--line-height-base);
+	white-space: nowrap;
+}
+
+#header .gnb a[aria-current="page"] {
+	color: var(--color-primary);
+}
+
+#header .group-btn {
+	display: flex;
+	align-items: center;
+	flex-shrink: 0;
+	gap: var(--spacing-8);
+}
+
+#header .btn-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	height: 36px;
+	padding: 0 var(--spacing-12);
+
+	border: 1px solid var(--color-border);
+	border-radius: 999px;
+	background-color: transparent;
+
+	font-size: var(--font-size-small);
+	line-height: 1;
+	color: var(--color-text);
+	cursor: pointer;
+}
+
+#header .btn-add {
+	width: 36px;
+	padding: 0;
+
+	border-color: var(--color-primary);
+	border-radius: 50%;
+	background-color: var(--color-primary);
+
+	font-size: 22px;
+	color: #ffffff;
+}

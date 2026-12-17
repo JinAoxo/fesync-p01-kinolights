@@ -1,0 +1,67 @@
+@charset "utf-8";
+
+/* User Design Variables */
+/* 🟡 미확정: DESIGN.md 제안값 기준 */
+:root {
+	/* Color */
+	--color-primary: #0ca678;
+	--color-danger: #f03e3e;
+	--color-bg: #101010;
+	--color-surface: #1c1c1c;
+	--color-text: #f5f5f5;
+	--color-border: #383838;
+
+	/* Typography */
+	--font-family-base: "Pretendard Variable", sans-serif;
+	--font-size-page-title: 28px;
+	--font-size-section-title: 22px;
+	--font-size-sub-title: 18px;
+	--font-size-base: 16px;
+	--font-size-small: 14px;
+	--font-size-caption: 12px;
+	--font-weight-regular: 400;
+	--font-weight-semibold: 600;
+	--font-weight-bold: 700;
+	--line-height-title: 1.4;
+	--line-height-base: 1.5;
+	--line-height-caption: 1.4;
+
+	/* Layout */
+	--layout-min-width: 320px;
+	--layout-body-max-width: 1920px;
+	--layout-max-width: 1240px;
+	--layout-header-height: 64px;
+	--layout-footer-height: 160px;
+	--layout-padding-x: 16px;
+	--layout-padding-y: 32px;
+	--layout-section-gap: 40px;
+
+	/* Spacing */
+	--spacing-4: 4px;
+	--spacing-8: 8px;
+	--spacing-12: 12px;
+	--spacing-16: 16px;
+	--spacing-24: 24px;
+	--spacing-32: 32px;
+	--spacing-40: 40px;
+	--spacing-48: 48px;
+
+	/* Border Radius */
+	--radius-button: 4px;
+	--radius-card: 8px;
+	--radius-input: 4px;
+
+	/* Image Ratio */
+	--ratio-poster: 2 / 3;
+	--ratio-thumbnail: 16 / 9;
+
+	/* Icon */
+	--icon-size-base: 24px;
+	--icon-size-small: 16px;
+
+	/* Transition */
+	--transition-fast: 0.2s;
+	--transition-base: 0.3s;
+
+	/* 🟡 미확정: 반응형 분기점, 버튼 및 입력폼 높이, 배너 비율 */
+}

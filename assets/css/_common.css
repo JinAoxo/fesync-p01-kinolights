@@ -1,0 +1,79 @@
+@charset "utf-8";
+
+/* Default */
+body {
+	min-width: var(--layout-min-width, 320px);
+
+	background-color: var(--color-bg);
+
+	font-family: var(--font-family-base);
+	font-size: var(--font-size-base);
+	line-height: var(--line-height-base);
+	letter-spacing: var(--letter-spacing-base, normal);
+	color: var(--color-text);
+	word-break: keep-all;
+	overflow-wrap: break-word;
+}
+
+img {
+	height: auto;
+}
+
+/* Accessibility */
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	border: 0;
+	white-space: nowrap;
+	clip-path: inset(50%);
+}
+
+/* Display */
+.hidden {
+	display: none;
+}
+
+/* Text Align */
+.text-left {
+	text-align: left;
+}
+
+.text-center {
+	text-align: center;
+}
+
+.text-right {
+	text-align: right;
+}
+
+/* Text Overflow */
+.ellipsis {
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.ellipsis-2 {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+
+.ellipsis-3 {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 3;
+}
+
+/* Clearfix */
+.clearfix::after {
+	display: block;
+	clear: both;
+	content: "";
+}

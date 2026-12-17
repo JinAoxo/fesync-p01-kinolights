@@ -1,0 +1,70 @@
+@charset "utf-8";
+
+/* 사용자 공통 레이아웃 */
+
+/* Layout */
+body {
+	max-width: var(--layout-max-width);
+	margin: 0 auto;
+}
+
+.wrap {
+	min-height: 100vh;
+}
+
+.container {
+	width: 100%;
+	max-width: calc(var(--layout-max-width) + var(--layout-padding-x) * 2);
+	margin: 0 auto;
+	padding: 0 var(--layout-padding-x);
+}
+
+/* Header */
+#header {
+	width: 100%;
+	min-height: var(--layout-header-height);
+}
+
+/* Main */
+#main {
+	width: 100%;
+	height: calc(100vh - var(--layout-header-height) - var(--layout-footer-height));
+	padding: var(--layout-padding-y) 0;
+}
+
+/* Section */
+.section + .section {
+	margin-top: var(--layout-section-gap);
+}
+
+/* Footer */
+#footer {
+	width: 100%;
+	height: 100%;
+	min-height: var(--layout-footer-height);
+}
+
+/* Responsive — 🟡 미확정 */
+
+/* XS ~ SM */
+@media (width < 768px) {
+	:root {
+		--layout-header-height: 56px;
+		--layout-padding-y: 24px;
+		--layout-section-gap: 32px;
+	}
+}
+
+/* MD: Medium */
+@media (min-width: 768px) {
+	:root {
+		--layout-padding-x: 24px;
+	}
+}
+
+/* XL: Extra Large */
+@media (min-width: 1200px) {
+	:root {
+		--layout-section-gap: 48px;
+	}
+}
