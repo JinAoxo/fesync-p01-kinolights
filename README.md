@@ -83,13 +83,13 @@ HTML/CSS 기반의 정적 화면 및 페이지 이동을 구현합니다. 실제
 
 ## 8. 관련 문서
 
-| 문서                                  | 주요 내용                         | 관리 그룹 |
-| ------------------------------------- | --------------------------------- | --------- |
-| [SETUP.md](./docs/SETUP.md)           | 개발 환경 및 공통 설정            | 팀 전체   |
-| [STRUCTURE.md](./docs/STRUCTURE.md)   | 디렉토리 구조 및 파일·리소스 관리 | B그룹     |
-| [CONTRIBUTING.md](./CONTRIBUTING.md)  | Git 협업 규칙 및 작업 절차        | B그룹     |
-| [CONVENTION.md](./docs/CONVENTION.md) | 코드 작성 및 네이밍 규칙          | A그룹     |
-| [DESIGN.md](./docs/DESIGN.md)         | 디자인 및 공통 UI 스타일 기준     | A그룹     |
+| 문서                                      | 주요 내용                         | 관리 그룹 |
+| ----------------------------------------- | --------------------------------- | --------- |
+| [SETUP.md](./docs/SETUP.md)               | 개발 환경 및 공통 설정            | 팀 전체   |
+| [STRUCTURE.md](./docs/STRUCTURE.md)       | 디렉토리 구조 및 파일·리소스 관리 | B그룹     |
+| [CONTRIBUTING.md](./docs/CONTRIBUTING.md) | Git 협업 규칙 및 작업 절차        | B그룹     |
+| [CONVENTION.md](./docs/CONVENTION.md)     | 코드 작성 및 네이밍 규칙          | A그룹     |
+| [DESIGN.md](./docs/DESIGN.md)             | 디자인 및 공통 UI 스타일 기준     | A그룹     |
 
 > 각 문서는 담당 그룹에서 관리하며, 공통 규칙 변경 시 팀원 간 협의 후 반영합니다.
 
