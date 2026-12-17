@@ -1,0 +1,29 @@
+# 운영체제 관련 파일 - macOS
+.DS_Store
+.AppleDouble
+._*
+
+# 운영체제 관련 파일 - Windows
+Thumbs.db
+[Dd]esktop.ini
+
+# 개인 개발 환경 설정
+.vscode/*
+*.code-workspace
+.idea/
+.history/
+
+# 임시 파일 및 로그 파일
+*.tmp
+*.log
+*.bak
+*.swp
+
+# 환경 변수 및 민감 정보
+.env
+.env.*
+!.env.example
+
+# 향후 Node.js 및 빌드 환경 사용 대비
+node_modules/
+dist/
