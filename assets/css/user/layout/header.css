@@ -82,7 +82,7 @@
 	margin-left: auto;
 }
 
-/* 이미지 추가 예정: 아이콘 적용 시 텍스트를 .sr-only 처리 후 아이콘으로 교체 */
+/* 이미지 추가 예정: + 버튼 아이콘 (검색·프로필은 아이콘 + .sr-only 텍스트로 적용됨) */
 #header .btn-icon {
 	display: inline-flex;
 	align-items: center;
@@ -98,6 +98,19 @@
 	line-height: 1;
 	color: var(--color-text);
 	cursor: pointer;
+}
+
+/* 검색·프로필 버튼: 아이콘만 있는 원형 버튼 */
+#header .btn-search,
+#header .btn-profile {
+	width: 36px;
+	padding: 0;
+}
+
+#header .btn-search img,
+#header .btn-profile img {
+	width: var(--icon-size-base);
+	height: var(--icon-size-base);
 }
 
 #header .btn-add {

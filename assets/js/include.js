@@ -40,6 +40,7 @@ document.addEventListener("DOMContentLoaded", function () {
 				doc.body.querySelectorAll("a[href]").forEach(function (anchor) {
 					if (anchor.getAttribute("href") === current) {
 						anchor.setAttribute("aria-current", "page");
+						anchor.classList.add("is-active");
 					}
 				});
 

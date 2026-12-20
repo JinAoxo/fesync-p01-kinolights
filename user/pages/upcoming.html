@@ -5,7 +5,7 @@
 <head>
 	<meta charset="UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<title>신작 및 예정작 | 키노라이츠</title>
+	<title>종료 예정작 - 예정작 &amp; 신작 | 키노라이츠</title>
 	<link rel="stylesheet" href="../../assets/css/user/style.css" />
 	<link rel="stylesheet" href="../css/upcoming.css" />
 </head>
@@ -16,7 +16,147 @@
 
 	<!-- Main -->
 	<main id="main">
-		<h2>신작 및 예정작</h2>
+		<!-- 페이지 제목 -->
+		<div class="area-title">
+			<h2 class="title-page">예정작 &amp; 신작</h2>
+			<p class="text-desc">OTT별 신작 정보와 최대 1개월 이내의 공개·종료 예정작을 한눈에 확인하세요.</p>
+		</div>
+
+		<!-- 탭 메뉴 (페이지 이동: 종료 예정작 upcoming.html / 공개 예정작 upcoming-open.html / 신작 upcoming-new.html) -->
+		<nav class="tab-menu" aria-label="예정작 &amp; 신작 분류">
+			<ul>
+				<li><a href="upcoming.html" class="btn-tab" aria-current="page">종료 예정작</a></li>
+				<li><a href="upcoming-open.html" class="btn-tab">공개 예정작</a></li>
+				<li><a href="upcoming-new.html" class="btn-tab">신작</a></li>
+			</ul>
+		</nav>
+
+		<!-- OTT 필터 (선택 동작은 추후 JS로 추가 예정) -->
+		<div class="group-filter" role="group" aria-label="OTT 선택">
+			<button type="button" class="btn-filter" aria-pressed="true">전체</button>
+			<!-- 구독 OTT: 로그인한 사용자가 구독 중인 OTT 로고를 겹쳐 표시 (목록은 추후 사용자 정보에 따라 변경 예정) -->
+			<button type="button" class="btn-filter btn-subscribe" aria-pressed="false"><span class="group-logo"><img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="20" height="20" /><img src="../../assets/images/common/platform/icon-platform-tving.svg" alt="" width="20" height="20" /><img src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" width="20" height="20" /><img src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="" width="20" height="20" /></span>구독 OTT</button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="20" height="20" />넷플릭스</button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-tving.svg" alt="" width="20" height="20" />티빙</button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-coupang-play.svg" alt="" width="20" height="20" />쿠팡플레이</button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" width="20" height="20" />디즈니+</button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="" width="20" height="20" />웨이브</button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-laftel.svg" alt="" width="20" height="20" />라프텔</button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-watcha.svg" alt="" width="20" height="20" />왓챠</button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-apple-tv.svg" alt="" width="20" height="20" />Apple TV</button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-amazon-video.svg" alt="" width="20" height="20" />아마존 프라임 비디오</button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-cinefox.svg" alt="" width="20" height="20" />씨네폭스</button>
+		</div>
+
+		<!-- 탭 콘텐츠: 종료 예정작 -->
+		<section class="tab-content upcoming-end">
+			<h3 class="sr-only">종료 예정작</h3>
+
+			<!-- 타임라인: 날짜별 작품 목록 -->
+			<ol class="list-timeline">
+				<li class="timeline-item">
+					<div class="timeline-date">
+						<h4 class="title-date"><time datetime="2026-12-20">12.20</time></h4>
+						<p class="text-status">오늘 종료</p>
+						<p class="text-count">4개 작품</p>
+					</div>
+					<ul class="list-poster">
+						<li>
+							<a href="detail.html" class="card-movie">
+								<!-- 이미지 추가 예정: 포스터 이미지 (img-poster-*.webp) -->
+								<span class="img-poster"></span>
+								<strong class="title-card ellipsis">작품 제목</strong>
+								<span class="text-platform"><img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="16" height="16" />넷플릭스</span>
+							</a>
+						</li>
+						<li>
+							<a href="detail.html" class="card-movie">
+								<!-- 이미지 추가 예정: 포스터 이미지 (img-poster-*.webp) -->
+								<span class="img-poster"></span>
+								<strong class="title-card ellipsis">작품 제목</strong>
+								<span class="text-platform"><img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="16" height="16" />넷플릭스</span>
+							</a>
+						</li>
+						<li>
+							<a href="detail.html" class="card-movie">
+								<!-- 이미지 추가 예정: 포스터 이미지 (img-poster-*.webp) -->
+								<span class="img-poster"></span>
+								<strong class="title-card ellipsis">작품 제목</strong>
+								<span class="text-platform"><img src="../../assets/images/common/platform/icon-platform-watcha.svg" alt="" width="16" height="16" />왓챠</span>
+							</a>
+						</li>
+						<li>
+							<a href="detail.html" class="card-movie">
+								<!-- 이미지 추가 예정: 포스터 이미지 (img-poster-*.webp) -->
+								<span class="img-poster"></span>
+								<strong class="title-card ellipsis">작품 제목</strong>
+								<span class="text-platform"><img src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="" width="16" height="16" />웨이브</span>
+							</a>
+						</li>
+					</ul>
+				</li>
+
+				<li class="timeline-item">
+					<div class="timeline-date">
+						<h4 class="title-date"><time datetime="2026-12-21">12.21</time></h4>
+						<p class="text-status">내일 종료</p>
+						<p class="text-count">3개 작품</p>
+					</div>
+					<ul class="list-poster">
+						<li>
+							<a href="detail.html" class="card-movie">
+								<!-- 이미지 추가 예정: 포스터 이미지 (img-poster-*.webp) -->
+								<span class="img-poster"></span>
+								<strong class="title-card ellipsis">작품 제목</strong>
+								<span class="text-platform"><img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="16" height="16" />넷플릭스</span>
+							</a>
+						</li>
+						<li>
+							<a href="detail.html" class="card-movie">
+								<!-- 이미지 추가 예정: 포스터 이미지 (img-poster-*.webp) -->
+								<span class="img-poster"></span>
+								<strong class="title-card ellipsis">작품 제목</strong>
+								<span class="text-platform"><img src="../../assets/images/common/platform/icon-platform-tving.svg" alt="" width="16" height="16" />티빙</span>
+							</a>
+						</li>
+						<li>
+							<a href="detail.html" class="card-movie">
+								<!-- 이미지 추가 예정: 포스터 이미지 (img-poster-*.webp) -->
+								<span class="img-poster"></span>
+								<strong class="title-card ellipsis">작품 제목</strong>
+								<span class="text-platform"><img src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" width="16" height="16" />디즈니+</span>
+							</a>
+						</li>
+					</ul>
+				</li>
+
+				<li class="timeline-item">
+					<div class="timeline-date">
+						<h4 class="title-date"><time datetime="2026-12-24">12.24</time></h4>
+						<p class="text-status">종료 예정</p>
+						<p class="text-count">2개 작품</p>
+					</div>
+					<ul class="list-poster">
+						<li>
+							<a href="detail.html" class="card-movie">
+								<!-- 이미지 추가 예정: 포스터 이미지 (img-poster-*.webp) -->
+								<span class="img-poster"></span>
+								<strong class="title-card ellipsis">작품 제목</strong>
+								<span class="text-platform"><img src="../../assets/images/common/platform/icon-platform-coupang-play.svg" alt="" width="16" height="16" />쿠팡플레이</span>
+							</a>
+						</li>
+						<li>
+							<a href="detail.html" class="card-movie">
+								<!-- 이미지 추가 예정: 포스터 이미지 (img-poster-*.webp) -->
+								<span class="img-poster"></span>
+								<strong class="title-card ellipsis">작품 제목</strong>
+								<span class="text-platform"><img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="16" height="16" />넷플릭스</span>
+							</a>
+						</li>
+					</ul>
+				</li>
+			</ol>
+		</section>
 	</main>
 
 	<!-- Footer -->

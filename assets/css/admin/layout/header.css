@@ -96,6 +96,33 @@
 	cursor: pointer;
 }
 
+/* 알림·관리자 버튼: 아이콘만 있는 원형 버튼 */
+#header .btn-alarm,
+#header .btn-admin {
+	width: 36px;
+	padding: 0;
+}
+
+/* 유틸 아이콘: 사이드바 메뉴 아이콘과 같은 방식(mask + currentColor)으로 글자색을 따라감 */
+#header .icon-util {
+	flex-shrink: 0;
+	width: var(--icon-size-base);
+	height: var(--icon-size-base);
+
+	background-color: currentColor;
+	mask-repeat: no-repeat;
+	mask-position: center;
+	mask-size: contain;
+}
+
+#header .icon-bell {
+	mask-image: url("../../../images/admin/icons/icon-bell.svg");
+}
+
+#header .icon-user-circle {
+	mask-image: url("../../../images/admin/icons/icon-user-circle.svg");
+}
+
 /* Responsive: Mobile (768px 미만) */
 @media (width < 768px) {
 	/* 사이드바가 숨겨지므로 헤더는 화면 전체 너비 */
@@ -120,5 +147,16 @@
 	#header .btn-icon {
 		height: 32px;
 		padding: 0 var(--spacing-8);
+	}
+
+	#header .btn-alarm,
+	#header .btn-admin {
+		width: 32px;
+		padding: 0;
+	}
+
+	#header .icon-util {
+		width: var(--icon-size-small);
+		height: var(--icon-size-small);
 	}
 }

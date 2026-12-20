@@ -1,3 +1,344 @@
 @charset "utf-8";
 
-/* 신작 및 예정작 */
+/* 예정작 & 신작 */
+/*
+ * 사용 페이지 (CSS 한 파일 공용)
+ * - upcoming.html      : 종료 예정작 (첫 화면)
+ * - upcoming-open.html : 공개 예정작
+ * - upcoming-new.html  : 신작
+ * 공통 스타일 다음에 페이지별 스타일을 주석으로 구분하여 작성
+ */
+
+/* ===== 공통: upcoming.html, upcoming-open.html, upcoming-new.html ===== */
+
+/* Page Title */
+.area-title {
+	margin-bottom: var(--spacing-32);
+}
+
+.area-title .title-page {
+	font-size: var(--font-size-page-title);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--line-height-title);
+}
+
+.area-title .text-desc {
+	margin-top: var(--spacing-8);
+
+	font-size: var(--font-size-base);
+	color: var(--color-text-sub);
+}
+
+/* Tab Menu (페이지 이동 링크) */
+.tab-menu {
+	margin-bottom: var(--spacing-24);
+
+	border-bottom: 1px solid var(--color-border);
+}
+
+.tab-menu ul {
+	display: flex;
+}
+
+.tab-menu .btn-tab {
+	display: block;
+	position: relative;
+	padding: var(--spacing-12) var(--spacing-16);
+
+	font-size: var(--font-size-base);
+	font-weight: var(--font-weight-semibold);
+	color: var(--color-text-sub);
+
+	transition: color var(--transition-fast);
+}
+
+.tab-menu .btn-tab:hover,
+.tab-menu .btn-tab:focus-visible,
+.tab-menu .btn-tab[aria-current="page"] {
+	color: var(--color-text);
+}
+
+/* 활성 탭 하단 강조선 */
+.tab-menu .btn-tab[aria-current="page"]::after {
+	position: absolute;
+	right: 0;
+	bottom: -1px;
+	left: 0;
+	height: 2px;
+
+	background-color: var(--color-primary);
+
+	content: "";
+}
+
+/* OTT Filter */
+.group-filter {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--spacing-8);
+	margin-bottom: 64px;
+}
+
+.group-filter .btn-filter {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: var(--spacing-4) var(--spacing-12);
+
+	background-color: var(--color-surface);
+	border: 1px solid var(--color-border);
+	border-radius: 999px;
+
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-semibold);
+	color: var(--color-text);
+
+	transition: border-color var(--transition-fast);
+}
+
+/* OTT 플랫폼 아이콘 */
+.group-filter .btn-filter img {
+	flex-shrink: 0;
+	width: 20px;
+	height: 20px;
+}
+
+/* 구독 OTT: 로고 겹쳐 표시 */
+.btn-subscribe .group-logo {
+	display: flex;
+}
+
+.btn-subscribe .group-logo img {
+	border: 2px solid var(--color-surface);
+	border-radius: 50%;
+}
+
+.btn-subscribe .group-logo img + img {
+	margin-left: -8px;
+}
+
+.group-filter .btn-filter:hover,
+.group-filter .btn-filter:focus-visible {
+	border-color: var(--color-text-sub);
+}
+
+.group-filter .btn-filter[aria-pressed="true"] {
+	background-color: var(--color-primary);
+	border-color: var(--color-primary);
+}
+
+/* Timeline (PC: 날짜 | 세로선 | 콘텐츠) */
+.list-timeline {
+	position: relative;
+}
+
+/* 세로 연결선 */
+.list-timeline::before {
+	position: absolute;
+	top: 12px;
+	bottom: 0;
+	left: 183px;
+	width: 2px;
+
+	background-color: var(--color-border);
+
+	content: "";
+}
+
+.timeline-item {
+	display: grid;
+	position: relative;
+	grid-template-columns: 160px 1fr;
+	column-gap: var(--spacing-48);
+}
+
+.timeline-item + .timeline-item {
+	margin-top: var(--spacing-24);
+	padding-top: var(--spacing-24);
+}
+
+/* 날짜 그룹 구분선 (콘텐츠 영역 상단) */
+.timeline-item + .timeline-item::before {
+	position: absolute;
+	top: 0;
+	right: 0;
+	left: 208px;
+	height: 1px;
+
+	background-color: var(--color-border);
+
+	content: "";
+}
+
+.timeline-date {
+	position: relative;
+}
+
+/* 날짜 포인트 (세로선 위) */
+.timeline-date::after {
+	position: absolute;
+	top: 12px;
+	right: -30px;
+	width: 12px;
+	height: 12px;
+
+	background-color: var(--color-primary);
+	border-radius: 50%;
+
+	content: "";
+}
+
+.timeline-date .title-date {
+	font-size: var(--font-size-page-title);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--line-height-title);
+}
+
+.timeline-date .text-status {
+	margin-top: var(--spacing-4);
+
+	font-size: var(--font-size-base);
+}
+
+.timeline-date .text-count {
+	font-size: var(--font-size-small);
+	color: var(--color-text-sub);
+}
+
+/* Poster List */
+.list-poster {
+	display: grid;
+	grid-template-columns: repeat(5, 1fr);
+	gap: var(--spacing-16);
+}
+
+.card-movie {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-4);
+}
+
+/* 포스터 자리 (이미지 추가 예정) */
+.card-movie .img-poster {
+	display: block;
+	aspect-ratio: var(--ratio-poster);
+	margin-bottom: var(--spacing-4);
+
+	background-color: var(--color-surface);
+	border-radius: var(--radius-card);
+}
+
+.card-movie .title-card {
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-semibold);
+}
+
+.card-movie .text-platform {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-4);
+
+	font-size: var(--font-size-caption);
+	font-weight: var(--font-weight-semibold);
+	line-height: var(--line-height-caption);
+	color: var(--color-primary);
+}
+
+.card-movie .text-platform img {
+	flex-shrink: 0;
+	width: var(--icon-size-small);
+	height: var(--icon-size-small);
+}
+
+.card-movie:hover .title-card,
+.card-movie:focus-visible .title-card {
+	text-decoration: underline;
+}
+
+/* ===== upcoming.html: 종료 예정작 ===== */
+/* 종료 예정: 날짜 포인트, 상태 문구 경고색 */
+.upcoming-end .timeline-date::after {
+	background-color: var(--color-danger);
+}
+
+.upcoming-end .text-status {
+	color: var(--color-danger);
+}
+
+/* ===== upcoming-open.html: 공개 예정작 ===== */
+/* 공통 스타일 그대로 사용 (추가 스타일 없음) */
+
+/* ===== upcoming-new.html: 신작 ===== */
+/* 신작: 상태 문구 강조색 */
+.upcoming-new .text-status {
+	color: var(--color-primary);
+}
+
+/* ===== Responsive (공통) ===== */
+
+/* XS ~ SM: 날짜 상단 + 콘텐츠 형식 */
+@media (width < 768px) {
+	.area-title .title-page {
+		font-size: 24px;
+	}
+
+	.area-title .text-desc {
+		font-size: var(--font-size-caption);
+	}
+
+	.tab-menu li {
+		flex: 1;
+	}
+
+	.tab-menu .btn-tab {
+		padding-right: var(--spacing-12);
+		padding-left: var(--spacing-12);
+
+		font-size: var(--font-size-small);
+		text-align: center;
+	}
+
+	.area-title {
+		margin-bottom: var(--spacing-24);
+	}
+
+	.group-filter {
+		margin-bottom: var(--spacing-48);
+	}
+
+	/* 세로선, 날짜 포인트 미표시 */
+	.list-timeline::before,
+	.timeline-date::after {
+		display: none;
+	}
+
+	.timeline-item {
+		display: block;
+	}
+
+	.timeline-item + .timeline-item::before {
+		left: 0;
+	}
+
+	/* 날짜 정보 한 줄 배치 */
+	.timeline-date {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: var(--spacing-8);
+		margin-bottom: var(--spacing-16);
+	}
+
+	.timeline-date .title-date {
+		font-size: var(--font-size-section-title);
+	}
+
+	.timeline-date .text-status {
+		margin-top: 0;
+	}
+
+	.list-poster {
+		grid-template-columns: repeat(3, 1fr);
+		gap: var(--spacing-12);
+	}
+}

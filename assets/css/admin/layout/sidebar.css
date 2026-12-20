@@ -77,6 +77,7 @@
 	display: flex;
 	align-items: center;
 	min-height: 44px;
+	gap: var(--spacing-8);
 	padding: var(--spacing-12) var(--layout-padding-x);
 
 	font-size: var(--font-size-small);
@@ -84,14 +85,65 @@
 	line-height: var(--line-height-base);
 }
 
-/* 2차 메뉴 (콘텐츠 관리 하위) */
+/* 메뉴 아이콘: SVG 파일을 mask로 사용하고 배경을 글자색(currentColor)으로 채워 아이콘 색이 글자색을 따라감 */
+#sidebar .icon-gnb {
+	flex-shrink: 0;
+	width: var(--icon-size-base);
+	height: var(--icon-size-base);
+
+	background-color: currentColor;
+	mask-repeat: no-repeat;
+	mask-position: center;
+	mask-size: contain;
+}
+
+#sidebar .icon-home {
+	mask-image: url("../../../images/admin/icons/icon-home.svg");
+}
+
+#sidebar .icon-movie {
+	mask-image: url("../../../images/admin/icons/icon-movie.svg");
+}
+
+#sidebar .icon-stack-2 {
+	mask-image: url("../../../images/admin/icons/icon-stack-2.svg");
+}
+
+#sidebar .icon-users {
+	mask-image: url("../../../images/admin/icons/icon-users.svg");
+}
+
+#sidebar .icon-message-cog {
+	mask-image: url("../../../images/admin/icons/icon-message-cog.svg");
+}
+
+#sidebar .icon-layout-collage {
+	mask-image: url("../../../images/admin/icons/icon-layout-collage.svg");
+}
+
+#sidebar .icon-user-shield {
+	mask-image: url("../../../images/admin/icons/icon-user-shield.svg");
+}
+
+#sidebar .icon-settings {
+	mask-image: url("../../../images/admin/icons/icon-settings.svg");
+}
+
+/* 2차 메뉴 (콘텐츠 관리 하위): 1차 메뉴 텍스트(아이콘 + 간격 뒤) 위치에 맞춤 */
 #sidebar .sub-menu a {
-	padding-left: calc(var(--layout-padding-x) + var(--spacing-16));
+	padding-left: calc(var(--layout-padding-x) + var(--icon-size-base) + var(--spacing-8));
 
 	font-weight: var(--font-weight-regular);
 }
 
-#sidebar .gnb a[aria-current="page"] {
+/* 메뉴 hover, 키보드 포커스: 배경색만 변경 */
+#sidebar .gnb a:hover,
+#sidebar .gnb a:focus-visible {
+	background-color: var(--color-bg);
+}
+
+/* 현재 페이지 메뉴(.is-active): 배경색 + 텍스트 강조색 (아이콘도 같은 색) */
+#sidebar .gnb a.is-active {
 	background-color: var(--color-bg);
 	color: var(--color-primary);
 }

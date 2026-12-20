@@ -34,7 +34,7 @@ body {
 	width: 100%;
 	max-width: calc(var(--layout-max-width) + var(--layout-padding-x) * 2); /* 콘텐츠 1240px, 헤더 .container와 동일 기준 */
 	margin: 0 auto;
-	padding: var(--layout-padding-y) var(--layout-padding-x); /* 모바일에서 본문이 화면 끝에 붙지 않도록 좌우 여백 */
+	padding: 80px var(--layout-padding-x) 160px; /* 상단 80px, 하단 160px / 좌우: 모바일에서 본문이 화면 끝에 붙지 않도록 여백 */
 }
 
 /* Section */
@@ -57,6 +57,12 @@ body {
 		--layout-header-height: 56px;
 		--layout-padding-y: 24px;
 		--layout-section-gap: 32px;
+	}
+
+	/* Main: 모바일 상하 여백 */
+	#main {
+		padding-top: 60px;
+		padding-bottom: 60px;
 	}
 }
 
