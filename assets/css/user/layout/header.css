@@ -7,30 +7,32 @@
 	z-index: 10;
 	height: var(--layout-header-height);
 
-	background-color: var(--color-surface);
+	/* 페이지 배경과 동일한 색상 (스크롤 시 콘텐츠 겹침 방지용) */
+	background-color: var(--color-bg);
 	border-bottom: 1px solid var(--color-border);
 }
 
 #header .container {
 	display: flex;
 	align-items: center;
-	justify-content: space-between;
-	gap: var(--spacing-24);
+	gap: var(--spacing-32);
 	height: 100%;
 }
 
-#header h1 {
+/* Logo */
+#header .logo {
 	flex-shrink: 0;
 	font-size: 0;
 	line-height: 0;
 }
 
-#header h1 img {
+#header .logo img {
 	display: block;
 	width: auto;
 	height: 24px;
 }
 
+/* GNB: 로고 바로 옆 배치 */
 #header .gnb {
 	flex: 1;
 	min-width: 0;
@@ -39,31 +41,48 @@
 #header .gnb ul {
 	display: flex;
 	align-items: center;
-	justify-content: center;
 	gap: var(--spacing-4);
 }
 
 #header .gnb a {
 	display: block;
-	padding: var(--spacing-8) var(--spacing-12);
+	padding: var(--spacing-8) var(--spacing-16);
 
-	font-size: var(--font-size-small);
+	border-radius: 999px;
+
+	font-size: var(--font-size-base);
 	font-weight: var(--font-weight-semibold);
 	line-height: var(--line-height-base);
 	white-space: nowrap;
+	color: var(--color-text);
+
+	transition: background-color var(--transition-fast);
 }
 
+/* GNB 활성 상태: 그레이 배경 버튼 형태 */
+#header .gnb a:hover,
+#header .gnb a:focus-visible,
 #header .gnb a[aria-current="page"] {
-	color: var(--color-primary);
+	background-color: var(--color-gray);
 }
 
+/* 모바일 전용 요소: PC에서 숨김 */
+#header .btn-menu,
+#header .btn-close,
+#header .gnb-dim {
+	display: none;
+}
+
+/* Utility Buttons */
 #header .group-btn {
 	display: flex;
 	align-items: center;
 	flex-shrink: 0;
 	gap: var(--spacing-8);
+	margin-left: auto;
 }
 
+/* 이미지 추가 예정: 아이콘 적용 시 텍스트를 .sr-only 처리 후 아이콘으로 교체 */
 #header .btn-icon {
 	display: inline-flex;
 	align-items: center;
@@ -71,11 +90,11 @@
 	height: 36px;
 	padding: 0 var(--spacing-12);
 
+	background-color: transparent;
 	border: 1px solid var(--color-border);
 	border-radius: 999px;
-	background-color: transparent;
 
-	font-size: var(--font-size-small);
+	font-size: var(--font-size-base);
 	line-height: 1;
 	color: var(--color-text);
 	cursor: pointer;
@@ -85,10 +104,149 @@
 	width: 36px;
 	padding: 0;
 
+	background-color: var(--color-primary);
 	border-color: var(--color-primary);
 	border-radius: 50%;
-	background-color: var(--color-primary);
 
 	font-size: 22px;
 	color: #ffffff;
+}
+
+/* Responsive: Tablet (768px 이상 992px 미만) - 메뉴와 버튼이 겹치지 않도록 간격 축소 */
+@media (768px <= width < 992px) {
+	#header .container {
+		gap: var(--spacing-16);
+	}
+
+	#header .gnb ul {
+		gap: 0;
+	}
+
+	#header .gnb a {
+		padding: var(--spacing-8) 10px;
+	}
+}
+
+/* Responsive: Mobile (768px 미만) */
+@media (width < 768px) {
+	/* 메뉴 버튼 + 로고 / 검색·프로필, GNB는 왼쪽에서 열리는 패널 */
+	#header .container {
+		gap: var(--spacing-12);
+	}
+
+	#header .logo img {
+		height: 20px;
+	}
+
+	/* 메뉴 열기 버튼 */
+	/* 이미지 추가 예정: 아이콘 적용 전까지 선 3개로 임시 표시 */
+	#header .btn-menu {
+		display: block;
+		flex-shrink: 0;
+		width: 24px;
+		height: 18px;
+
+		background: linear-gradient(var(--color-text), var(--color-text)) center / 100% 2px no-repeat;
+		border-top: 2px solid var(--color-text);
+		border-bottom: 2px solid var(--color-text);
+
+		cursor: pointer;
+	}
+
+	/* GNB 패널 (기본: 왼쪽 화면 밖) */
+	#header .gnb {
+		position: fixed;
+		top: 0;
+		left: 0;
+		z-index: 30;
+		width: 280px;
+		max-width: 80%;
+		height: 100vh;
+		padding: 64px var(--spacing-16) var(--spacing-24);
+		overflow-y: auto;
+
+		background-color: var(--color-surface);
+
+		visibility: hidden;
+		transform: translateX(-100%);
+		transition: transform var(--transition-base), visibility var(--transition-base);
+	}
+
+	#header .gnb ul {
+		flex-direction: column;
+		align-items: stretch;
+		gap: var(--spacing-4);
+	}
+
+	#header .gnb a {
+		padding: var(--spacing-12) var(--spacing-16);
+
+		border-radius: var(--radius-button);
+
+		font-size: var(--font-size-base);
+	}
+
+	/* 메뉴 닫기 버튼 */
+	#header .btn-close {
+		display: block;
+		position: absolute;
+		top: var(--spacing-16);
+		right: var(--spacing-16);
+		width: 32px;
+		height: 32px;
+
+		font-size: 0;
+		cursor: pointer;
+	}
+
+	/* 이미지 추가 예정: 아이콘 적용 전까지 X 표시 임시 처리 */
+	#header .btn-close::before {
+		display: block;
+		font-size: 24px;
+		line-height: 32px;
+		text-align: center;
+		color: var(--color-text);
+		content: "\00D7";
+	}
+
+	/* 배경 딤 */
+	#header .gnb-dim {
+		display: block;
+		position: fixed;
+		inset: 0;
+		z-index: 20;
+
+		background-color: rgba(0, 0, 0, 0.6);
+
+		visibility: hidden;
+		opacity: 0;
+		transition: opacity var(--transition-base), visibility var(--transition-base);
+	}
+
+	/* 메뉴 열림 상태: 추후 JS에서 .is-open 클래스를 추가하면 적용 */
+	#header .gnb.is-open {
+		visibility: visible;
+		transform: translateX(0);
+	}
+
+	#header .gnb-dim.is-open {
+		visibility: visible;
+		opacity: 1;
+	}
+
+	/* 유틸 버튼: 추가(+) 버튼 제외 */
+	#header .group-btn {
+		gap: var(--spacing-4);
+	}
+
+	#header .btn-add {
+		display: none;
+	}
+
+	#header .btn-icon {
+		height: 32px;
+		padding: 0 var(--spacing-8);
+
+		font-size: var(--font-size-small);
+	}
 }

@@ -3,9 +3,12 @@
 /* 사용자 공통 레이아웃 */
 
 /* Layout */
+/* body 너비 제한 제거: 헤더·푸터 라인이 화면 전체로 이어지도록 처리 (콘텐츠 폭은 .container, #main에서 1240px 제한) */
+/* 본문이 짧아도 푸터가 화면 하단에 붙고, 본문이 길면 푸터가 아래로 밀리도록 세로 flex 구성 */
 body {
-	max-width: var(--layout-max-width);
-	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
 }
 
 .wrap {
@@ -27,9 +30,11 @@ body {
 
 /* Main */
 #main {
+	flex: 1 0 auto; /* 남은 높이를 채우고, 내용이 많으면 함께 늘어남 */
 	width: 100%;
-	height: calc(100vh - var(--layout-header-height) - var(--layout-footer-height));
-	padding: var(--layout-padding-y) 0;
+	max-width: calc(var(--layout-max-width) + var(--layout-padding-x) * 2); /* 콘텐츠 1240px, 헤더 .container와 동일 기준 */
+	margin: 0 auto;
+	padding: var(--layout-padding-y) var(--layout-padding-x); /* 모바일에서 본문이 화면 끝에 붙지 않도록 좌우 여백 */
 }
 
 /* Section */

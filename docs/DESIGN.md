@@ -73,7 +73,10 @@ FE::SYNC 1차 프로젝트의 공통 디자인 및 UI 구현 기준입니다.
 | Pagination | 버튼 크기, 간격, 활성화 상태 |
 
 - 🟡 미확정: 세부 수치와 상태별 디자인은 공통 UI 확정 후 작성합니다.
-- 구현된 공통 UI는 [style-guide.html](../style-guide.html)에서 확인합니다.
+- 구현된 공통 UI는 영역별 스타일 가이드에서 확인합니다.
+  - 사용자: [style-guide-user.html](../style-guide-user.html) (Dark, 사용자 변수·레이아웃·컴포넌트)
+  - 관리자: [style-guide-admin.html](../style-guide-admin.html) (Light, 관리자 변수·헤더·사이드바·컴포넌트)
+  - 두 페이지 모두 프로젝트 홈(`index.html`)에서 바로 들어갈 수 있습니다.
 
 ## 7. 이미지 및 아이콘 (Assets) 🟡 미확정
 
@@ -81,7 +84,9 @@ FE::SYNC 1차 프로젝트의 공통 디자인 및 UI 구현 기준입니다.
 | ---------------- | ----------------- |
 | 작품 포스터      | 2:3               |
 | 콘텐츠 썸네일    | 16:9              |
+| 정사각형 이미지  | 1:1               |
 | 메인 배너        | 🟡 미확정         |
+| 큰 아이콘        | 32 × 32px         |
 | 기본 아이콘      | 24 × 24px         |
 | 작은 아이콘      | 16 × 16px         |
 | 이미지 영역 처리 | `object-fit` 활용 |
@@ -105,7 +110,8 @@ FE::SYNC 1차 프로젝트의 공통 디자인 및 UI 구현 기준입니다.
 | 영역별 `variables.css`  | 디자인 변수 선언             |
 | 영역별 `common.css`     | 공통 레이아웃 및 스타일 구현 |
 | 영역별 `components.css` | 공통 UI 구현                 |
-| `style-guide.html`      | 공통 UI 시각적 확인          |
+| `style-guide-user.html` | 사용자 공통 UI 시각적 확인   |
+| `style-guide-admin.html` | 관리자 공통 UI 시각적 확인  |
 
 - 디자인 기준은 팀 전체 협의 후 확정하며, 문서 및 공통 UI는 A그룹에서 관리합니다.
 - 공통 디자인 변경 시 팀원과 협의하고 관련 CSS 및 스타일 가이드에도 반영합니다.

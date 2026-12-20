@@ -10,6 +10,8 @@
 	--color-surface: #1c1c1c;
 	--color-text: #f5f5f5;
 	--color-border: #383838;
+	--color-gray: #333333; /* GNB 활성·hover 배경 */
+	--color-text-sub: #8a8a8a; /* 푸터 등 보조 텍스트 */
 
 	/* Typography */
 	--font-family-base: "Pretendard Variable", sans-serif;
@@ -54,8 +56,10 @@
 	/* Image Ratio */
 	--ratio-poster: 2 / 3;
 	--ratio-thumbnail: 16 / 9;
+	--ratio-square: 1 / 1;
 
 	/* Icon */
+	--icon-size-large: 32px;
 	--icon-size-base: 24px;
 	--icon-size-small: 16px;
 

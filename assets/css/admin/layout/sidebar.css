@@ -14,25 +14,66 @@
 	border-right: 1px solid var(--color-border);
 }
 
+/* 하단 메뉴를 아래에 붙이기 위해 세로 flex */
 #sidebar .container {
+	display: flex;
+	flex-direction: column;
+	min-height: 100%;
 	padding: 0;
 }
 
-#sidebar h1 {
-	padding: var(--spacing-16) var(--layout-padding-x);
+/* 로고 영역: 헤더와 같은 높이 + 하단 라인 → 헤더 라인과 일직선 */
+#sidebar .sidebar-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-shrink: 0;
+	height: var(--layout-header-height);
+	padding: 0 var(--layout-padding-x);
 
 	border-bottom: 1px solid var(--color-border);
-	font-size: 0;
-	line-height: 0;
 }
 
-#sidebar h1 img {
+#sidebar .logo {
+	font-size: var(--font-size-base);
+	line-height: 1;
+}
+
+#sidebar .logo a {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-8);
+}
+
+#sidebar .logo img {
 	display: block;
 	width: auto;
 	height: 24px;
 }
 
-#sidebar .gnb a {
+#sidebar .logo-label {
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-bold);
+	line-height: 1;
+	color: var(--color-text);
+}
+
+/* 닫기 버튼, 배경 딤 (모바일 전용) */
+#sidebar .btn-close,
+.sidebar-dim {
+	display: none;
+}
+
+/* Menu */
+#sidebar .gnb {
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+	padding: var(--spacing-8) 0;
+}
+
+#sidebar .gnb a,
+#sidebar .menu-title {
 	display: flex;
 	align-items: center;
 	min-height: 44px;
@@ -43,11 +84,97 @@
 	line-height: var(--line-height-base);
 }
 
+/* 2차 메뉴 (콘텐츠 관리 하위) */
+#sidebar .sub-menu a {
+	padding-left: calc(var(--layout-padding-x) + var(--spacing-16));
+
+	font-weight: var(--font-weight-regular);
+}
+
 #sidebar .gnb a[aria-current="page"] {
 	background-color: var(--color-bg);
 	color: var(--color-primary);
 }
 
+/* 하단 메뉴 (설정) */
+#sidebar .menu-bottom {
+	margin-top: auto;
+	padding-top: var(--spacing-8);
+
+	border-top: 1px solid var(--color-border);
+}
+
 #main {
 	margin-left: var(--layout-sidebar-width);
+}
+
+/* Responsive: LG 미만 (사이드바 200px) */
+@media (width < 992px) {
+	/* 로고 + Admin 텍스트가 200px 안에 들어가도록 축소 */
+	#sidebar .logo img {
+		height: 20px;
+	}
+}
+
+/* Responsive: Mobile (768px 미만) */
+@media (width < 768px) {
+	/* 사이드바 패널 (기본: 왼쪽 화면 밖) */
+	#sidebar {
+		width: 280px;
+		max-width: 80%;
+
+		visibility: hidden;
+		transform: translateX(-100%);
+		transition: transform var(--transition-base), visibility var(--transition-base);
+	}
+
+	/* 사이드바 닫기 버튼 */
+	#sidebar .btn-close {
+		display: block;
+		flex-shrink: 0;
+		width: 32px;
+		height: 32px;
+
+		font-size: 0;
+		cursor: pointer;
+	}
+
+	/* 이미지 추가 예정: 아이콘 적용 전까지 X 표시 임시 처리 */
+	#sidebar .btn-close::before {
+		display: block;
+		font-size: 24px;
+		line-height: 32px;
+		text-align: center;
+		color: var(--color-text);
+		content: "\00D7";
+	}
+
+	/* 배경 딤 */
+	.sidebar-dim {
+		display: block;
+		position: fixed;
+		inset: 0;
+		z-index: 25;
+
+		background-color: rgba(0, 0, 0, 0.6);
+
+		visibility: hidden;
+		opacity: 0;
+		transition: opacity var(--transition-base), visibility var(--transition-base);
+	}
+
+	/* 사이드바 열림 상태: 추후 JS에서 .is-open 클래스를 추가하면 적용 */
+	#sidebar.is-open {
+		visibility: visible;
+		transform: translateX(0);
+	}
+
+	.sidebar-dim.is-open {
+		visibility: visible;
+		opacity: 1;
+	}
+
+	#main {
+		margin-left: 0;
+	}
 }

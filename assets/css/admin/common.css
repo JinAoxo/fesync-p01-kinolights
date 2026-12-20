@@ -65,3 +65,10 @@
 		--layout-padding-y: 16px;
 	}
 }
+
+/* MD 미만 (모바일): 최소 너비 해제, 사이드바는 열고 닫는 패널로 전환 */
+@media (width < 768px) {
+	:root {
+		--layout-min-width: 320px;
+	}
+}

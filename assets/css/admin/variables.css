@@ -53,8 +53,10 @@
 	/* Image Ratio */
 	--ratio-poster: 2 / 3;
 	--ratio-thumbnail: 16 / 9;
+	--ratio-square: 1 / 1;
 
 	/* Icon */
+	--icon-size-large: 32px;
 	--icon-size-base: 24px;
 	--icon-size-small: 16px;
 

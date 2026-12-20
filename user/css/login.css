@@ -1,0 +1,49 @@
+@charset "utf-8";
+
+/* 로그인 */
+
+.area-login {
+	max-width: 400px;
+	margin: var(--spacing-40) auto;
+}
+
+.area-login .title-page {
+	margin-bottom: var(--spacing-24);
+
+	font-size: var(--font-size-page-title);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--line-height-title);
+	text-align: center;
+}
+
+/* Login Form */
+.form-login {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-12);
+}
+
+.form-login .input-text {
+	height: 48px;
+	padding: 0 var(--spacing-16);
+
+	background-color: var(--color-surface);
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-input);
+}
+
+.form-login .input-text:focus {
+	border-color: var(--color-primary);
+	outline: none;
+}
+
+.form-login .btn-primary {
+	height: 48px;
+	margin-top: var(--spacing-8);
+
+	background-color: var(--color-primary);
+	border-radius: var(--radius-button);
+
+	font-weight: var(--font-weight-semibold);
+	color: #ffffff;
+}

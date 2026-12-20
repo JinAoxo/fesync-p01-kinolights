@@ -48,7 +48,8 @@ fesync-p01-kinolights/
 ├── CONTRIBUTING.md
 ├── README.md
 ├── index.html                   # 프로젝트 진입 페이지
-└── style-guide.html             # 공통 UI 확인 페이지
+├── style-guide-user.html        # 사용자 공통 UI 확인 페이지 (Dark)
+└── style-guide-admin.html       # 관리자 공통 UI 확인 페이지 (Light)
 ```
 
 > 세부 페이지명 및 공통 HTML 구성은 사이트맵과 레이아웃 확정 후 조정합니다. 문서 위치는 제안 구조이며 기존 문서는 팀 협의 후 이동합니다.

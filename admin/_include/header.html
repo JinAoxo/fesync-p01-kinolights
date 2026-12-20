@@ -11,11 +11,24 @@
 <body>
 	<header id="header">
 		<div class="container">
-			<button type="button" class="btn-sidebar" aria-label="사이드바 접기" aria-expanded="true">
+			<!-- 모바일 사이드바 여닫기 버튼 (열고 닫는 동작은 추후 JS로 추가 예정) -->
+			<button type="button" class="btn-sidebar" aria-controls="sidebar" aria-expanded="false">
+				<!-- 이미지 추가 예정: 메뉴 아이콘 (icon-menu.svg) -->
 				<span class="icon-menu"></span>
+				<span class="sr-only">메뉴 여닫기</span>
 			</button>
+
+			<!-- 모바일 로고 (PC에서는 사이드바 로고 사용) -->
+			<a href="index.html" class="logo">
+				<img src="../assets/images/common/logo-black.svg" alt="키노라이츠" width="119" height="24" />
+				<span class="logo-label">Admin</span>
+			</a>
+
+			<!-- 유틸 버튼 -->
 			<div class="group-btn">
+				<!-- 이미지 추가 예정: 알림 아이콘 (icon-alarm.svg) -->
 				<button type="button" class="btn-icon btn-alarm">알림</button>
+				<!-- 이미지 추가 예정: 관리자 아이콘 (icon-admin.svg) -->
 				<button type="button" class="btn-icon btn-admin">관리자</button>
 			</div>
 		</div>

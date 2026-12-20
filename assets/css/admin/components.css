@@ -1,3 +1,51 @@
 @charset "utf-8";
 
 /* 관리자 공통 UI */
+
+/* No Data: 데이터 없음, 서비스 준비 중 안내 (원형 아이콘 + 제목 + 설명) */
+.no-data {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 320px;
+	margin-top: var(--layout-section-gap);
+	padding: var(--spacing-40) var(--spacing-24);
+
+	border-radius: var(--radius-card);
+	background-color: var(--color-surface);
+
+	text-align: center;
+}
+
+/* 원형 아이콘 배경 */
+.no-data-icon {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 88px;
+	height: 88px;
+	margin-bottom: var(--spacing-16);
+
+	border-radius: 50%;
+	background-color: var(--color-bg);
+}
+
+.no-data-icon img {
+	display: block;
+	width: 40px;
+	height: 40px;
+}
+
+.no-data-title {
+	font-size: var(--font-size-base);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--line-height-title);
+}
+
+.no-data-desc {
+	margin-top: var(--spacing-4);
+
+	font-size: var(--font-size-small);
+	color: #999999;
+}

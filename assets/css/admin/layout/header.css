@@ -21,10 +21,12 @@
 	padding: 0 var(--layout-padding-x);
 }
 
+/* 사이드바 열기 버튼 (모바일 전용) */
 #header .btn-sidebar {
-	display: inline-flex;
+	display: none;
 	align-items: center;
 	justify-content: center;
+	flex-shrink: 0;
 	width: 36px;
 	height: 36px;
 
@@ -35,6 +37,7 @@
 	cursor: pointer;
 }
 
+/* 이미지 추가 예정: 아이콘 적용 전까지 선 3개로 임시 표시 */
 #header .icon-menu {
 	display: block;
 	width: 16px;
@@ -46,10 +49,33 @@
 		0 5px 0 currentColor;
 }
 
+/* 로고 (모바일 전용, PC는 사이드바 로고 사용) */
+#header .logo {
+	display: none;
+	align-items: center;
+	gap: var(--spacing-8);
+}
+
+#header .logo img {
+	display: block;
+	width: auto;
+	height: 20px;
+}
+
+#header .logo-label {
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-bold);
+	line-height: 1;
+	color: var(--color-text);
+}
+
+/* 유틸 버튼 */
 #header .group-btn {
 	display: flex;
 	align-items: center;
+	flex-shrink: 0;
 	gap: var(--spacing-8);
+	margin-left: auto;
 }
 
 #header .btn-icon {
@@ -68,4 +94,31 @@
 	line-height: 1;
 	color: var(--color-text);
 	cursor: pointer;
+}
+
+/* Responsive: Mobile (768px 미만) */
+@media (width < 768px) {
+	/* 사이드바가 숨겨지므로 헤더는 화면 전체 너비 */
+	#header {
+		width: 100%;
+		margin-left: 0;
+	}
+
+	#header .container {
+		gap: var(--spacing-12);
+	}
+
+	#header .btn-sidebar,
+	#header .logo {
+		display: inline-flex;
+	}
+
+	#header .group-btn {
+		gap: var(--spacing-4);
+	}
+
+	#header .btn-icon {
+		height: 32px;
+		padding: 0 var(--spacing-8);
+	}
 }
