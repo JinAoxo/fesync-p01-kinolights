@@ -1,3 +1,43 @@
 @charset "utf-8";
 
 /* 랭킹 */
+.container {
+    width: 100%;
+    display: flex;
+    gap: 32px;
+}
+
+.side {
+    width: 30%;
+}
+
+.side li {
+    padding: 16px 24px;
+}
+
+.side li:nth-child(1) {
+    border-radius: 8px;
+    background-color: #405de6;
+}
+
+.ranking {
+    width: 70%;
+    background-color: #e6e6e6;
+}
+
+.ranking ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.ranking ol li {
+    width: calc((100% - 36px) / 4);
+    height: 300px;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.ranking ol li:nth-child(1) {
+    width: calc((100% - 36px) / 2 + 12px);
+}
