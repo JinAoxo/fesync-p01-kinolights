@@ -1,0 +1,63 @@
+<!doctype html>
+
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>회원가입 - 성별 | 키노라이츠</title>
+	<link rel="stylesheet" href="../../assets/css/user/style.css" />
+	<link rel="stylesheet" href="../css/signup.css" />
+</head>
+
+<body>
+	<!-- Header -->
+	<div data-include="../_include/header.html"></div>
+
+	<!-- Main -->
+	<main id="main">
+		<!-- 회원가입: 성별 선택 (1/4) -->
+		<section class="area-signup">
+			<!-- 진행 단계 표시 -->
+			<div class="bar-step">
+				<p class="sr-only">4단계 중 1단계</p>
+				<span class="bar-step-fill step-1"></span>
+			</div>
+
+			<div class="group-title">
+				<h2 class="title-page"><span class="text-point">성별</span>을 알려주세요</h2>
+				<p class="text-desc">변경이 어려우니 정확히 입력해주세요</p>
+			</div>
+
+			<form class="form-signup" action="#">
+				<fieldset>
+					<legend class="sr-only">성별 선택</legend>
+					<ul class="list-option col-2">
+						<li>
+							<input type="radio" id="gender-female" name="gender" value="female" class="sr-only" />
+							<label for="gender-female" class="label-option">여성</label>
+						</li>
+						<li>
+							<input type="radio" id="gender-male" name="gender" value="male" class="sr-only" />
+							<label for="gender-male" class="label-option">남성</label>
+						</li>
+					</ul>
+				</fieldset>
+
+				<div class="group-btn">
+					<a href="signup-nickname.html" class="btn-prev"><img src="../../assets/images/user/icons/icon-chevron-left.svg" alt="" width="20" height="20" />이전</a>
+					<!-- 화면 흐름 확인용: 다음 단계로 이동하는 링크 -->
+					<a href="signup-birth.html" class="btn-primary">다음<img src="../../assets/images/user/icons/icon-chevron-right.svg" alt="" width="20" height="20" /></a>
+					<!-- 유효성 검사 연결 시 사용할 실제 버튼 (위 링크 대신 사용 예정) -->
+					<!-- <button type="submit" class="btn-primary">다음</button> -->
+				</div>
+			</form>
+		</section>
+	</main>
+
+	<!-- Footer -->
+	<div data-include="../_include/footer.html"></div>
+	<script src="../../assets/js/include.js"></script>
+</body>
+
+</html>

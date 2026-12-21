@@ -1,0 +1,125 @@
+<!doctype html>
+
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>회원가입 - 구독 서비스 | 키노라이츠</title>
+	<link rel="stylesheet" href="../../assets/css/user/style.css" />
+	<link rel="stylesheet" href="../css/signup.css" />
+</head>
+
+<body>
+	<!-- Header -->
+	<div data-include="../_include/header.html"></div>
+
+	<!-- Main -->
+	<main id="main">
+		<!-- 회원가입: 구독 중인 서비스 선택 (4/4) -->
+		<section class="area-signup">
+			<!-- 진행 단계 표시 -->
+			<div class="bar-step">
+				<p class="sr-only">4단계 중 4단계</p>
+				<span class="bar-step-fill step-4"></span>
+			</div>
+
+			<div class="group-title">
+				<h2 class="title-page"><span class="text-point">구독 중인 서비스</span>를 알려주세요</h2>
+				<p class="text-desc">다중 선택이 가능합니다.</p>
+			</div>
+
+			<form class="form-signup" action="#">
+				<fieldset>
+					<legend class="sr-only">구독 중인 서비스 선택</legend>
+					<ul class="list-ott">
+						<li>
+							<input type="checkbox" id="ott-netflix" name="ott" value="netflix" class="sr-only" />
+							<label for="ott-netflix" class="label-ott">
+								<img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="56" height="56" />
+								<span>넷플릭스</span>
+							</label>
+						</li>
+						<li>
+							<input type="checkbox" id="ott-tving" name="ott" value="tving" class="sr-only" />
+							<label for="ott-tving" class="label-ott">
+								<img src="../../assets/images/common/platform/icon-platform-tving.svg" alt="" width="56" height="56" />
+								<span>티빙</span>
+							</label>
+						</li>
+						<li>
+							<input type="checkbox" id="ott-coupang-play" name="ott" value="coupang-play" class="sr-only" />
+							<label for="ott-coupang-play" class="label-ott">
+								<img src="../../assets/images/common/platform/icon-platform-coupang-play.svg" alt="" width="56" height="56" />
+								<span>쿠팡플레이</span>
+							</label>
+						</li>
+						<li>
+							<input type="checkbox" id="ott-disney-plus" name="ott" value="disney-plus" class="sr-only" />
+							<label for="ott-disney-plus" class="label-ott">
+								<img src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" width="56" height="56" />
+								<span>디즈니+</span>
+							</label>
+						</li>
+						<li>
+							<input type="checkbox" id="ott-wavve" name="ott" value="wavve" class="sr-only" />
+							<label for="ott-wavve" class="label-ott">
+								<img src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="" width="56" height="56" />
+								<span>웨이브</span>
+							</label>
+						</li>
+						<li>
+							<input type="checkbox" id="ott-laftel" name="ott" value="laftel" class="sr-only" />
+							<label for="ott-laftel" class="label-ott">
+								<img src="../../assets/images/common/platform/icon-platform-laftel.svg" alt="" width="56" height="56" />
+								<span>라프텔</span>
+							</label>
+						</li>
+						<li>
+							<input type="checkbox" id="ott-watcha" name="ott" value="watcha" class="sr-only" />
+							<label for="ott-watcha" class="label-ott">
+								<img src="../../assets/images/common/platform/icon-platform-watcha.svg" alt="" width="56" height="56" />
+								<span>왓챠</span>
+							</label>
+						</li>
+						<li>
+							<input type="checkbox" id="ott-apple-tv" name="ott" value="apple-tv" class="sr-only" />
+							<label for="ott-apple-tv" class="label-ott">
+								<img src="../../assets/images/common/platform/icon-platform-apple-tv.svg" alt="" width="56" height="56" />
+								<span>Apple TV</span>
+							</label>
+						</li>
+						<li>
+							<input type="checkbox" id="ott-amazon-video" name="ott" value="amazon-video" class="sr-only" />
+							<label for="ott-amazon-video" class="label-ott">
+								<img src="../../assets/images/common/platform/icon-platform-amazon-video.svg" alt="" width="56" height="56" />
+								<span>아마존 프라임 비디오</span>
+							</label>
+						</li>
+						<li>
+							<input type="checkbox" id="ott-cinefox" name="ott" value="cinefox" class="sr-only" />
+							<label for="ott-cinefox" class="label-ott">
+								<img src="../../assets/images/common/platform/icon-platform-cinefox.svg" alt="" width="56" height="56" />
+								<span>씨네폭스</span>
+							</label>
+						</li>
+					</ul>
+				</fieldset>
+
+				<div class="group-btn">
+					<a href="signup-lifestyle.html" class="btn-prev"><img src="../../assets/images/user/icons/icon-chevron-left.svg" alt="" width="20" height="20" />이전</a>
+					<!-- 화면 흐름 확인용: 다음 단계로 이동하는 링크 -->
+					<a href="signup-complete.html" class="btn-primary">완료하기<img src="../../assets/images/user/icons/icon-check.svg" alt="" width="20" height="20" /></a>
+					<!-- 유효성 검사 연결 시 사용할 실제 버튼 (위 링크 대신 사용 예정) -->
+					<!-- <button type="submit" class="btn-primary">완료하기</button> -->
+				</div>
+			</form>
+		</section>
+	</main>
+
+	<!-- Footer -->
+	<div data-include="../_include/footer.html"></div>
+	<script src="../../assets/js/include.js"></script>
+</body>
+
+</html>

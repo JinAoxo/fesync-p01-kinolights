@@ -1,0 +1,50 @@
+<!doctype html>
+
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>회원가입 - 닉네임 | 키노라이츠</title>
+	<link rel="stylesheet" href="../../assets/css/user/style.css" />
+	<link rel="stylesheet" href="../css/signup.css" />
+</head>
+
+<body>
+	<!-- Header -->
+	<div data-include="../_include/header.html"></div>
+
+	<!-- Main -->
+	<main id="main">
+		<!-- 회원가입: 닉네임 입력 -->
+		<section class="area-signup">
+			<div class="group-title">
+				<h2 class="title-page"><span class="text-point">닉네임</span>을 입력해 주세요</h2>
+			</div>
+
+			<form class="form-signup" action="#">
+				<div class="group-input">
+					<label for="signup-nickname" class="label-text">닉네임</label>
+					<div class="group-nickname">
+						<input type="text" id="signup-nickname" class="input-text" placeholder="닉네임을 입력해주세요" />
+						<!-- 중복 체크: JS 사용 시 기능 연결 예정 -->
+						<button type="button" class="btn-check">중복 체크</button>
+					</div>
+				</div>
+
+				<div class="group-btn">
+					<!-- 화면 흐름 확인용: 다음 단계로 이동하는 링크 -->
+					<a href="signup-gender.html" class="btn-primary">다음<img src="../../assets/images/user/icons/icon-chevron-right.svg" alt="" width="20" height="20" /></a>
+					<!-- 유효성 검사 연결 시 사용할 실제 버튼 (위 링크 대신 사용 예정) -->
+					<!-- <button type="submit" class="btn-primary">다음</button> -->
+				</div>
+			</form>
+		</section>
+	</main>
+
+	<!-- Footer -->
+	<div data-include="../_include/footer.html"></div>
+	<script src="../../assets/js/include.js"></script>
+</body>
+
+</html>
