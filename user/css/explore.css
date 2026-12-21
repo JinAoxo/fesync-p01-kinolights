@@ -1,3 +1,371 @@
 @charset "utf-8";
 
 /* 탐색 */
+
+/* Page Title */
+.area-title {
+    margin-bottom: var(--spacing-32);
+}
+
+.area-title .title-page {
+    font-size: var(--font-size-page-title);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-title);
+}
+
+/* 좌우 2단 레이아웃: 왼쪽 필터 + 오른쪽 콘텐츠 */
+.explore-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-32);
+}
+
+/* ===== 왼쪽 필터 사이드바 ===== */
+.filter-sidebar {
+    flex-shrink: 0;
+    width: 300px;
+}
+
+/* 필터 상단 헤더 (필터 / 초기화) */
+.filter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-16);
+    margin-bottom: var(--spacing-24);
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+}
+
+.filter-title {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+}
+
+.btn-reset,
+.btn-select-all {
+    font-size: var(--font-size-caption);
+    color: var(--color-text-sub);
+    cursor: pointer;
+
+    transition: color var(--transition-fast);
+}
+
+.btn-reset:hover,
+.btn-reset:focus-visible,
+.btn-select-all:hover,
+.btn-select-all:focus-visible {
+    color: var(--color-text);
+}
+
+/* 각 필터 그룹 (추천, 장르, 국가) */
+.filter-group {
+    margin-bottom: var(--spacing-24);
+}
+
+.filter-group-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 var(--spacing-4);
+    margin-bottom: var(--spacing-8);
+}
+
+.filter-group-title {
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-sub);
+}
+
+/* 필터 버튼들을 감싸는 공통 박스 */
+.filter-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-8);
+    padding: var(--spacing-16);
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+}
+
+/* 추천 박스: 버튼 3개 한 줄 나란히 배치 */
+.recommend-box {
+    flex-wrap: nowrap;
+    gap: 6px;
+}
+
+.recommend-box .btn-chip {
+    padding: var(--spacing-4) var(--spacing-8);
+    white-space: nowrap;
+}
+
+/* 장르 박스: 한 박스 안에서 위·아래 구역으로 분리 */
+.genre-box {
+    display: block;
+}
+
+/* 장르 위쪽 (대분류) + 가운데 가로 구분선 */
+.genre-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-8);
+    padding-bottom: var(--spacing-16);
+    margin-bottom: var(--spacing-16);
+
+    border-bottom: 1px solid var(--color-border);
+}
+
+/* 장르 아래쪽 (세부 장르) */
+.genre-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-8);
+}
+
+/* 대분류 네모 버튼 */
+.btn-rect {
+    padding: var(--spacing-8) var(--spacing-12);
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+
+    font-size: var(--font-size-caption);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+
+    transition: border-color var(--transition-fast);
+}
+
+.btn-rect:hover,
+.btn-rect:focus-visible {
+    border-color: var(--color-text-sub);
+}
+
+.btn-rect[aria-pressed="true"] {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+/* 타원형(알약 모양) 칩 버튼 */
+.btn-chip {
+    padding: var(--spacing-4) var(--spacing-12);
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+
+    font-size: var(--font-size-caption);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+
+    transition: border-color var(--transition-fast);
+}
+
+.btn-chip:hover,
+.btn-chip:focus-visible {
+    border-color: var(--color-text-sub);
+}
+
+.btn-chip[aria-pressed="true"] {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+/* ===== 오른쪽 콘텐츠 영역 ===== */
+.explore-content {
+    flex: 1;
+    min-width: 0;
+}
+
+/* OTT Filter (로고 아이콘 포함) */
+.group-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-8);
+    margin-bottom: var(--spacing-24);
+}
+
+.group-filter .btn-filter {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: var(--spacing-4) var(--spacing-12);
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+
+    transition: border-color var(--transition-fast);
+}
+
+/* OTT 플랫폼 아이콘 크기 */
+.group-filter .btn-filter img {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+}
+
+.group-filter .btn-filter:hover,
+.group-filter .btn-filter:focus-visible {
+    border-color: var(--color-text-sub);
+}
+
+.group-filter .btn-filter[aria-pressed="true"] {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+/* Tab Menu (카테고리 탭) */
+.tab-menu {
+    margin-bottom: var(--spacing-16);
+
+    border-bottom: 1px solid var(--color-border);
+}
+
+.tab-menu ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tab-menu .btn-tab {
+    display: block;
+    position: relative;
+    padding: var(--spacing-12) var(--spacing-16);
+
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-sub);
+
+    transition: color var(--transition-fast);
+}
+
+.tab-menu .btn-tab:hover,
+.tab-menu .btn-tab:focus-visible,
+.tab-menu .btn-tab[aria-current="page"] {
+    color: var(--color-text);
+}
+
+/* 활성 탭 하단 강조선 */
+.tab-menu .btn-tab[aria-current="page"]::after {
+    position: absolute;
+    right: 0;
+    bottom: -1px;
+    left: 0;
+    height: 2px;
+
+    background-color: var(--color-primary);
+
+    content: "";
+}
+
+/* 상단 서브 필터 */
+.sub-filter-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-8);
+    margin-bottom: var(--spacing-24);
+}
+
+/* 목록 상단 바 (작품 목록 제목 / 정렬 드롭다운) */
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-16);
+}
+
+.list-title {
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-sub);
+}
+
+.sort-select {
+    padding: var(--spacing-4) var(--spacing-12);
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+
+    font-size: var(--font-size-caption);
+    color: var(--color-text);
+}
+
+/* Poster List (PC: 5열 그리드) */
+.list-poster {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--spacing-16);
+}
+
+.card-movie {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-4);
+}
+
+/* 포스터 자리 (이미지 추가 예정) */
+.card-movie .img-poster {
+    display: block;
+    aspect-ratio: var(--ratio-poster);
+    margin-bottom: var(--spacing-4);
+
+    background-color: var(--color-surface);
+    border-radius: var(--radius-card);
+}
+
+.card-movie .title-card {
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-semibold);
+}
+
+.card-movie .text-platform {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-4);
+
+    font-size: var(--font-size-caption);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-caption);
+    color: var(--color-primary);
+}
+
+.card-movie .text-platform img {
+    flex-shrink: 0;
+    width: var(--icon-size-small);
+    height: var(--icon-size-small);
+}
+
+.card-movie:hover .title-card,
+.card-movie:focus-visible .title-card {
+    text-decoration: underline;
+}
+
+/* ===== Responsive (모바일: 1단 전환, 포스터 3열) ===== */
+@media (width < 768px) {
+    .area-title .title-page {
+        font-size: 24px;
+    }
+
+    .explore-layout {
+        flex-direction: column;
+    }
+
+    .filter-sidebar {
+        width: 100%;
+    }
+
+    .list-poster {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--spacing-12);
+    }
+}
