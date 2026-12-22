@@ -3,9 +3,10 @@
 /* 마이페이지 */
 /* 너비·타이틀 간격은 로그인·회원가입과 같은 기준 (560px, 타이틀 아래 40px) */
 
+/* 위아래 여백은 공통 #main padding 사용 */
 .area-mypage {
 	max-width: 560px;
-	margin: var(--spacing-40) auto;
+	margin: 0 auto;
 }
 
 /* Title */

@@ -1,22 +1,23 @@
 /*
  * 예정작 & 신작 목록 출력
- * - 마크업: 각 HTML의 <template> (tpl-timeline-item, tpl-card-movie, tpl-empty)
- * - 데이터: assets/data/upcoming.json 의 "upcoming" 목록
+ * - 마크업: 각 HTML의 숨긴 틀 <div class="wrap-template" hidden> 안 .timeline-item, .card-movie, .text-empty
+ * - 데이터: assets/data/contents.json 의 "contents" 목록
  *   isEnding(종료 예정작), isUpcoming(공개 예정작), isNew(신작) 값이 true인 작품만 해당 페이지에 출력
- * - JS는 템플릿을 복제해서 JSON 값만 채워 넣습니다.
+ * - JS는 틀을 복제해서 JSON 값만 채워 넣습니다.
  * - 사용: <ol class="list-timeline" data-upcoming="end"></ol>
  *   end: 종료 예정작 (upcoming.html) / open: 공개 예정작 (upcoming-open.html) / new: 신작 (upcoming-new.html)
  * Live Server처럼 http로 열어야 동작합니다. 파일로 직접 열면 fetch가 차단됩니다.
  */
 
 // 경로 기준: user/pages/*.html
-var UPCOMING_DATA_URL = "../../assets/data/upcoming.json";
+var UPCOMING_DATA_URL = "../../assets/data/contents.json";
 var PLATFORM_ICON_PATH = "../../assets/images/common/platform/icon-platform-";
-var POSTER_PATH = "../../assets/images/user/poster/";
+var POSTER_PATH = "../../assets/images/common/poster/";
+var POSTER_EMPTY = "img-poster-empty.svg"; // 포스터가 없을 때 보여주는 기본 이미지 (포스터 준비 중)
 
 // 기준 날짜 (고정): 포트폴리오·프로토타입용으로 데이터를 계속 갱신할 수 없어 실제 오늘 대신 이 날짜를 "오늘"로 계산
 // 데이터 날짜를 바꿀 때 이 값도 함께 맞춰 주세요. (형식: YYYY-MM-DD)
-var BASE_DATE = "2026-12-21";
+var BASE_DATE = "2026-12-22";
 
 // OTT 플랫폼 이름 (JSON의 platform 값 → 화면 표시 이름)
 var PLATFORM_NAMES = {
@@ -77,7 +78,7 @@ document.addEventListener("DOMContentLoaded", function () {
 		})
 		.then(function (data) {
 			// 현재 페이지 구분 값이 true인 작품만 사용
-			var items = data.upcoming.filter(function (item) {
+			var items = data.contents.filter(function (item) {
 				return item[setting.flagKey] === true;
 			});
 
@@ -115,6 +116,15 @@ function groupByDate(items, setting) {
 	});
 
 	groups.sort(function (a, b) {
+		// 날짜가 없는(null) 그룹은 항상 마지막
+		if (a.date === null) {
+			return 1;
+		}
+
+		if (b.date === null) {
+			return -1;
+		}
+
 		var result = a.date < b.date ? -1 : 1;
 		return setting.order === "desc" ? -result : result;
 	});
@@ -122,21 +132,29 @@ function groupByDate(items, setting) {
 	return groups;
 }
 
-// 템플릿 복제
-function cloneTemplate(id) {
-	return document.getElementById(id).content.cloneNode(true);
+// 숨긴 틀(.wrap-template) 안의 요소를 찾아 복제
+function cloneTemplate(selector) {
+	return document.querySelector(".wrap-template " + selector).cloneNode(true);
 }
 
-// 타임라인 날짜 그룹: tpl-timeline-item
+// 타임라인 날짜 그룹: 틀 .timeline-item
 function createGroup(group, setting) {
-	var node = cloneTemplate("tpl-timeline-item");
-	var parts = group.date.split("-");
+	var node = cloneTemplate(".timeline-item");
 	var time = node.querySelector(".title-date time");
 	var posterList = node.querySelector(".list-poster");
 
-	time.setAttribute("datetime", group.date);
-	time.textContent = parts[1] + "." + parts[2];
-	node.querySelector(".text-status").textContent = setting.labels[getDayDiff(group.date)] || setting.defaultLabel;
+	if (group.date === null) {
+		// 날짜 정보가 없는 작품: <time> 없이 문구만 표시
+		node.querySelector(".title-date").textContent = "날짜 없음";
+		node.querySelector(".text-status").textContent = setting.defaultLabel;
+	} else {
+		var parts = group.date.split("-");
+
+		time.setAttribute("datetime", group.date);
+		time.textContent = parts[1] + "." + parts[2];
+		node.querySelector(".text-status").textContent = setting.labels[getDayDiff(group.date)] || setting.defaultLabel;
+	}
+
 	node.querySelector(".text-count").textContent = group.items.length + "개 작품";
 
 	group.items.forEach(function (item) {
@@ -146,17 +164,20 @@ function createGroup(group, setting) {
 	return node;
 }
 
-// 작품 카드: tpl-card-movie
+// 작품 카드: 틀 ul 안의 li (.card-movie를 감싼 목록 항목)
 function createCard(item) {
-	var node = cloneTemplate("tpl-card-movie");
+	var node = cloneTemplate("> ul > li");
 	var poster = node.querySelector(".img-poster img");
 	var platformIcon = node.querySelector(".text-platform img");
 
-	// 이미지 추가 예정: poster 값이 없으면 이미지를 지우고 빈 포스터 자리만 남김
-	if (item.poster) {
-		poster.src = POSTER_PATH + item.poster;
+	// poster 값이 없으면 "포스터 준비 중" 기본 이미지 표시
+	// poster 값이 http로 시작하는 URL이면 그대로 사용하고, 파일명이면 폴더 경로를 붙임
+	if (!item.poster) {
+		poster.src = POSTER_PATH + POSTER_EMPTY;
+	} else if (item.poster.startsWith("http")) {
+		poster.src = item.poster;
 	} else {
-		poster.remove();
+		poster.src = POSTER_PATH + item.poster;
 	}
 
 	node.querySelector(".title-card").textContent = item.title;
@@ -164,9 +185,10 @@ function createCard(item) {
 	rating.classList.add(getRatingClass(item.rating));
 	rating.querySelector(".text-score").textContent =
 		item.rating === null ? "-" : item.rating.toFixed(1) + "%";
-	node.querySelector(".text-genre").textContent = item.genre;
-	platformIcon.src = PLATFORM_ICON_PATH + item.platform + ".svg";
-	node.querySelector(".text-platform .text-name").textContent = PLATFORM_NAMES[item.platform] || item.platform;
+	// 장르 정보가 없으면 작품 유형(영화, 드라마 등)을 대신 표시
+	node.querySelector(".text-genre").textContent = item.genre.length > 0 ? item.genre.join(", ") : item.type.join(", ");
+	platformIcon.src = PLATFORM_ICON_PATH + item.platform[0] + ".svg";
+	node.querySelector(".text-platform .text-name").textContent = PLATFORM_NAMES[item.platform[0]] || item.platform[0];
 
 	return node;
 }
@@ -199,10 +221,10 @@ function toDate(dateText) {
 	return new Date(parts[0], parts[1] - 1, parts[2]);
 }
 
-// 안내 문구 (데이터 없음, 불러오기 실패): tpl-empty
+// 안내 문구 (데이터 없음, 불러오기 실패): 틀 .text-empty
 function showMessage(list, message) {
-	var node = cloneTemplate("tpl-empty");
+	var node = cloneTemplate(".text-empty");
 
-	node.querySelector(".text-empty").textContent = message;
+	node.textContent = message;
 	list.appendChild(node);
 }

@@ -31,63 +31,62 @@
 			</ul>
 		</nav>
 
-		<!-- OTT 필터 (선택 동작은 추후 JS로 추가 예정) -->
+		<!-- OTT 필터 (선택 동작은 추후 JS로 추가 예정) / 모바일에서는 한 줄 가로 스크롤 -->
 		<div class="group-filter" role="group" aria-label="OTT 선택">
 			<button type="button" class="btn-filter" aria-pressed="true">전체</button>
 			<!-- 구독 OTT: 로그인한 사용자가 구독 중인 OTT 로고를 겹쳐 표시 (목록은 추후 사용자 정보에 따라 변경 예정) -->
-			<button type="button" class="btn-filter btn-subscribe" aria-pressed="false"><span class="group-logo"><img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="20" height="20" /><img src="../../assets/images/common/platform/icon-platform-tving.svg" alt="" width="20" height="20" /><img src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" width="20" height="20" /><img src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="" width="20" height="20" /></span>구독 OTT</button>
-			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="20" height="20" />넷플릭스</button>
-			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-tving.svg" alt="" width="20" height="20" />티빙</button>
-			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-coupang-play.svg" alt="" width="20" height="20" />쿠팡플레이</button>
-			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" width="20" height="20" />디즈니+</button>
-			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="" width="20" height="20" />웨이브</button>
-			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-laftel.svg" alt="" width="20" height="20" />라프텔</button>
-			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-watcha.svg" alt="" width="20" height="20" />왓챠</button>
-			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-apple-tv.svg" alt="" width="20" height="20" />Apple TV</button>
-			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-amazon-video.svg" alt="" width="20" height="20" />아마존 프라임 비디오</button>
-			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-cinefox.svg" alt="" width="20" height="20" />씨네폭스</button>
+			<button type="button" class="btn-filter btn-subscribe" aria-pressed="false"><span class="group-logo"><img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="20" height="20" /><img src="../../assets/images/common/platform/icon-platform-tving.svg" alt="" width="20" height="20" /><img src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" width="20" height="20" /><img src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="" width="20" height="20" /></span><span class="text-label">구독 OTT</span></button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="20" height="20" /><span class="text-name">넷플릭스</span></button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-tving.svg" alt="" width="20" height="20" /><span class="text-name">티빙</span></button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-coupang-play.svg" alt="" width="20" height="20" /><span class="text-name">쿠팡플레이</span></button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" width="20" height="20" /><span class="text-name">디즈니+</span></button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="" width="20" height="20" /><span class="text-name">웨이브</span></button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-laftel.svg" alt="" width="20" height="20" /><span class="text-name">라프텔</span></button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-watcha.svg" alt="" width="20" height="20" /><span class="text-name">왓챠</span></button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-apple-tv.svg" alt="" width="20" height="20" /><span class="text-name">Apple TV</span></button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-amazon-video.svg" alt="" width="20" height="20" /><span class="text-name">아마존 프라임 비디오</span></button>
+			<button type="button" class="btn-filter" aria-pressed="false"><img src="../../assets/images/common/platform/icon-platform-cinefox.svg" alt="" width="20" height="20" /><span class="text-name">씨네폭스</span></button>
 		</div>
 
 		<!-- 탭 콘텐츠: 공개 예정작 -->
 		<section class="tab-content upcoming-open">
 			<h3 class="sr-only">공개 예정작</h3>
 
-			<!-- 타임라인: 날짜별 작품 목록 (assets/data/upcoming.json 데이터를 user/js/upcoming.js로 출력) -->
+			<!-- 타임라인: 날짜별 작품 목록 (assets/data/contents.json 데이터를 user/js/upcoming.js로 출력) -->
 			<ol class="list-timeline" data-upcoming="open"></ol>
 
-			<!-- 템플릿: 타임라인 날짜 그룹 (JS가 복제한 뒤 날짜, 상태, 작품 수를 채움) -->
-			<template id="tpl-timeline-item">
-				<li class="timeline-item">
-					<div class="timeline-date">
-						<h4 class="title-date"><time></time></h4>
-						<p class="text-status"></p>
-						<p class="text-count"></p>
-					</div>
-					<ul class="list-poster"></ul>
-				</li>
-			</template>
+			<!-- 복제용 틀: 화면과 스크린리더에서 숨김(hidden), JS가 복사해서 JSON 값을 채움 -->
+			<div class="wrap-template" hidden>
+				<!-- 틀: 타임라인 날짜 그룹(.timeline-item), 안내 문구(.text-empty: 데이터 없음, 불러오기 실패) -->
+				<ol>
+					<li class="timeline-item">
+						<div class="timeline-date">
+							<strong class="title-date"><time></time></strong>
+							<p class="text-status"></p>
+							<p class="text-count"></p>
+						</div>
+						<ul class="list-poster"></ul>
+					</li>
+					<li class="text-empty"></li>
+				</ol>
 
-			<!-- 템플릿: 작품 카드 (JS가 복제한 뒤 JSON 값을 채움) -->
-			<template id="tpl-card-movie">
-				<li>
-					<a href="detail.html" class="card-movie">
-						<span class="img-poster"><img alt="" /></span>
-						<!-- 제목 + OTT 로고 (로고는 제목 오른쪽, OTT 이름은 스크린리더 전용) -->
-						<span class="group-title">
-							<strong class="title-card ellipsis"></strong>
-							<span class="text-platform"><img alt="" width="24" height="24" /><span class="text-name sr-only"></span></span>
-						</span>
-						<!-- 평점 색상: rating-none(데이터 없음), rating-low(33.3% 미만), rating-mid(33.3% 이상), rating-high(66.6% 이상) 클래스를 JS가 추가 -->
-						<span class="text-rating"><span class="sr-only">평점</span><span class="text-score"></span></span>
-						<span class="text-genre"></span>
-					</a>
-				</li>
-			</template>
-
-			<!-- 템플릿: 안내 문구 (데이터 없음, 불러오기 실패) -->
-			<template id="tpl-empty">
-				<li class="text-empty"></li>
-			</template>
+				<!-- 틀: 작품 카드 -->
+				<ul>
+					<li>
+						<a href="detail.html" class="card-movie">
+							<span class="img-poster"><img alt="" /></span>
+							<!-- 제목 + OTT 로고 (로고는 제목 오른쪽, OTT 이름은 스크린리더 전용) -->
+							<span class="group-title">
+								<strong class="title-card ellipsis"></strong>
+								<span class="text-platform"><img alt="" width="24" height="24" /><span class="text-name sr-only"></span></span>
+							</span>
+							<!-- 평점 색상: rating-none(데이터 없음), rating-low(33.3% 미만), rating-mid(33.3% 이상), rating-high(66.6% 이상) 클래스를 JS가 추가 -->
+							<span class="text-rating"><span class="sr-only">평점</span><span class="text-score"></span></span>
+							<span class="text-genre"></span>
+						</a>
+					</li>
+				</ul>
+			</div>
 		</section>
 	</main>
 

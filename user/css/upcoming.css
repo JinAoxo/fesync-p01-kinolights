@@ -11,6 +11,12 @@
 
 /* ===== 공통: upcoming.html, upcoming-open.html, upcoming-new.html ===== */
 
+/* 스크롤 고정(position: sticky) 기준 높이 */
+:root {
+	--sticky-filter-height: 96px; /* 상단 고정되는 OTT 필터 영역 높이 (버튼 두 줄 기준) */
+	--sticky-date-top: calc(var(--layout-header-height) + var(--sticky-filter-height)); /* 날짜 정보가 고정되는 위치: 헤더 + 필터 바로 아래 */
+}
+
 /* Page Title */
 .area-title {
 	margin-bottom: var(--spacing-32);
@@ -72,15 +78,24 @@
 }
 
 /* OTT Filter */
+/* 스크롤 시 헤더 바로 아래에 고정, 두 줄로 배치 (가로 스크롤 없음) */
 .group-filter {
 	display: flex;
+	position: sticky;
+	top: var(--layout-header-height);
+	z-index: 5;
 	flex-wrap: wrap;
+	align-content: center;
 	gap: var(--spacing-8);
+	height: var(--sticky-filter-height);
 	margin-bottom: 64px;
+
+	background-color: var(--color-bg); /* 뒤로 지나가는 콘텐츠가 비치지 않도록 배경 지정 */
 }
 
 .group-filter .btn-filter {
 	display: flex;
+	flex-shrink: 0; /* 한 줄 배치에서 버튼이 줄어들지 않도록 */
 	align-items: center;
 	gap: 6px;
 	padding: var(--spacing-4) var(--spacing-12);
@@ -91,6 +106,7 @@
 
 	font-size: var(--font-size-small);
 	font-weight: var(--font-weight-semibold);
+	white-space: nowrap;
 	color: var(--color-text);
 
 	transition: border-color var(--transition-fast);
@@ -170,8 +186,12 @@
 	content: "";
 }
 
+/* 날짜 정보: 스크롤 시 필터 아래에 고정되어 따라오고, 날짜 그룹(.timeline-item)이 끝나면 다음 날짜로 교체 */
 .timeline-date {
-	position: relative;
+	position: sticky;
+	top: calc(var(--sticky-date-top) + var(--spacing-16));
+	z-index: 4;
+	align-self: start; /* 그리드 칸 높이로 늘어나지 않아야 sticky가 움직일 공간이 생김 */
 }
 
 /* 날짜 포인트 (세로선 위) */
@@ -189,6 +209,8 @@
 }
 
 .timeline-date .title-date {
+	display: block; /* strong(인라인)을 한 줄 전체 블록으로 */
+
 	font-size: var(--font-size-page-title);
 	font-weight: var(--font-weight-bold);
 	line-height: var(--line-height-title);
@@ -218,7 +240,7 @@
 	gap: var(--spacing-4);
 }
 
-/* 포스터 자리 (이미지 추가 예정) */
+/* 포스터 자리 */
 .card-movie .img-poster {
 	display: block;
 	aspect-ratio: var(--ratio-poster);
@@ -228,7 +250,7 @@
 	border-radius: var(--radius-card);
 }
 
-/* 포스터 이미지 (JSON에 poster 경로가 있을 때) */
+/* 포스터 이미지 (JSON에 poster 값이 없으면 기본 이미지) */
 .card-movie .img-poster img {
 	width: 100%;
 	height: 100%;
@@ -377,8 +399,19 @@
 		margin-bottom: var(--spacing-24);
 	}
 
+	/* 모바일 필터 높이: 한 줄 기준 */
+	:root {
+		--sticky-filter-height: 56px;
+	}
+
+	/* OTT 필터: 한 줄 + 가로 스크롤 */
 	.group-filter {
+		flex-wrap: nowrap;
+		align-items: center;
 		margin-bottom: var(--spacing-48);
+		overflow-x: auto;
+
+		scrollbar-width: none; /* 스크롤바 숨김 (터치로 가로 스크롤) */
 	}
 
 	/* 세로선, 날짜 포인트 미표시 */
@@ -395,13 +428,17 @@
 		left: 0;
 	}
 
-	/* 날짜 정보 한 줄 배치 */
+	/* 날짜 정보 한 줄 배치, 필터 바로 아래 고정 */
 	.timeline-date {
 		display: flex;
+		top: var(--sticky-date-top);
 		flex-wrap: wrap;
 		align-items: baseline;
 		gap: var(--spacing-8);
 		margin-bottom: var(--spacing-16);
+		padding: var(--spacing-8) 0;
+
+		background-color: var(--color-bg); /* 고정 시 아래로 지나가는 포스터가 비치지 않도록 */
 	}
 
 	.timeline-date .title-date {
