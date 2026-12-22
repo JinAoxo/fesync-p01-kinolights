@@ -1,43 +1,92 @@
 @charset "utf-8";
 
 /* 랭킹 */
-.container {
-    width: 100%;
+
+/* 페이지 전체 레이아웃 */
+.ranking-container {
     display: flex;
     gap: 32px;
 }
 
-.side {
+/* 사이드 바 너비 설정 */
+.ranking-sidebar {
     width: 30%;
 }
 
-.side li {
+/* 사이드 바 메뉴 내부 여백 설정 */
+.ranking-sidebar li {
     padding: 16px 24px;
 }
 
-.side li:nth-child(1) {
+/* 사이드 바 메뉴 호버 효과 설정 */
+.ranking-sidebar li:hover {
+    border-radius: 8px;
+    background-color: #333333;
+}
+
+/* 현재 선택된 랭킹 메뉴 스타일 */
+.ranking-sidebar li.selected {
     border-radius: 8px;
     background-color: #405de6;
 }
 
-.ranking {
+/* 영화 랭킹 목록 영역 너비 설정 */
+.ranking-list {
     width: 70%;
-    background-color: #e6e6e6;
 }
 
-.ranking ol {
+/* 영화 카드 가로 배치 및 줄바꿈 설정 */
+.ranking-list ol {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
 }
 
-.ranking ol li {
+/* 개별 영화 카드 크기 및 기본 스타일 */
+.ranking-list ol li {
     width: calc((100% - 36px) / 4);
     height: 300px;
-    border-radius: 8px;
     background-color: #fff;
+    border-radius: 8px;
+    position: relative;
 }
 
-.ranking ol li:nth-child(1) {
+/* 1위 영화 카드 너비 확장 */
+.ranking-list ol li:nth-child(1) {
     width: calc((100% - 36px) / 2 + 12px);
+}
+
+/* 순위 및 변동 정보 좌측 상단 배치 */
+.ranking-info {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* 순위 숫자 스타일 */
+.ranking-number {
+    font-size: 32px;
+    font-weight: bold;
+    font-style: bold;
+    color: #000;
+}
+
+/* 순위 변동 표시 기본 스타일 */
+.ranking-change {
+    font-size: 14px;
+    font-weight: bold;
+    color: #888;
+}
+
+/* 순위 상승 표시 색상 */
+.ranking-change.up {
+    color: #e53935;
+}
+
+/* 순위 하락 표시 색상 */
+.ranking-change.down {
+    color: #405de6;
 }

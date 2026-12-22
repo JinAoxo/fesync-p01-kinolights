@@ -17,10 +17,13 @@
 	<!-- Main -->
 	<main id="main">
 		<h2>랭킹</h2>
-		<div class="container">
-			<div class="side">
+
+		<!-- 랭킹 페이지 전체 영역 -->
+		<div class="container ranking-container">
+			<!-- 랭킹 사이드바 -->
+			<div class="ranking-sidebar">
 				<ul>
-					<li>전체 랭킹</li>
+					<li class="selected">전체 랭킹</li>
 					<li>박스오피스</li>
 					<li>넷플릭스</li>
 					<li>티빙</li>
@@ -30,15 +33,82 @@
 					<li>왓챠</li>
 				</ul>
 			</div>
-			<div class="ranking">
+
+			<!-- 영화 랭킹 목록 -->
+			<div class="ranking-list">
 				<ol>
-					<li>ㄱ</li>
-					<li>ㄴ</li>
-					<li>ㄷ</li>
-					<li>ㄹ</li>
-					<li>ㅁ</li>
-					<li>ㅂ</li>
-					<li>ㅅ</li>
+					<li>
+						<!-- 1위 영화 카드 -->
+						<div class="ranking-info">
+							<span class="ranking-number">1</span>
+							<span class="ranking-change">-</span>
+						</div>
+					</li>
+					<li>
+						<!-- 순위 변동 정보 -->
+						<div class="ranking-info">
+							<span class="ranking-number">2</span>
+							<span class="ranking-change up">▲ 2</span>
+						</div>
+					</li>
+					<li>
+						<div class="ranking-info">
+							<span class="ranking-number">3</span>
+							<span class="ranking-change down">▼ 1</span>
+						</div>
+					</li>
+					<li>
+						<div class="ranking-info">
+							<span class="ranking-number">4</span>
+							<span class="ranking-change">-</span>
+						</div>
+					</li>
+					<li>
+						<div class="ranking-info">
+							<span class="ranking-number">5</span>
+							<span class="ranking-change up">▲ 3</span>
+						</div>
+					</li>
+					<li>
+						<div class="ranking-info">
+							<span class="ranking-number">6</span>
+							<span class="ranking-change down">▼ 2</span>
+						</div>
+					</li>
+					<li>
+						<div class="ranking-info">
+							<span class="ranking-number">7</span>
+							<span class="ranking-change">-</span>
+						</div>
+					</li>
+
+					<li>
+						<div class="ranking-info">
+							<span class="ranking-number">8</span>
+							<span class="ranking-change up">▲ 1</span>
+						</div>
+					</li>
+
+					<li>
+						<div class="ranking-info">
+							<span class="ranking-number">9</span>
+							<span class="ranking-change down">▼ 3</span>
+						</div>
+					</li>
+
+					<li>
+						<div class="ranking-info">
+							<span class="ranking-number">10</span>
+							<span class="ranking-change">-</span>
+						</div>
+					</li>
+
+					<li>
+						<div class="ranking-info">
+							<span class="ranking-number">11</span>
+							<span class="ranking-change up">▲ 2</span>
+						</div>
+					</li>
 				</ol>
 			</div>
 		</div>
