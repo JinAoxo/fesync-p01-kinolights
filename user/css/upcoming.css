@@ -11,6 +11,12 @@
 
 /* ===== 공통: upcoming.html, upcoming-open.html, upcoming-new.html ===== */
 
+/* 스크롤 고정(position: sticky) 기준 높이 */
+:root {
+	--sticky-filter-height: 96px; /* 상단 고정되는 OTT 필터 영역 높이 (버튼 두 줄 기준) */
+	--sticky-date-top: calc(var(--layout-header-height) + var(--sticky-filter-height)); /* 날짜 정보가 고정되는 위치: 헤더 + 필터 바로 아래 */
+}
+
 /* Page Title */
 .area-title {
 	margin-bottom: var(--spacing-32);
@@ -72,15 +78,24 @@
 }
 
 /* OTT Filter */
+/* 스크롤 시 헤더 바로 아래에 고정, 두 줄로 배치 (가로 스크롤 없음) */
 .group-filter {
 	display: flex;
+	position: sticky;
+	top: var(--layout-header-height);
+	z-index: 5;
 	flex-wrap: wrap;
+	align-content: center;
 	gap: var(--spacing-8);
+	height: var(--sticky-filter-height);
 	margin-bottom: 64px;
+
+	background-color: var(--color-bg); /* 뒤로 지나가는 콘텐츠가 비치지 않도록 배경 지정 */
 }
 
 .group-filter .btn-filter {
 	display: flex;
+	flex-shrink: 0; /* 한 줄 배치에서 버튼이 줄어들지 않도록 */
 	align-items: center;
 	gap: 6px;
 	padding: var(--spacing-4) var(--spacing-12);
@@ -91,6 +106,7 @@
 
 	font-size: var(--font-size-small);
 	font-weight: var(--font-weight-semibold);
+	white-space: nowrap;
 	color: var(--color-text);
 
 	transition: border-color var(--transition-fast);
@@ -148,7 +164,7 @@
 .timeline-item {
 	display: grid;
 	position: relative;
-	grid-template-columns: 160px 1fr;
+	grid-template-columns: 160px minmax(0, 1fr);
 	column-gap: var(--spacing-48);
 }
 
@@ -170,8 +186,12 @@
 	content: "";
 }
 
+/* 날짜 정보: 스크롤 시 필터 아래에 고정되어 따라오고, 날짜 그룹(.timeline-item)이 끝나면 다음 날짜로 교체 */
 .timeline-date {
-	position: relative;
+	position: sticky;
+	top: calc(var(--sticky-date-top) + var(--spacing-16));
+	z-index: 4;
+	align-self: start; /* 그리드 칸 높이로 늘어나지 않아야 sticky가 움직일 공간이 생김 */
 }
 
 /* 날짜 포인트 (세로선 위) */
@@ -189,6 +209,8 @@
 }
 
 .timeline-date .title-date {
+	display: block; /* strong(인라인)을 한 줄 전체 블록으로 */
+
 	font-size: var(--font-size-page-title);
 	font-weight: var(--font-weight-bold);
 	line-height: var(--line-height-title);
@@ -208,7 +230,7 @@
 /* Poster List */
 .list-poster {
 	display: grid;
-	grid-template-columns: repeat(5, 1fr);
+	grid-template-columns: repeat(5, minmax(0, 1fr)); /* minmax(0, 1fr): 긴 제목이 칸을 넓히지 않도록 해서 말줄임(.ellipsis) 동작 */
 	gap: var(--spacing-16);
 }
 
@@ -218,7 +240,7 @@
 	gap: var(--spacing-4);
 }
 
-/* 포스터 자리 (이미지 추가 예정) */
+/* 포스터 자리 */
 .card-movie .img-poster {
 	display: block;
 	aspect-ratio: var(--ratio-poster);
@@ -228,12 +250,32 @@
 	border-radius: var(--radius-card);
 }
 
+/* 포스터 이미지 (JSON에 poster 값이 없으면 기본 이미지) */
+.card-movie .img-poster img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+
+	border-radius: inherit;
+}
+
+/* 제목 + OTT 로고 한 줄 배치 */
+.card-movie .group-title {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-8);
+}
+
 .card-movie .title-card {
+	flex: 1;
+	min-width: 0; /* 말줄임(.ellipsis) 동작을 위해 flex 항목 최소 너비 해제 */
+
 	font-size: var(--font-size-small);
 	font-weight: var(--font-weight-semibold);
 }
 
-.card-movie .text-platform {
+/* 평점 */
+.card-movie .text-rating {
 	display: flex;
 	align-items: center;
 	gap: var(--spacing-4);
@@ -241,18 +283,73 @@
 	font-size: var(--font-size-caption);
 	font-weight: var(--font-weight-semibold);
 	line-height: var(--line-height-caption);
+}
+
+/* 평점 색상 점 (글자색과 같은 색) */
+.card-movie .text-rating::before {
+	width: 8px;
+	height: 8px;
+
+	background-color: currentColor;
+	border-radius: 50%;
+
+	content: "";
+}
+
+/* 평점 구간별 색상: JS가 rating-none / low / mid / high 클래스 추가 */
+.card-movie .rating-none {
+	color: var(--color-text-sub);
+}
+
+.card-movie .rating-low {
+	color: var(--color-danger);
+}
+
+.card-movie .rating-mid {
+	color: #fab005; /* 🟡 미확정: variables.css에 노랑 색상 변수 없음 */
+}
+
+.card-movie .rating-high {
 	color: var(--color-primary);
 }
 
-.card-movie .text-platform img {
+/* 장르 */
+.card-movie .text-genre {
+	font-size: var(--font-size-caption);
+	line-height: var(--line-height-caption);
+	color: var(--color-text-sub);
+}
+
+/* OTT 로고 (OTT 이름은 sr-only) */
+.card-movie .text-platform {
 	flex-shrink: 0;
-	width: var(--icon-size-small);
-	height: var(--icon-size-small);
+	font-size: 0;
+	line-height: 0;
+}
+
+.card-movie .text-platform img {
+	width: var(--icon-size-base);
+	height: var(--icon-size-base);
+
+	/* 아주 옅은 그레이 외곽선 */
+	border: 1px solid var(--color-border);
+	border-radius: 50%;
 }
 
 .card-movie:hover .title-card,
 .card-movie:focus-visible .title-card {
 	text-decoration: underline;
+}
+
+/* 안내 문구 (데이터 없음, 불러오기 실패) */
+.list-timeline .text-empty {
+	position: relative;
+	padding: var(--spacing-48) 0;
+
+	background-color: var(--color-bg);
+
+	text-align: center;
+	color: var(--color-text-sub);
 }
 
 /* ===== upcoming.html: 종료 예정작 ===== */
@@ -302,8 +399,19 @@
 		margin-bottom: var(--spacing-24);
 	}
 
+	/* 모바일 필터 높이: 한 줄 기준 */
+	:root {
+		--sticky-filter-height: 56px;
+	}
+
+	/* OTT 필터: 한 줄 + 가로 스크롤 */
 	.group-filter {
+		flex-wrap: nowrap;
+		align-items: center;
 		margin-bottom: var(--spacing-48);
+		overflow-x: auto;
+
+		scrollbar-width: none; /* 스크롤바 숨김 (터치로 가로 스크롤) */
 	}
 
 	/* 세로선, 날짜 포인트 미표시 */
@@ -320,13 +428,17 @@
 		left: 0;
 	}
 
-	/* 날짜 정보 한 줄 배치 */
+	/* 날짜 정보 한 줄 배치, 필터 바로 아래 고정 */
 	.timeline-date {
 		display: flex;
+		top: var(--sticky-date-top);
 		flex-wrap: wrap;
 		align-items: baseline;
 		gap: var(--spacing-8);
 		margin-bottom: var(--spacing-16);
+		padding: var(--spacing-8) 0;
+
+		background-color: var(--color-bg); /* 고정 시 아래로 지나가는 포스터가 비치지 않도록 */
 	}
 
 	.timeline-date .title-date {
@@ -338,7 +450,7 @@
 	}
 
 	.list-poster {
-		grid-template-columns: repeat(3, 1fr);
+		grid-template-columns: repeat(3, minmax(0, 1fr));
 		gap: var(--spacing-12);
 	}
 }

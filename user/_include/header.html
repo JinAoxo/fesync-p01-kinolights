@@ -45,18 +45,24 @@
 
 			<!-- 유틸 버튼 -->
 			<div class="group-btn">
+				<!-- 아이콘은 CSS mask로 표시 (상태에 따라 색 변경) -->
 				<a href="pages/search.html" class="btn-icon btn-search">
-					<img src="../assets/images/user/icons/icon-search.svg" alt="" width="24" height="24" />
+					<span class="icon-util icon-search"></span>
 					<span class="sr-only">검색</span>
 				</a>
-				<!-- 이미지 추가 예정: 추가 아이콘 (icon-add.svg) -->
-				<button type="button" class="btn-icon btn-add" aria-label="추가">+</button>
+				<button type="button" class="btn-icon btn-add">
+					<span class="icon-util icon-plus"></span>
+					<span class="sr-only">추가</span>
+				</button>
 				<!-- 로그인 전: 로그인 버튼 -->
-				<a href="pages/login.html" class="btn-icon btn-login">로그인</a>
+				<a href="pages/login.html" class="btn-icon btn-login">
+					<span class="icon-util icon-user"></span>
+					<span class="sr-only">로그인</span>
+				</a>
 				<!-- 로그인 후: 로그인 버튼 대신 아래 프로필 버튼 사용 -->
 				<!--
 				<a href="pages/mypage.html" class="btn-icon btn-profile">
-					<img src="../assets/images/user/icons/icon-user-circle.svg" alt="" width="24" height="24" />
+					<span class="icon-util icon-user"></span>
 					<span class="sr-only">마이페이지</span>
 				</a>
 				-->

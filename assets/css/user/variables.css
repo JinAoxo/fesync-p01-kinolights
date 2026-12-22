@@ -49,9 +49,13 @@
 	--spacing-48: 48px;
 
 	/* Border Radius */
-	--radius-button: 4px;
+	--radius-button: 8px;
 	--radius-card: 8px;
-	--radius-input: 4px;
+	--radius-input: 8px;
+
+	/* Form */
+	--form-height: 36px; /* input·버튼 기본 높이 */
+	--form-height-large: 48px; /* 로그인 등 주요 폼 높이 */
 
 	/* Image Ratio */
 	--ratio-poster: 2 / 3;
@@ -67,5 +71,5 @@
 	--transition-fast: 0.2s;
 	--transition-base: 0.3s;
 
-	/* 🟡 미확정: 반응형 분기점, 버튼 및 입력폼 높이, 배너 비율 */
+	/* 🟡 미확정: 반응형 분기점, 배너 비율 */
 }
