@@ -1,0 +1,79 @@
+<!doctype html>
+
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>회원가입 - OTT 라이프스타일 | 키노라이츠</title>
+	<link rel="stylesheet" href="../../assets/css/user/style.css" />
+	<link rel="stylesheet" href="../css/signup.css" />
+</head>
+
+<body>
+	<!-- Header -->
+	<div data-include="../_include/header.html"></div>
+
+	<!-- Main -->
+	<main id="main">
+		<!-- 회원가입: OTT 라이프스타일 선택 (3/4) -->
+		<section class="area-signup">
+			<!-- 진행 단계 표시 -->
+			<div class="bar-step">
+				<p class="sr-only">4단계 중 3단계</p>
+				<span class="bar-step-fill step-3"></span>
+			</div>
+
+			<div class="group-title">
+				<h2 class="title-page"><span class="text-point">OTT 라이프스타일</span>을 알려주세요</h2>
+				<p class="text-desc">다중 선택이 가능합니다.</p>
+			</div>
+
+			<form class="form-signup" action="#">
+				<fieldset>
+					<legend class="sr-only">OTT 라이프스타일 선택</legend>
+					<ul class="list-option">
+						<li>
+							<input type="checkbox" id="life-alone" name="lifestyle" value="alone" class="sr-only" />
+							<label for="life-alone" class="label-option">나 혼자 1인 가구</label>
+						</li>
+						<li>
+							<input type="checkbox" id="life-lover" name="lifestyle" value="lover" class="sr-only" />
+							<label for="life-lover" class="label-option">연인과 함께</label>
+						</li>
+						<li>
+							<input type="checkbox" id="life-spouse" name="lifestyle" value="spouse" class="sr-only" />
+							<label for="life-spouse" class="label-option">배우자와 함께</label>
+						</li>
+						<li>
+							<input type="checkbox" id="life-child" name="lifestyle" value="child" class="sr-only" />
+							<label for="life-child" class="label-option">자녀와 함께</label>
+						</li>
+						<li>
+							<input type="checkbox" id="life-parent" name="lifestyle" value="parent" class="sr-only" />
+							<label for="life-parent" class="label-option">부모님과 함께</label>
+						</li>
+						<li>
+							<input type="checkbox" id="life-friend" name="lifestyle" value="friend" class="sr-only" />
+							<label for="life-friend" class="label-option">친구/룸메이트와 함께</label>
+						</li>
+					</ul>
+				</fieldset>
+
+				<div class="group-btn">
+					<a href="signup-birth.html" class="btn-prev"><img src="../../assets/images/user/icons/icon-chevron-left.svg" alt="" width="20" height="20" />이전</a>
+					<!-- 화면 흐름 확인용: 다음 단계로 이동하는 링크 -->
+					<a href="signup-ott.html" class="btn-primary">다음<img src="../../assets/images/user/icons/icon-chevron-right.svg" alt="" width="20" height="20" /></a>
+					<!-- 유효성 검사 연결 시 사용할 실제 버튼 (위 링크 대신 사용 예정) -->
+					<!-- <button type="submit" class="btn-primary">다음</button> -->
+				</div>
+			</form>
+		</section>
+	</main>
+
+	<!-- Footer -->
+	<div data-include="../_include/footer.html"></div>
+	<script src="../../assets/js/include.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>회원가입 - 약관 동의 | 키노라이츠</title>
+	<link rel="stylesheet" href="../../assets/css/user/style.css" />
+	<link rel="stylesheet" href="../css/signup.css" />
+</head>
+
+<body>
+	<!-- Header -->
+	<div data-include="../_include/header.html"></div>
+
+	<!-- Main -->
+	<main id="main">
+		<!-- 회원가입: 약관 동의 -->
+		<section class="area-signup">
+			<div class="group-title">
+				<h2 class="title-page">약관 동의</h2>
+				<p class="text-desc">가입을 하시려면 다음의 정책에 대한 동의가 필요합니다.</p>
+			</div>
+
+			<form class="form-signup" action="#">
+				<fieldset>
+					<legend class="sr-only">약관 동의</legend>
+
+					<!-- 전체 동의: 개별 항목 일괄 선택은 JS 사용 시 연결 예정 -->
+					<div class="group-agree-all">
+						<input type="checkbox" id="agree-all" class="input-check" />
+						<label for="agree-all">모두 동의합니다.</label>
+					</div>
+
+					<ul class="list-agree">
+						<li>
+							<input type="checkbox" id="agree-terms" class="input-check" required />
+							<label for="agree-terms"><span class="text-required">[필수]</span> 이용약관에 동의합니다.</label>
+							<!-- 약관 상세 페이지 추가 예정 -->
+							<a href="#" class="link-view">보기</a>
+						</li>
+						<li>
+							<input type="checkbox" id="agree-privacy" class="input-check" required />
+							<label for="agree-privacy"><span class="text-required">[필수]</span> 개인정보 수집 및 이용에 동의합니다.</label>
+							<!-- 약관 상세 페이지 추가 예정 -->
+							<a href="#" class="link-view">보기</a>
+						</li>
+						<li>
+							<input type="checkbox" id="agree-age" class="input-check" required />
+							<label for="agree-age"><span class="text-required">[필수]</span> 본인은 만 14세 이상입니다.</label>
+						</li>
+						<li>
+							<input type="checkbox" id="agree-event" class="input-check" />
+							<label for="agree-event"><span class="text-optional">[선택]</span> 시사회, 이벤트 및 기타 혜택 등에 대한 알림 수신에 동의합니다.</label>
+						</li>
+						<li>
+							<input type="checkbox" id="agree-night" class="input-check" />
+							<label for="agree-night"><span class="text-optional">[선택]</span> 야간 알림 수신에 동의합니다.</label>
+						</li>
+					</ul>
+				</fieldset>
+
+				<div class="group-btn">
+					<!-- 화면 흐름 확인용: 다음 단계로 이동하는 링크 -->
+					<a href="signup-nickname.html" class="btn-primary">다음<img src="../../assets/images/user/icons/icon-chevron-right.svg" alt="" width="20" height="20" /></a>
+					<!-- 유효성 검사 연결 시 사용할 실제 버튼 (위 링크 대신 사용 예정) -->
+					<!-- <button type="submit" class="btn-primary">다음</button> -->
+				</div>
+			</form>
+		</section>
+	</main>
+
+	<!-- Footer -->
+	<div data-include="../_include/footer.html"></div>
+	<script src="../../assets/js/include.js"></script>
+</body>
+
+</html>
