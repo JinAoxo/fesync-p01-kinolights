@@ -1,3 +1,43 @@
 @charset "utf-8";
 
 /* 관리자 계정 */
+
+/*카드*/
+.card-account {
+    padding: var(--spacing-24);
+
+    background-color: var(--color-surface);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+}
+
+/*위층, 아래층: 끝으로 벌리기*/
+.group-filter, .group-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/*표*/
+.table-account {
+    width: 100%;
+    margin: var(--spacing-16) 0;
+
+    border-collapse: collapse;
+}
+/*칸  여백, 가로줄*/
+.table-account th, .table-account td {
+    padding: var(--spacing-12);
+
+    border-bottom: 1px solid var(--color-border);
+
+    font-size: var(--font-size-small);
+    text-align: left;
+}
+
+.table-account th {
+    background-color: var(--color-bg);
+
+    font-weight: var(--font-weight-semibold);
+}
