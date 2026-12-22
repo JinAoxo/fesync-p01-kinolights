@@ -1,6 +1,70 @@
 @charset "utf-8";
 
 /* 탐색 */
+/* 왼쪽 필터 상단 검색 창 */
+.filter-sidebar .filter-search {
+    display: flex;
+    gap: var(--spacing-8);
+    margin-bottom: var(--spacing-16);
+}
+
+.filter-sidebar .filter-search .search-input {
+    flex: 1;
+    min-width: 0;
+    padding: var(--spacing-8) var(--spacing-12);
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+
+    font-size: var(--font-size-caption);
+    color: var(--color-text);
+
+    transition: border-color var(--transition-fast);
+}
+
+.filter-sidebar .filter-search .search-input::placeholder {
+    color: var(--color-text-sub);
+}
+
+.filter-sidebar .filter-search .search-input:focus-visible {
+    border-color: var(--color-primary);
+    outline: none;
+}
+
+.filter-sidebar .filter-search .btn-search {
+    flex-shrink: 0;
+    padding: var(--spacing-8) var(--spacing-12);
+
+    background-color: var(--color-primary);
+    border: none;
+    border-radius: var(--radius-card);
+
+    font-size: var(--font-size-caption);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+    white-space: nowrap;
+    cursor: pointer;
+
+    transition: opacity var(--transition-fast);
+}
+
+.filter-sidebar .filter-search .btn-search:hover,
+.filter-sidebar .filter-search .btn-search:focus-visible {
+    opacity: 0.9;
+}
+
+.filter-sidebar .filter-search .blind {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
 
 /* Page Title */
 .area-title {
@@ -27,7 +91,7 @@
 }
 
 /* 필터 상단 헤더 (필터 / 초기화) */
-.filter-header {
+.filter-sidebar .filter-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -39,14 +103,14 @@
     border-radius: var(--radius-card);
 }
 
-.filter-title {
+.filter-sidebar .filter-title {
     font-size: var(--font-size-base);
     font-weight: var(--font-weight-bold);
     color: var(--color-text);
 }
 
-.btn-reset,
-.btn-select-all {
+.filter-sidebar .btn-reset,
+.filter-sidebar .btn-select-all {
     font-size: var(--font-size-caption);
     color: var(--color-text-sub);
     cursor: pointer;
@@ -54,19 +118,19 @@
     transition: color var(--transition-fast);
 }
 
-.btn-reset:hover,
-.btn-reset:focus-visible,
-.btn-select-all:hover,
-.btn-select-all:focus-visible {
+.filter-sidebar .btn-reset:hover,
+.filter-sidebar .btn-reset:focus-visible,
+.filter-sidebar .btn-select-all:hover,
+.filter-sidebar .btn-select-all:focus-visible {
     color: var(--color-text);
 }
 
 /* 각 필터 그룹 (추천, 장르, 국가) */
-.filter-group {
+.filter-sidebar .filter-group {
     margin-bottom: var(--spacing-24);
 }
 
-.filter-group-header {
+.filter-sidebar .filter-group-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -74,14 +138,14 @@
     margin-bottom: var(--spacing-8);
 }
 
-.filter-group-title {
+.filter-sidebar .filter-group-title {
     font-size: var(--font-size-small);
     font-weight: var(--font-weight-semibold);
     color: var(--color-text-sub);
 }
 
 /* 필터 버튼들을 감싸는 공통 박스 */
-.filter-box {
+.filter-sidebar .filter-box {
     display: flex;
     flex-wrap: wrap;
     gap: var(--spacing-8);
@@ -93,23 +157,23 @@
 }
 
 /* 추천 박스: 버튼 3개 한 줄 나란히 배치 */
-.recommend-box {
+.filter-sidebar .recommend-box {
     flex-wrap: nowrap;
     gap: 6px;
 }
 
-.recommend-box .btn-chip {
+.filter-sidebar .recommend-box .btn-chip {
     padding: var(--spacing-4) var(--spacing-8);
     white-space: nowrap;
 }
 
 /* 장르 박스: 한 박스 안에서 위·아래 구역으로 분리 */
-.genre-box {
+.filter-sidebar .genre-box {
     display: block;
 }
 
 /* 장르 위쪽 (대분류) + 가운데 가로 구분선 */
-.genre-top {
+.filter-sidebar .genre-top {
     display: flex;
     flex-wrap: wrap;
     gap: var(--spacing-8);
@@ -120,14 +184,14 @@
 }
 
 /* 장르 아래쪽 (세부 장르) */
-.genre-bottom {
+.filter-sidebar .genre-bottom {
     display: flex;
     flex-wrap: wrap;
     gap: var(--spacing-8);
 }
 
-/* 대분류 네모 버튼 */
-.btn-rect {
+/* 대분류 네모 버튼 (리뷰 반영: .filter-sidebar 범위 제한) */
+.filter-sidebar .genre-top>.btn-rect {
     padding: var(--spacing-8) var(--spacing-12);
 
     background-color: var(--color-surface);
@@ -141,18 +205,18 @@
     transition: border-color var(--transition-fast);
 }
 
-.btn-rect:hover,
-.btn-rect:focus-visible {
+.filter-sidebar .genre-top>.btn-rect:hover,
+.filter-sidebar .genre-top>.btn-rect:focus-visible {
     border-color: var(--color-text-sub);
 }
 
-.btn-rect[aria-pressed="true"] {
+.filter-sidebar .genre-top>.btn-rect[aria-pressed="true"] {
     background-color: var(--color-primary);
     border-color: var(--color-primary);
 }
 
-/* 타원형(알약 모양) 칩 버튼 */
-.btn-chip {
+/* 타원형(알약 모양) 칩 버튼 (왼쪽 사이드바 + 오른쪽 서브 필터 공용) */
+.explore-layout .btn-chip {
     padding: var(--spacing-4) var(--spacing-12);
 
     background-color: var(--color-surface);
@@ -166,12 +230,12 @@
     transition: border-color var(--transition-fast);
 }
 
-.btn-chip:hover,
-.btn-chip:focus-visible {
+.explore-layout .btn-chip:hover,
+.explore-layout .btn-chip:focus-visible {
     border-color: var(--color-text-sub);
 }
 
-.btn-chip[aria-pressed="true"] {
+.explore-layout .btn-chip[aria-pressed="true"] {
     background-color: var(--color-primary);
     border-color: var(--color-primary);
 }
@@ -183,14 +247,14 @@
 }
 
 /* OTT Filter (로고 아이콘 포함) */
-.group-filter {
+.explore-content .group-filter {
     display: flex;
     flex-wrap: wrap;
     gap: var(--spacing-8);
     margin-bottom: var(--spacing-24);
 }
 
-.group-filter .btn-filter {
+.explore-content .group-filter .btn-filter {
     display: flex;
     align-items: center;
     gap: 6px;
@@ -208,35 +272,35 @@
 }
 
 /* OTT 플랫폼 아이콘 크기 */
-.group-filter .btn-filter img {
+.explore-content .group-filter .btn-filter img {
     flex-shrink: 0;
     width: 20px;
     height: 20px;
 }
 
-.group-filter .btn-filter:hover,
-.group-filter .btn-filter:focus-visible {
+.explore-content .group-filter .btn-filter:hover,
+.explore-content .group-filter .btn-filter:focus-visible {
     border-color: var(--color-text-sub);
 }
 
-.group-filter .btn-filter[aria-pressed="true"] {
+.explore-content .group-filter .btn-filter[aria-pressed="true"] {
     background-color: var(--color-primary);
     border-color: var(--color-primary);
 }
 
-/* Tab Menu (카테고리 탭) */
-.tab-menu {
+/* Tab Menu (카테고리 탭 — 리뷰 반영: .explore-content 범위 제한) */
+.explore-content .tab-menu {
     margin-bottom: var(--spacing-16);
 
     border-bottom: 1px solid var(--color-border);
 }
 
-.tab-menu ul {
+.explore-content .tab-menu ul {
     display: flex;
     flex-wrap: wrap;
 }
 
-.tab-menu .btn-tab {
+.explore-content .tab-menu .btn-tab {
     display: block;
     position: relative;
     padding: var(--spacing-12) var(--spacing-16);
@@ -248,14 +312,14 @@
     transition: color var(--transition-fast);
 }
 
-.tab-menu .btn-tab:hover,
-.tab-menu .btn-tab:focus-visible,
-.tab-menu .btn-tab[aria-current="page"] {
+.explore-content .tab-menu .btn-tab:hover,
+.explore-content .tab-menu .btn-tab:focus-visible,
+.explore-content .tab-menu .btn-tab[aria-current="page"] {
     color: var(--color-text);
 }
 
 /* 활성 탭 하단 강조선 */
-.tab-menu .btn-tab[aria-current="page"]::after {
+.explore-content .tab-menu .btn-tab[aria-current="page"]::after {
     position: absolute;
     right: 0;
     bottom: -1px;
@@ -268,28 +332,28 @@
 }
 
 /* 상단 서브 필터 */
-.sub-filter-list {
+.explore-content .sub-filter-list {
     display: flex;
     flex-wrap: wrap;
     gap: var(--spacing-8);
     margin-bottom: var(--spacing-24);
 }
 
-/* 목록 상단 바 (작품 목록 제목 / 정렬 드롭다운) */
-.list-header {
+/* 목록 상단 바 (작품 목록 제목 / 정렬 드롭다운 — 리뷰 반영: .explore-content 범위 제한) */
+.explore-content .list-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: var(--spacing-16);
 }
 
-.list-title {
+.explore-content .list-header .list-title {
     font-size: var(--font-size-small);
     font-weight: var(--font-weight-semibold);
     color: var(--color-text-sub);
 }
 
-.sort-select {
+.explore-content .list-header .sort-select {
     padding: var(--spacing-4) var(--spacing-12);
 
     background-color: var(--color-surface);
@@ -301,20 +365,20 @@
 }
 
 /* Poster List (PC: 5열 그리드) */
-.list-poster {
+.explore-content .list-poster {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: var(--spacing-16);
 }
 
-.card-movie {
+.explore-content .card-movie {
     display: flex;
     flex-direction: column;
     gap: var(--spacing-4);
 }
 
 /* 포스터 자리 (이미지 추가 예정) */
-.card-movie .img-poster {
+.explore-content .card-movie .img-poster {
     display: block;
     aspect-ratio: var(--ratio-poster);
     margin-bottom: var(--spacing-4);
@@ -323,12 +387,12 @@
     border-radius: var(--radius-card);
 }
 
-.card-movie .title-card {
+.explore-content .card-movie .title-card {
     font-size: var(--font-size-small);
     font-weight: var(--font-weight-semibold);
 }
 
-.card-movie .text-platform {
+.explore-content .card-movie .text-platform {
     display: flex;
     align-items: center;
     gap: var(--spacing-4);
@@ -339,14 +403,14 @@
     color: var(--color-primary);
 }
 
-.card-movie .text-platform img {
+.explore-content .card-movie .text-platform img {
     flex-shrink: 0;
     width: var(--icon-size-small);
     height: var(--icon-size-small);
 }
 
-.card-movie:hover .title-card,
-.card-movie:focus-visible .title-card {
+.explore-content .card-movie:hover .title-card,
+.explore-content .card-movie:focus-visible .title-card {
     text-decoration: underline;
 }
 
@@ -364,7 +428,7 @@
         width: 100%;
     }
 
-    .list-poster {
+    .explore-content .list-poster {
         grid-template-columns: repeat(3, 1fr);
         gap: var(--spacing-12);
     }

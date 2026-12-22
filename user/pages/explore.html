@@ -19,7 +19,14 @@
 		<h2>탐색</h2>
 		<div class="explore-layout">
 			<!-- ==================== 왼쪽 필터 사이드바 ==================== -->
+
 			<aside class="filter-sidebar">
+				<!-- 추가할 왼쪽 상단 검색 창 -->
+				<form class="filter-search" role="search">
+					<label for="filter-search-input" class="blind">작품 검색</label>
+					<input type="search" id="filter-search-input" class="search-input" placeholder="작품, 감독, 배우 검색">
+					<button type="submit" class="btn-search">검색</button>
+				</form>
 				<!-- 필터 상단 타이틀 & 초기화 버튼 -->
 				<div class="filter-header">
 					<h3 class="filter-title">필터</h3>
@@ -48,47 +55,57 @@
 					<div class="filter-box genre-box">
 						<!-- 장르 위쪽: 대분류 (네모 버튼) -->
 						<div class="genre-top">
-							<button type="button" class="btn-rect" aria-pressed="false">영화 · 드라마</button>
-							<button type="button" class="btn-rect" aria-pressed="false">애니메이션</button>
-							<button type="button" class="btn-rect" aria-pressed="false">예능</button>
-							<button type="button" class="btn-rect" aria-pressed="false">시사/교양</button>
-							<button type="button" class="btn-rect" aria-pressed="false">공연</button>
+							<button type="button" class="btn-rect" data-type="영화 · 드라마" aria-pressed="false">영화 ·
+								드라마</button>
+							<button type="button" class="btn-rect" data-type="애니메이션" aria-pressed="false">애니메이션</button>
+							<button type="button" class="btn-rect" data-type="예능" aria-pressed="false">예능</button>
+							<button type="button" class="btn-rect" data-type="시사/교양" aria-pressed="false">시사/교양</button>
+							<button type="button" class="btn-rect" data-type="공연" aria-pressed="false">공연</button>
 						</div>
 
 						<!-- 장르 아래쪽: 세부 장르 (타원형 버튼) -->
 						<div class="genre-bottom">
-							<button type="button" class="btn-chip" aria-pressed="false">액션</button>
-							<button type="button" class="btn-chip" aria-pressed="false">SF</button>
-							<button type="button" class="btn-chip" aria-pressed="false">판타지</button>
-							<button type="button" class="btn-chip" aria-pressed="false">스릴러</button>
-							<button type="button" class="btn-chip" aria-pressed="false">미스터리</button>
-							<button type="button" class="btn-chip" aria-pressed="false">어드벤처</button>
-							<button type="button" class="btn-chip" aria-pressed="false">뮤지컬</button>
-							<button type="button" class="btn-chip" aria-pressed="false">코미디</button>
-							<button type="button" class="btn-chip" aria-pressed="false">멜로/로맨스</button>
-							<button type="button" class="btn-chip" aria-pressed="false">서사/드라마</button>
-							<button type="button" class="btn-chip" aria-pressed="false">애니메이션</button>
-							<button type="button" class="btn-chip" aria-pressed="false">공포(호러)</button>
-							<button type="button" class="btn-chip" aria-pressed="false">다큐멘터리</button>
-							<button type="button" class="btn-chip" aria-pressed="false">성인</button>
-							<button type="button" class="btn-chip" aria-pressed="false">범죄</button>
-							<button type="button" class="btn-chip" aria-pressed="false">서부극(웨스턴)</button>
-							<button type="button" class="btn-chip" aria-pressed="false">무협</button>
-							<button type="button" class="btn-chip" aria-pressed="false">사극/시대물</button>
-							<button type="button" class="btn-chip" aria-pressed="false">키즈</button>
-							<button type="button" class="btn-chip" aria-pressed="false">버라이어티</button>
-							<button type="button" class="btn-chip" aria-pressed="false">토크쇼</button>
-							<button type="button" class="btn-chip" aria-pressed="false">서바이벌</button>
-							<button type="button" class="btn-chip" aria-pressed="false">리얼리티</button>
-							<button type="button" class="btn-chip" aria-pressed="false">스탠드업 코미디</button>
-							<button type="button" class="btn-chip" aria-pressed="false">역사</button>
-							<button type="button" class="btn-chip" aria-pressed="false">시사</button>
-							<button type="button" class="btn-chip" aria-pressed="false">교양</button>
-							<button type="button" class="btn-chip" aria-pressed="false">시상식</button>
-							<button type="button" class="btn-chip" aria-pressed="false">콘서트</button>
-							<button type="button" class="btn-chip" aria-pressed="false">음악회</button>
-							<button type="button" class="btn-chip" aria-pressed="false">연극</button>
-							<button type="button" class="btn-chip" aria-pressed="false">오페라</button>
+							<button type="button" class="btn-chip" data-genre="액션" aria-pressed="false">액션</button>
+							<button type="button" class="btn-chip" data-genre="SF" aria-pressed="false">SF</button>
+							<button type="button" class="btn-chip" data-genre="판타지" aria-pressed="false">판타지</button>
+							<button type="button" class="btn-chip" data-genre="스릴러" aria-pressed="false">스릴러</button>
+							<button type="button" class="btn-chip" data-genre="미스터리" aria-pressed="false">미스터리</button>
+							<button type="button" class="btn-chip" data-genre="어드벤처" aria-pressed="false">어드벤처</button>
+							<button type="button" class="btn-chip" data-genre="뮤지컬" aria-pressed="false">뮤지컬</button>
+							<button type="button" class="btn-chip" data-genre="코미디" aria-pressed="false">코미디</button>
+							<button type="button" class="btn-chip" data-genre="멜로/로맨스"
+								aria-pressed="false">멜로/로맨스</button>
+							<button type="button" class="btn-chip" data-genre="서사/드라마"
+								aria-pressed="false">서사/드라마</button>
+							<button type="button" class="btn-chip" data-genre="애니메이션"
+								aria-pressed="false">애니메이션</button>
+							<button type="button" class="btn-chip" data-genre="공포(호러)"
+								aria-pressed="false">공포(호러)</button>
+							<button type="button" class="btn-chip" data-genre="다큐멘터리"
+								aria-pressed="false">다큐멘터리</button>
+							<button type="button" class="btn-chip" data-genre="성인" aria-pressed="false">성인</button>
+							<button type="button" class="btn-chip" data-genre="범죄" aria-pressed="false">범죄</button>
+							<button type="button" class="btn-chip" data-genre="서부극(웨스턴)"
+								aria-pressed="false">서부극(웨스턴)</button>
+							<button type="button" class="btn-chip" data-genre="무협" aria-pressed="false">무협</button>
+							<button type="button" class="btn-chip" data-genre="사극/시대물"
+								aria-pressed="false">사극/시대물</button>
+							<button type="button" class="btn-chip" data-genre="키즈" aria-pressed="false">키즈</button>
+							<button type="button" class="btn-chip" data-genre="버라이어티"
+								aria-pressed="false">버라이어티</button>
+							<button type="button" class="btn-chip" data-genre="토크쇼" aria-pressed="false">토크쇼</button>
+							<button type="button" class="btn-chip" data-genre="서바이벌" aria-pressed="false">서바이벌</button>
+							<button type="button" class="btn-chip" data-genre="리얼리티" aria-pressed="false">리얼리티</button>
+							<button type="button" class="btn-chip" data-genre="스탠드업 코미디" aria-pressed="false">스탠드업
+								코미디</button>
+							<button type="button" class="btn-chip" data-genre="역사" aria-pressed="false">역사</button>
+							<button type="button" class="btn-chip" data-genre="시사" aria-pressed="false">시사</button>
+							<button type="button" class="btn-chip" data-genre="교양" aria-pressed="false">교양</button>
+							<button type="button" class="btn-chip" data-genre="시상식" aria-pressed="false">시상식</button>
+							<button type="button" class="btn-chip" data-genre="콘서트" aria-pressed="false">콘서트</button>
+							<button type="button" class="btn-chip" data-genre="음악회" aria-pressed="false">음악회</button>
+							<button type="button" class="btn-chip" data-genre="연극" aria-pressed="false">연극</button>
+							<button type="button" class="btn-chip" data-genre="오페라" aria-pressed="false">오페라</button>
 						</div>
 					</div>
 				</div>
@@ -100,12 +117,12 @@
 						<button type="button" class="btn-select-all">✓ 전체 선택</button>
 					</div>
 					<div class="filter-box">
-						<button type="button" class="btn-chip" aria-pressed="false">한국</button>
-						<button type="button" class="btn-chip" aria-pressed="false">미국</button>
-						<button type="button" class="btn-chip" aria-pressed="false">일본</button>
-						<button type="button" class="btn-chip" aria-pressed="false">영국</button>
-						<button type="button" class="btn-chip" aria-pressed="false">중국</button>
-						<button type="button" class="btn-chip" aria-pressed="false">프랑스</button>
+						<button type="button" class="btn-chip" data-country="한국" aria-pressed="false">한국</button>
+						<button type="button" class="btn-chip" data-country="미국" aria-pressed="false">미국</button>
+						<button type="button" class="btn-chip" data-country="일본" aria-pressed="false">일본</button>
+						<button type="button" class="btn-chip" data-country="영국" aria-pressed="false">영국</button>
+						<button type="button" class="btn-chip" data-country="중국" aria-pressed="false">중국</button>
+						<button type="button" class="btn-chip" data-country="프랑스" aria-pressed="false">프랑스</button>
 					</div>
 				</div>
 			</aside>
@@ -114,44 +131,44 @@
 			<section class="explore-content">
 				<!-- 1줄: OTT 플랫폼 필터 (로고 이미지 포함) -->
 				<div class="group-filter">
-					<button type="button" class="btn-filter" aria-pressed="true">전체</button>
-					<button type="button" class="btn-filter" aria-pressed="false">
+					<button type="button" class="btn-filter" data-platform="all" aria-pressed="true">전체</button>
+					<button type="button" class="btn-filter" data-platform="netflix" aria-pressed="false">
 						<img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="20"
 							height="20" />넷플릭스
 					</button>
-					<button type="button" class="btn-filter" aria-pressed="false">
+					<button type="button" class="btn-filter" data-platform="tving" aria-pressed="false">
 						<img src="../../assets/images/common/platform/icon-platform-tving.svg" alt="" width="20"
 							height="20" />티빙
 					</button>
-					<button type="button" class="btn-filter" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-coupang.svg" alt="" width="20"
+					<button type="button" class="btn-filter" data-platform="coupang-play" aria-pressed="false">
+						<img src="../../assets/images/common/platform/icon-platform-coupang-play.svg" alt="" width="20"
 							height="20" />쿠팡플레이
 					</button>
-					<button type="button" class="btn-filter" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-disney.svg" alt="" width="20"
+					<button type="button" class="btn-filter" data-platform="disney-plus" aria-pressed="false">
+						<img src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" width="20"
 							height="20" />디즈니+
 					</button>
-					<button type="button" class="btn-filter" aria-pressed="false">
+					<button type="button" class="btn-filter" data-platform="wavve" aria-pressed="false">
 						<img src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="" width="20"
 							height="20" />웨이브
 					</button>
-					<button type="button" class="btn-filter" aria-pressed="false">
+					<button type="button" class="btn-filter" data-platform="laftel" aria-pressed="false">
 						<img src="../../assets/images/common/platform/icon-platform-laftel.svg" alt="" width="20"
 							height="20" />라프텔
 					</button>
-					<button type="button" class="btn-filter" aria-pressed="false">
+					<button type="button" class="btn-filter" data-platform="watcha" aria-pressed="false">
 						<img src="../../assets/images/common/platform/icon-platform-watcha.svg" alt="" width="20"
 							height="20" />왓챠
 					</button>
-					<button type="button" class="btn-filter" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-apple.svg" alt="" width="20"
+					<button type="button" class="btn-filter" data-platform="apple-tv" aria-pressed="false">
+						<img src="../../assets/images/common/platform/icon-platform-apple-tv.svg" alt="" width="20"
 							height="20" />Apple TV
 					</button>
-					<button type="button" class="btn-filter" aria-pressed="false">
+					<button type="button" class="btn-filter" data-platform="amazon-video" aria-pressed="false">
 						<img src="../../assets/images/common/platform/icon-platform-amazon-video.svg" alt="" width="20"
 							height="20" />아마존 프라임 비디오
 					</button>
-					<button type="button" class="btn-filter" aria-pressed="false">
+					<button type="button" class="btn-filter" data-platform="cinefox" aria-pressed="false">
 						<img src="../../assets/images/common/platform/icon-platform-cinefox.svg" alt="" width="20"
 							height="20" />씨네폭스
 					</button>
@@ -160,13 +177,13 @@
 				<!-- 2줄: 카테고리 탭 메뉴 -->
 				<nav class="tab-menu" aria-label="콘텐츠 분류">
 					<ul>
-						<li><a href="#" class="btn-tab" aria-current="page">전체</a></li>
-						<li><a href="#" class="btn-tab">영화</a></li>
-						<li><a href="#" class="btn-tab">드라마</a></li>
-						<li><a href="#" class="btn-tab">애니메이션</a></li>
-						<li><a href="#" class="btn-tab">예능</a></li>
-						<li><a href="#" class="btn-tab">시사/교양</a></li>
-						<li><a href="#" class="btn-tab">공연</a></li>
+						<li><a href="#" class="btn-tab" data-type="all" aria-current="page">전체</a></li>
+						<li><a href="#" class="btn-tab" data-type="영화">영화</a></li>
+						<li><a href="#" class="btn-tab" data-type="드라마">드라마</a></li>
+						<li><a href="#" class="btn-tab" data-type="애니메이션">애니메이션</a></li>
+						<li><a href="#" class="btn-tab" data-type="예능">예능</a></li>
+						<li><a href="#" class="btn-tab" data-type="시사/교양">시사/교양</a></li>
+						<li><a href="#" class="btn-tab" data-type="공연">공연</a></li>
 					</ul>
 				</nav>
 
@@ -188,8 +205,7 @@
 				</div>
 
 				<!-- 다음 단계: 여기에 5열 포스터 카드 그리드가 들어갑니다 -->
-			</section>
-			<!-- 여기에 상단 OTT 필터, 탭, 포스터 그리드가 들어갑니다 -->
+				<div class="list-poster"></div>
 			</section>
 		</div>
 	</main>
@@ -197,6 +213,7 @@
 	<!-- Footer -->
 	<div data-include="../_include/footer.html"></div>
 	<script src="../../assets/js/include.js"></script>
+	<script src="../js/explore.js"></script>
 </body>
 
 </html>
