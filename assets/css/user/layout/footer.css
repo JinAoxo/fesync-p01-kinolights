@@ -29,7 +29,7 @@
 
 #footer .footer-logo img {
 	width: auto;
-	height: 22px;
+	height: 26px;
 
 	opacity: 0.5;
 	filter: grayscale(100%); /* 로고 그레이스케일 처리 */
@@ -64,7 +64,9 @@
 }
 
 #footer .footer-copyright {
-	margin-top: var(--spacing-16);
+	margin-top: var(--spacing-8);
+
+	font-size: var(--font-size-caption);
 }
 
 /* App Store Buttons */
@@ -79,12 +81,13 @@
 	align-items: center;
 	justify-content: center;
 	gap: var(--spacing-8);
-	height: 48px;
-	padding: 0 var(--spacing-24);
+	height: 38px;
+	padding: 0 var(--spacing-16);
 
 	border: 1px solid var(--color-border);
 	border-radius: 999px;
 
+	font-size: var(--font-size-caption);
 	font-weight: var(--font-weight-semibold);
 	color: var(--color-text-sub);
 
@@ -94,6 +97,26 @@
 #footer .btn-store:hover {
 	border-color: var(--color-text-sub);
 	color: var(--color-text);
+}
+
+/* 스토어 아이콘: SVG를 mask로 사용하고 글자색(currentColor)으로 채움 (hover 시 글자와 함께 색 변경) */
+#footer .icon-store {
+	flex-shrink: 0;
+	width: 20px;
+	height: 20px;
+
+	background-color: currentColor;
+	mask-repeat: no-repeat;
+	mask-position: center;
+	mask-size: contain;
+}
+
+#footer .icon-apple {
+	mask-image: url("../../../images/user/icons/icon-apple.svg");
+}
+
+#footer .icon-playstore {
+	mask-image: url("../../../images/user/icons/icon-playstore.svg");
 }
 
 /* Responsive: Mobile (768px 미만) */
@@ -108,7 +131,7 @@
 	}
 
 	#footer .footer-logo img {
-		height: 18px;
+		height: 22px;
 	}
 
 	#footer .footer-menu li + li::before {
@@ -126,10 +149,5 @@
 	#footer .footer-app {
 		order: -1;
 		gap: var(--spacing-8);
-	}
-
-	#footer .btn-store {
-		height: 40px;
-		padding: 0 var(--spacing-16);
 	}
 }
