@@ -1,3 +1,44 @@
 @charset "utf-8";
 
-/* 메인 */
+/* ==========================================================================
+   [1. 화면 전체 기본 설정 및 본문 큰 틀]
+   - 화면 전체의 바탕색, 글씨체, 바깥 여백 등 기본 뼈대를 잡는 곳입니다.
+   ========================================================================== */
+
+body {
+	background-color: var(--color-bg); /* 화면 전체 바탕색 */
+	color: var(--color-text); /* 기본 글자색 */
+	font-family: var(--font-family-base); /* 기본 글씨체 (Pretendard) */
+	font-size: var(--font-size-base); /* 기본 글자 크기 (16px) */
+	font-weight: var(--font-weight-regular); /* 보통 글자 굵기 (400) */
+	line-height: var(--line-height-base); /* 글자 위아래 줄 간격 (1.5) */
+	min-width: 320px; /* 스마트폰 화면에서 320px 이하로 찌그러지지 않게 최소 가로 폭 고정 */
+}
+
+/* 본문 전체를 감싸는 가운데 큰 틀 */
+#main {
+	max-width: var(--layout-max-width); /* 화면이 너무 넓어지지 않게 최대 가로 폭 제한 */
+	margin: 0 auto; /* 화면 정가운데로 모으기 */
+	padding: var(--layout-padding-y) var(--layout-padding-x); /* 본문 상하좌우 안쪽 여백 */
+}
+
+/* 각 주제별 묶음(랭킹 구역, 배너 구역, 독점작 구역 등) 아래쪽 빈 공간 */
+.main-section {
+	margin-bottom: var(--spacing-48); /* 한 구역이 끝나고 다음 구역까지의 세로 간격 (48px) */
+}
+
+/* 주제 제목과 오른쪽 '더보기' 글자를 양쪽 끝에 나란히 놓는 줄 */
+.section-header {
+	display: flex; /* 안쪽 요소들을 가로로 나란히 배치 */
+	justify-content: space-between; /* 제목은 왼쪽 끝, 더보기는 오른쪽 끝으로 밀어서 정렬 */
+	align-items: center; /* 위아래 높이 가운데 맞춤 */
+	margin-bottom: var(--spacing-16); /* 제목 줄과 아래 선택 버튼 줄 사이의 간격 (16px) */
+}
+
+/* 주제 큰 제목 글자 (예: 구독 OTT 랭킹) */
+.section-title {
+	font-size: var(--font-size-section-title); /* 주제 제목 크기 (22px) */
+	font-weight: var(--font-weight-bold); /* 굵은 글씨 (700) */
+	line-height: var(--line-height-title); /* 제목 줄 간격 (1.4) */
+	color: var(--color-text); /* 제목 글자색 */
+}
