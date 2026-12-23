@@ -14,18 +14,20 @@
 }
 
 /* 사이드 바 메뉴 내부 여백 설정 */
-.ranking-sidebar li {
+.ranking-sidebar button {
+    width: 100%;
     padding: 16px 24px;
+    text-align: left;
 }
 
 /* 사이드 바 메뉴 호버 효과 설정 */
-.ranking-sidebar li:hover {
+.ranking-sidebar button:hover {
     border-radius: 8px;
     background-color: #333333;
 }
 
 /* 현재 선택된 랭킹 메뉴 스타일 */
-.ranking-sidebar li.selected {
+.ranking-sidebar li.selected button {
     border-radius: 8px;
     background-color: #405de6;
 }
@@ -71,7 +73,8 @@
     font-size: 32px;
     font-weight: bold;
     font-style: bold;
-    color: #000;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
 }
 
 /* 순위 변동 표시 기본 스타일 */
@@ -89,4 +92,18 @@
 /* 순위 하락 표시 색상 */
 .ranking-change.down {
     color: #405de6;
+}
+
+/* 영화 카드 링크 영역 설정 */
+.ranking-list li a {
+    display: block;
+    height: 100%;
+}
+
+/* 영화 포스터 크기 및 비율 설정 */
+.ranking-list li img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
 }
