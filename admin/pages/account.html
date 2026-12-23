@@ -18,28 +18,57 @@
 
 		<!-- Main -->
 		<main id="main">
-			<div>홈 &gt; 관리자 계정</div>
+			<nav aria-label="현재 위치">
+				<ol class="list-breadcrumb">
+					<li><a href="../index.html">홈</a></li>
+					<li>관리자 계정</li>
+				</ol>
+			</nav>
+
 			<div class="section title-page">
-				<h2>관리자 계정</h2>
-				<p>관리자 계정을 조회하고 관리할 수 있습니다.</p>
+				<span class="icon-title"></span>
+				<div>
+					<h2>관리자 계정</h2>
+					<p>관리자 계정을 조회하고 관리할 수 있습니다.</p>
+				</div>
 			</div>
 
-			<section class="section card-account">
+			<section class="section box-account">
 				<div class="group-filter">
 					<p>전체 n명</p>
-					<div>검색 등록</div>
+
+					<div class="group-action">
+						<input
+							type="search"
+							class="input-search"
+							placeholder="이름, 이메일로 검색"
+							aria-label="이름, 이메일로 검색"
+						/>
+
+						<select aria-label="권한 설정">
+							<option>전체 권한</option>
+						</select>
+
+						<select aria-label="상태">
+							<option>전체 상태</option>
+							<option>활성</option>
+							<option>비활성</option>
+						</select>
+
+						<button type="button" class="btn-primary">관리자 등록</button>
+					</div>
 				</div>
 
 				<table class="table-account">
 					<thead>
 						<tr>
-						<th>체크</th>
-						<th>이름</th>
-						<th>이메일</th>
-						<th>권한</th>
-						<th>상태</th>
-						<th>최근 로그인</th>
-						<th>관리</th>
+							<th>체크</th>
+							<th>이름</th>
+							<th>이메일</th>
+							<th>권한</th>
+							<th>상태</th>
+							<th>최근 로그인</th>
+							<th>관리</th>
 						</tr>
 					</thead>
 					<tbody>
@@ -54,14 +83,12 @@
 						</tr>
 					</tbody>
 				</table>
+
 				<div class="group-bottom">
-					<button type="button">선택삭제</button>
+					<button type="button" class="btn-delete">선택삭제</button>
 					<div>페이지 번호</div>
 				</div>
 			</section>
-			
-
-
 		</main>
 
 		<script src="../../assets/js/include.js"></script>

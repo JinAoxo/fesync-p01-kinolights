@@ -2,42 +2,137 @@
 
 /* 관리자 계정 */
 
-/*카드*/
-.card-account {
-    padding: var(--spacing-24);
+/* 경로 */
+.list-breadcrumb {
+	display: flex;
 
-    background-color: var(--color-surface);
+	font-size: var(--font-size-small);
+	list-style: none;
+}
+.list-breadcrumb li + li::before {
+	margin: 0 var(--spacing-8);
 
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-card);
+	content: ">";
+}
+
+/*큰 제목*/
+.title-page {
+	display: flex;
+	gap: var(--spacing-12);
+	align-items: flex-start;
+
+	margin-top: var(--spacing-16);
+}
+
+.title-page p {
+	margin-top: var(--spacing-4);
+
+	font-size: var(--font-size-small);
+}
+
+/*큰제목 왼쪽 아이콘  (좀 작은 느낌) */
+.icon-title {
+	width: 32px;
+	height: 32px;
+
+	background-color: var(--color-primary);
+
+	mask: url("../../assets/images/admin/icons/icon-user-shield.svg") center / contain no-repeat;
+}
+
+.box-account {
+	padding: var(--spacing-24);
+
+	background-color: var(--color-surface);
+
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-card);
 }
 
 /*위층, 아래층: 끝으로 벌리기*/
-.group-filter, .group-bottom {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+.group-filter,
+.group-bottom {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.group-action {
+	display: flex;
+	gap: var(--spacing-8);
+	align-items: center;
+}
+
+/*검색창, 권한, 상태*/
+.input-search,
+.group-action select {
+	height: 40px;
+	padding: 0 var(--spacing-12);
+
+	background-color: var(--color-surface);
+
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+}
+
+.input-search {
+	width: 240px;
+}
+
+.btn-primary {
+	height: 40px;
+	padding: 0 var(--spacing-16);
+
+	background-color: var(--color-primary);
+
+	border: 0;
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-semibold);
+	color: var(--color-surface);
+
+	cursor: pointer;
+}
+
+.btn-delete {
+	height: 40px;
+	padding: 0 var(--spacing-16);
+
+	background-color: #fff5f5; /*버튼 색 미지정 임의 결정*/
+
+	border: 1px solid var(--color-danger);
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+	color: var(--color-danger);
+
+	cursor: pointer;
 }
 
 /*표*/
 .table-account {
-    width: 100%;
-    margin: var(--spacing-16) 0;
+	width: 100%;
+	margin: var(--spacing-16) 0;
 
-    border-collapse: collapse;
+	border-collapse: collapse;
 }
+
 /*칸  여백, 가로줄*/
-.table-account th, .table-account td {
-    padding: var(--spacing-12);
+.table-account th,
+.table-account td {
+	padding: var(--spacing-12);
 
-    border-bottom: 1px solid var(--color-border);
+	border-bottom: 1px solid var(--color-border);
 
-    font-size: var(--font-size-small);
-    text-align: left;
+	font-size: var(--font-size-small);
+	text-align: left;
 }
 
 .table-account th {
-    background-color: var(--color-bg);
+	background-color: var(--color-bg);
 
-    font-weight: var(--font-weight-semibold);
+	font-weight: var(--font-weight-semibold);
 }
