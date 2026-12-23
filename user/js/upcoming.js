@@ -180,6 +180,8 @@ function createCard(item) {
 		poster.src = POSTER_PATH + item.poster;
 	}
 
+	// 누르면 해당 작품의 상세 페이지로 이동 (user/js/detail.js가 주소의 id로 작품을 찾음)
+	node.querySelector(".card-movie").href = "detail.html?id=" + item.id;
 	node.querySelector(".title-card").textContent = item.title;
 	var rating = node.querySelector(".text-rating");
 	rating.classList.add(getRatingClass(item.rating));
