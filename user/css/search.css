@@ -2,15 +2,56 @@
 
 /* 검색 */
 
+/* Page Title */
+.area-title {
+	margin-bottom: var(--spacing-32);
+}
+
+.area-title .title-page {
+	font-size: var(--font-size-page-title);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--line-height-title);
+}
+
+/* 좌우 2단 레이아웃: 왼쪽 검색창 + 오른쪽 인기 작품/검색 결과 */
+.search-layout {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--spacing-32);
+}
+
+/* ===== 왼쪽 검색 사이드바 ===== */
+.search-sidebar {
+	flex-shrink: 0;
+	width: 320px;
+}
+
 /* Search Form */
 .form-search {
 	display: flex;
 	gap: var(--spacing-8);
-	margin-bottom: var(--spacing-32);
+	margin-bottom: var(--spacing-24);
+}
+
+.form-search .search-input-wrap {
+	position: relative;
+	flex: 1;
+	min-width: 0;
+}
+
+.form-search .search-input-wrap .icon-search {
+	position: absolute;
+	top: 50%;
+	left: var(--spacing-12);
+	width: 18px;
+	height: 18px;
+	transform: translateY(-50%);
+	pointer-events: none;
 }
 
 .form-search .input-search {
 	flex: 1;
+	width: 100%;
 	min-width: 0;
 	height: 48px;
 	padding: 0 var(--spacing-16);
@@ -20,9 +61,21 @@
 	border-radius: var(--radius-input);
 
 	font-size: var(--font-size-base);
+	color: var(--color-text);
+
+	transition: border-color var(--transition-fast);
 }
 
-.form-search .input-search:focus {
+.form-search .search-input-wrap .input-search {
+	padding-left: 38px;
+}
+
+.form-search .input-search::placeholder {
+	color: var(--color-text-sub);
+}
+
+.form-search .input-search:focus,
+.form-search .input-search:focus-visible {
 	border-color: var(--color-primary);
 	outline: none;
 }
@@ -33,10 +86,88 @@
 	padding: 0 var(--spacing-24);
 
 	background-color: var(--color-primary);
+	border: none;
 	border-radius: var(--radius-button);
 
 	font-weight: var(--font-weight-semibold);
 	color: #ffffff;
+	white-space: nowrap;
+	cursor: pointer;
+
+	transition: opacity var(--transition-fast);
+}
+
+.form-search .btn-search-submit:hover,
+.form-search .btn-search-submit:focus-visible {
+	opacity: 0.9;
+}
+
+.form-search .blind {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+/* 앱 다운로드 배너 카드 */
+.search-sidebar .banner-app {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-12);
+	padding: var(--spacing-16);
+
+	background-color: var(--color-surface);
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-card);
+
+	transition: border-color var(--transition-fast);
+}
+
+.search-sidebar .banner-app:hover,
+.search-sidebar .banner-app:focus-visible {
+	border-color: var(--color-text-sub);
+}
+
+.search-sidebar .banner-app-icon {
+	flex-shrink: 0;
+	width: 40px;
+	height: 40px;
+	overflow: hidden;
+	border-radius: 10px;
+}
+
+.search-sidebar .banner-app-icon img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.search-sidebar .banner-app-text {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.search-sidebar .title-banner {
+	font-size: var(--font-size-caption);
+	font-weight: var(--font-weight-semibold);
+	color: var(--color-text);
+}
+
+.search-sidebar .link-download {
+	font-size: 11px;
+	color: var(--color-primary);
+}
+
+/* ===== 오른쪽 콘텐츠 영역 ===== */
+.search-content {
+	flex: 1;
+	min-width: 0;
 }
 
 .title-section {
@@ -45,4 +176,154 @@
 	font-size: var(--font-size-section-title);
 	font-weight: var(--font-weight-bold);
 	line-height: var(--line-height-title);
+}
+
+/* Poster List (PC: 5열 그리드) */
+.search-content .list-poster {
+	display: grid;
+	grid-template-columns: repeat(5, 1fr);
+	gap: var(--spacing-16);
+}
+
+.search-content .card-movie {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-4);
+}
+
+.search-content .card-movie .img-poster {
+	position: relative;
+	display: block;
+	aspect-ratio: var(--ratio-poster);
+	margin-bottom: var(--spacing-4);
+	overflow: hidden;
+
+	background-color: var(--color-surface);
+	border-radius: var(--radius-card);
+}
+
+.search-content .card-movie .img-poster>img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+/* 포스터 좌측 상단 OTT 로고 배지 */
+.search-content .card-movie .badge-platform {
+	position: absolute;
+	top: var(--spacing-8);
+	left: var(--spacing-8);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 24px;
+	height: 24px;
+	overflow: hidden;
+
+	background-color: rgba(0, 0, 0, 0.7);
+	border-radius: 50%;
+}
+
+.search-content .card-movie .badge-platform img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.search-content .card-movie .title-card {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-semibold);
+	color: var(--color-text);
+}
+
+/* 평점 (신호등 동그라미 + 숫자) */
+.search-content .card-movie .text-rating {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+
+	font-size: var(--font-size-caption);
+	font-weight: var(--font-weight-semibold);
+}
+
+.search-content .card-movie .dot-rating {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background-color: var(--color-text-sub);
+}
+
+.search-content .card-movie .text-rating.rating-high {
+	color: #22c55e;
+}
+
+.search-content .card-movie .text-rating.rating-high .dot-rating {
+	background-color: #22c55e;
+}
+
+.search-content .card-movie .text-rating.rating-mid {
+	color: #eab308;
+}
+
+.search-content .card-movie .text-rating.rating-mid .dot-rating {
+	background-color: #eab308;
+}
+
+.search-content .card-movie .text-rating.rating-low {
+	color: #ef4444;
+}
+
+.search-content .card-movie .text-rating.rating-low .dot-rating {
+	background-color: #ef4444;
+}
+
+.search-content .card-movie .text-rating.rating-none {
+	color: var(--color-text-sub);
+}
+
+/* 하단 해시태그/랭킹 문구 */
+.search-content .card-movie .text-tag {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+
+	font-size: var(--font-size-caption);
+	color: var(--color-text-sub);
+}
+
+.search-content .card-movie:hover .title-card,
+.search-content .card-movie:focus-visible .title-card {
+	text-decoration: underline;
+}
+
+/* 빈 목록 안내 문구 */
+.search-content .text-empty {
+	grid-column: 1 / -1;
+	padding: 60px 0;
+	text-align: center;
+	color: var(--color-text-sub);
+}
+
+/* ===== Responsive (모바일: 1단 전환, 포스터 3열) ===== */
+@media (width < 768px) {
+	.area-title .title-page {
+		font-size: 24px;
+	}
+
+	.search-layout {
+		flex-direction: column;
+	}
+
+	.search-sidebar {
+		width: 100%;
+	}
+
+	.search-content .list-poster {
+		grid-template-columns: repeat(3, 1fr);
+		gap: var(--spacing-12);
+	}
 }

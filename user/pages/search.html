@@ -16,12 +16,60 @@
 
 	<!-- Main -->
 	<main id="main">
-		<h2>검색</h2>
+		<div class="area-title">
+			<h2 class="title-page">검색</h2>
+		</div>
+
+		<div class="search-layout">
+			<!-- ==================== 왼쪽 검색 사이드바 ==================== -->
+			<aside class="search-sidebar">
+				<form class="form-search" role="search">
+					<div class="search-input-wrap">
+						<label for="search-input" class="blind">작품, 인물 검색</label>
+						<input type="search" id="search-input" class="input-search" placeholder="작품, 인물을 검색해보세요" />
+					</div>
+					<button type="submit" class="btn-search-submit">검색</button>
+				</form>
+
+			</aside>
+
+			<!-- ==================== 오른쪽 콘텐츠 영역 ==================== -->
+			<section class="search-content">
+				<h3 class="title-section" id="search-list-title">오늘의 인기 작품</h3>
+
+				<!-- 작품 카드 그리드 -->
+				<div class="list-poster"></div>
+
+				<!-- JS가 cloneNode(true)로 복제해 쓰는 숨긴 틀 -->
+				<div class="wrap-template" hidden>
+					<article class="card-movie">
+						<a href="#">
+							<div class="img-poster">
+								<img src="" alt="" />
+								<span class="badge-platform">
+									<img src="" alt="" width="24" height="24" />
+								</span>
+							</div>
+							<div class="info-card">
+								<h4 class="title-card"></h4>
+								<p class="text-rating">
+									<span class="dot-rating" aria-hidden="true"></span>
+									<span class="text-score"></span>
+								</p>
+								<p class="text-tag"></p>
+							</div>
+						</a>
+					</article>
+					<p class="text-empty"></p>
+				</div>
+			</section>
+		</div>
 	</main>
 
 	<!-- Footer -->
 	<div data-include="../_include/footer.html"></div>
 	<script src="../../assets/js/include.js"></script>
+	<script src="../js/search.js"></script>
 </body>
 
 </html>

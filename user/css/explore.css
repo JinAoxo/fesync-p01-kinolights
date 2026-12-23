@@ -1,11 +1,18 @@
 @charset "utf-8";
 
 /* 탐색 */
-/* 왼쪽 필터 상단 검색 창 */
-.filter-sidebar .filter-search {
+/* 왼쪽 필터 상단 검색 창 + 모바일 필터 토글 버튼 */
+.filter-sidebar .filter-top-bar {
     display: flex;
     gap: var(--spacing-8);
     margin-bottom: var(--spacing-16);
+}
+
+.filter-sidebar .filter-search {
+    display: flex;
+    flex: 1;
+    gap: var(--spacing-8);
+    min-width: 0;
 }
 
 .filter-sidebar .filter-search .search-input {
@@ -66,6 +73,23 @@
     border: 0;
 }
 
+/* 모바일 전용 필터 접기/펼치기 버튼 (PC에서는 숨김) */
+.filter-sidebar .btn-filter-toggle {
+    display: none;
+    flex-shrink: 0;
+    padding: var(--spacing-8) var(--spacing-12);
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+
+    font-size: var(--font-size-caption);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
 /* Page Title */
 .area-title {
     margin-bottom: var(--spacing-32);
@@ -111,6 +135,9 @@
 
 .filter-sidebar .btn-reset,
 .filter-sidebar .btn-select-all {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
     font-size: var(--font-size-caption);
     color: var(--color-text-sub);
     cursor: pointer;
@@ -125,7 +152,7 @@
     color: var(--color-text);
 }
 
-/* 각 필터 그룹 (추천, 장르, 국가) */
+/* 각 필터 그룹 */
 .filter-sidebar .filter-group {
     margin-bottom: var(--spacing-24);
 }
@@ -154,6 +181,12 @@
     background-color: var(--color-surface);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-card);
+}
+
+/* 슬라이더가 들어가는 세로형 필터 박스 */
+.filter-sidebar .filter-box-column {
+    flex-direction: column;
+    gap: var(--spacing-16);
 }
 
 /* 추천 박스: 버튼 3개 한 줄 나란히 배치 */
@@ -190,7 +223,7 @@
     gap: var(--spacing-8);
 }
 
-/* 대분류 네모 버튼 (리뷰 반영: .filter-sidebar 범위 제한) */
+/* 대분류 네모 버튼 */
 .filter-sidebar .genre-top>.btn-rect {
     padding: var(--spacing-8) var(--spacing-12);
 
@@ -238,6 +271,103 @@
 .explore-layout .btn-chip[aria-pressed="true"] {
     background-color: var(--color-primary);
     border-color: var(--color-primary);
+}
+
+/* ===== 범위 슬라이더 (키노평점, 공개연도, 글로벌 평점, 가격, 상영시간) ===== */
+.filter-sidebar .range-block {
+    width: 100%;
+}
+
+.filter-sidebar .range-label {
+    display: block;
+    margin-bottom: var(--spacing-8);
+
+    font-size: var(--font-size-caption);
+    color: var(--color-text-sub);
+}
+
+/* 양쪽 핸들이 겹쳐 올라가는 트랙 */
+.filter-sidebar .range-track-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 20px;
+    cursor: pointer;
+}
+
+/* 실제 보이는 선 (JS가 계산한 그라디언트를 --range-bg로 주입) */
+.filter-sidebar .range-track-wrap::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 0;
+    left: 0;
+    height: 4px;
+    transform: translateY(-50%);
+
+    background: var(--range-bg, var(--color-primary));
+    border-radius: 999px;
+}
+
+/* 두 개의 range input을 겹쳐 배치 */
+.filter-sidebar .filter-range {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+
+    background: transparent;
+    -webkit-appearance: none;
+    appearance: none;
+    pointer-events: none;
+}
+
+/* 흰색 동그라미 핸들 (크롬/엣지/사파리) */
+.filter-sidebar .filter-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+
+    background-color: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+/* 흰색 동그라미 핸들 (파이어폭스) */
+.filter-sidebar .filter-range::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+
+    background-color: #ffffff;
+    border: none;
+    border-radius: 50%;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+/* 최소/최대 숫자 양 끝 정렬 */
+.filter-sidebar .range-minmax {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: var(--spacing-4);
+
+    font-size: 11px;
+    color: var(--color-text-sub);
+}
+
+.filter-sidebar .range-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-8);
 }
 
 /* ===== 오른쪽 콘텐츠 영역 ===== */
@@ -288,7 +418,7 @@
     border-color: var(--color-primary);
 }
 
-/* Tab Menu (카테고리 탭 — 리뷰 반영: .explore-content 범위 제한) */
+/* Tab Menu (카테고리 탭) */
 .explore-content .tab-menu {
     margin-bottom: var(--spacing-16);
 
@@ -339,7 +469,7 @@
     margin-bottom: var(--spacing-24);
 }
 
-/* 목록 상단 바 (작품 목록 제목 / 정렬 드롭다운 — 리뷰 반영: .explore-content 범위 제한) */
+/* 목록 상단 바 (작품 목록 제목 / 정렬 드롭다운) */
 .explore-content .list-header {
     display: flex;
     justify-content: space-between;
@@ -377,19 +507,54 @@
     gap: var(--spacing-4);
 }
 
-/* 포스터 자리 (이미지 추가 예정) */
+/* 포스터 이미지 */
 .explore-content .card-movie .img-poster {
     display: block;
     aspect-ratio: var(--ratio-poster);
     margin-bottom: var(--spacing-4);
+    overflow: hidden;
 
     background-color: var(--color-surface);
     border-radius: var(--radius-card);
 }
 
+.explore-content .card-movie .img-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 .explore-content .card-movie .title-card {
     font-size: var(--font-size-small);
     font-weight: var(--font-weight-semibold);
+}
+
+/* 평점 색상 (신호등 지수) */
+.explore-content .card-movie .text-rating {
+    font-size: var(--font-size-caption);
+    font-weight: var(--font-weight-semibold);
+}
+
+.explore-content .card-movie .text-rating.rating-high {
+    color: #22c55e;
+}
+
+.explore-content .card-movie .text-rating.rating-mid {
+    color: #eab308;
+}
+
+.explore-content .card-movie .text-rating.rating-low {
+    color: #ef4444;
+}
+
+.explore-content .card-movie .text-rating.rating-none {
+    color: var(--color-text-sub);
+}
+
+/* 장르 */
+.explore-content .card-movie .text-genre {
+    font-size: var(--font-size-caption);
+    color: var(--color-text-sub);
 }
 
 .explore-content .card-movie .text-platform {
@@ -414,7 +579,15 @@
     text-decoration: underline;
 }
 
-/* ===== Responsive (모바일: 1단 전환, 포스터 3열) ===== */
+/* 빈 목록 안내 문구 */
+.explore-content .text-empty {
+    grid-column: 1 / -1;
+    padding: 60px 0;
+    text-align: center;
+    color: var(--color-text-sub);
+}
+
+/* ===== Responsive (모바일: 1단 전환, 필터 접기/펼치기, 포스터 3열) ===== */
 @media (width < 768px) {
     .area-title .title-page {
         font-size: 24px;
@@ -426,6 +599,23 @@
 
     .filter-sidebar {
         width: 100%;
+    }
+
+    /* 모바일에서만 필터 열기/닫기 버튼 표시 */
+    .filter-sidebar .btn-filter-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* 모바일에서는 기본적으로 필터 상세 접기 */
+    .filter-sidebar .filter-detail {
+        display: none;
+    }
+
+    /* JS가 .is-open 클래스를 붙이면 펼쳐짐 */
+    .filter-sidebar .filter-detail.is-open {
+        display: block;
     }
 
     .explore-content .list-poster {
