@@ -10,7 +10,8 @@
 	<link rel="stylesheet" href="../css/mypage.css" />
 </head>
 
-<body>
+<!-- is-login: 헤더 로그인 버튼 대신 프로필 버튼 표시 -->
+<body class="is-login">
 	<!-- Header -->
 	<div data-include="../_include/header.html"></div>
 
@@ -29,7 +30,7 @@
 				<!-- 프로필 이미지 추가 예정 (현재는 닉네임 첫 글자 표시) -->
 				<span class="img-profile">F</span>
 				<div class="text-profile">
-					<!-- 화살표 아이콘 이미지 추가 예정 / 프로필 수정 페이지 추가 예정 -->
+					<!-- 프로필 수정 페이지 추가 예정 -->
 					<a href="#" class="link-name">FE_SYNC</a>
 					<ul class="list-follow">
 						<li>팔로워 <strong>0</strong></li>
@@ -46,10 +47,10 @@
 				<li><a href="#"><strong>0</strong> 봤어요</a></li>
 			</ul>
 
-			<!-- 메뉴: 화살표 아이콘 이미지 추가 예정 / 각 상세 페이지 추가 예정 -->
+			<!-- 메뉴: 각 상세 페이지 추가 예정 -->
 			<ul class="list-menu">
 				<li>
-					<a href="#">
+					<a href="#" class="link-menu">
 						<span class="text-menu">본 작품 캘린더</span>
 						<span class="text-value">0</span>
 					</a>
@@ -58,18 +59,19 @@
 
 			<ul class="list-menu">
 				<li>
-					<a href="#">
+					<a href="#" class="link-menu">
 						<span class="text-menu">작성한 리뷰</span>
 						<span class="text-value">0</span>
 					</a>
 				</li>
 				<li>
-					<a href="#">
+					<a href="#" class="link-menu">
 						<span class="text-menu">관심 없어요</span>
 					</a>
 				</li>
 				<li>
-					<a href="#">
+					<!-- 구독 중인 OTT 팝업 열기: 헤더 + 버튼과 같은 팝업 (user/_include/header.html, user/js/common.js) -->
+					<button type="button" class="link-menu" aria-haspopup="dialog" aria-controls="modal-ott" aria-expanded="false" data-modal-open="modal-ott">
 						<span class="text-menu">구독 중인 서비스</span>
 						<span class="list-ott-icon">
 							<img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" width="20" height="20" />
@@ -77,10 +79,10 @@
 							<img src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="디즈니+" width="20" height="20" />
 							<img src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="웨이브" width="20" height="20" />
 						</span>
-					</a>
+					</button>
 				</li>
 				<li>
-					<a href="#">
+					<a href="mypage-lifestyle.html" class="link-menu">
 						<span class="text-menu">OTT 라이프스타일</span>
 						<span class="text-value">친구/룸메이트와 함께 <span class="badge-more">+2</span></span>
 					</a>
@@ -119,6 +121,7 @@
 	<!-- Footer -->
 	<div data-include="../_include/footer.html"></div>
 	<script src="../../assets/js/include.js"></script>
+	<script src="../js/common.js"></script>
 </body>
 
 </html>

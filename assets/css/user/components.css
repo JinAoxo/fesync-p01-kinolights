@@ -1,3 +1,178 @@
 @charset "utf-8";
 
 /* 사용자 공통 UI */
+
+/* OTT 구독 서비스 선택 목록 (회원가입 구독 서비스 단계, 구독 중인 OTT 팝업) */
+.list-ott {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: var(--spacing-24) var(--spacing-12);
+}
+
+.list-ott .label-ott {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--spacing-8);
+
+	font-size: var(--font-size-caption);
+	text-align: center;
+	color: var(--color-text-sub);
+
+	cursor: pointer;
+	opacity: 0.4;
+}
+
+.list-ott .label-ott img {
+	width: 56px;
+	border-radius: 50%;
+}
+
+.list-ott input:checked + .label-ott {
+	color: var(--color-text);
+
+	opacity: 1;
+}
+
+.list-ott input:focus-visible + .label-ott {
+	outline: 2px solid var(--color-primary);
+	outline-offset: 4px;
+}
+
+/* Modal: 팝업 (열기·닫기는 user/js/common.js) */
+.modal {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: fixed;
+	inset: 0;
+	z-index: 100;
+	padding: var(--spacing-16);
+}
+
+/* display: flex가 hidden 속성을 덮어쓰지 않도록 처리 */
+.modal[hidden] {
+	display: none;
+}
+
+.modal-dim {
+	position: absolute;
+	inset: 0;
+
+	background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal-content {
+	position: relative;
+	width: 100%; /* 400px보다 좁은 화면에서는 화면 너비에 맞춰 줄어듦 */
+	max-width: 400px;
+	max-height: 100%;
+	padding: 60px var(--spacing-24) var(--spacing-32); /* 위쪽만 60px */
+	overflow-y: auto;
+
+	background-color: var(--color-surface);
+	border-radius: var(--radius-card);
+	outline: none;
+}
+
+.modal .group-title {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-8);
+	margin-bottom: var(--spacing-32);
+	padding: 0 var(--spacing-32); /* 닫기 버튼과 겹치지 않도록, 가운데 정렬 유지 위해 좌우 동일 */
+
+	text-align: center;
+}
+
+.modal .title-modal {
+	font-size: var(--font-size-section-title);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--line-height-title);
+}
+
+.modal .text-desc {
+	font-size: var(--font-size-small);
+	color: var(--color-text-sub);
+}
+
+.modal .text-point {
+	color: var(--color-primary);
+}
+
+.modal .form-modal {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-32);
+}
+
+.modal .btn-primary {
+	height: var(--form-height-large);
+	padding: 0 var(--spacing-24);
+
+	background-color: var(--color-primary);
+	border-radius: var(--radius-button);
+
+	font-weight: var(--font-weight-semibold);
+	color: #ffffff;
+}
+
+/* 닫기 버튼: 오른쪽 상단 고정 (HTML에서는 저장하기 다음) */
+.modal .btn-modal-close {
+	position: absolute;
+	top: var(--spacing-16);
+	right: var(--spacing-16);
+	width: 32px;
+	height: 32px;
+
+	border-radius: 50%;
+}
+
+.modal .btn-modal-close:hover,
+.modal .btn-modal-close:focus-visible {
+	background-color: var(--color-gray);
+}
+
+/* 닫기 아이콘 이미지 추가 예정: 임시로 선 두 개를 교차해 X 표시 */
+.modal .btn-modal-close::before,
+.modal .btn-modal-close::after {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 18px;
+	height: 2px;
+
+	background-color: var(--color-text);
+	border-radius: 1px;
+
+	content: "";
+}
+
+.modal .btn-modal-close::before {
+	transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.modal .btn-modal-close::after {
+	transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* 팝업이 열려 있는 동안 뒤 화면 스크롤 막기 */
+body.is-modal-open {
+	overflow: hidden;
+}
+
+/* XS ~ SM */
+@media (width < 768px) {
+	.list-ott {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.modal-content {
+		padding: 60px var(--spacing-16) var(--spacing-24);
+	}
+
+	/* 모바일: 제목 좌우 여백 제거 (위 여백 60px이라 닫기 버튼과 겹치지 않음) */
+	.modal .group-title {
+		padding: 0;
+	}
+}

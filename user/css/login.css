@@ -55,6 +55,47 @@
 	outline: none;
 }
 
+/* 비밀번호 보기/숨기기: 아이콘은 오른쪽 끝에서 16px, 입력 글자와 아이콘 사이도 16px */
+.form-login .group-password {
+	position: relative;
+}
+
+.form-login .group-password .input-text {
+	width: 100%;
+	padding-right: calc(var(--spacing-16) + 24px + var(--spacing-16));
+}
+
+.form-login .btn-password {
+	position: absolute;
+	top: 50%;
+	right: var(--spacing-16);
+	width: 24px;
+	height: 24px;
+
+	color: var(--color-text-sub);
+
+	transform: translateY(-50%);
+}
+
+/* 아이콘: SVG를 mask로 사용하고 글자색(currentColor)으로 채움 (헤더 아이콘과 같은 방식) */
+.form-login .icon-password {
+	display: block;
+	width: 24px;
+	height: 24px;
+
+	background-color: currentColor;
+
+	mask-image: url("../../assets/images/user/icons/icon-eye.svg");
+	mask-repeat: no-repeat;
+	mask-position: center;
+	mask-size: contain;
+}
+
+/* 비밀번호가 보이는 상태 */
+.form-login .btn-password.is-show .icon-password {
+	mask-image: url("../../assets/images/user/icons/icon-eye-off.svg");
+}
+
 /* 로그인 버튼: 지금은 마이페이지 링크(a), 이후 submit 버튼에도 같은 클래스 사용 */
 .form-login .btn-primary {
 	display: flex;

@@ -29,12 +29,13 @@
 				<p class="text-desc">변경이 어려우니 정확히 입력해주세요</p>
 			</div>
 
-			<form class="form-signup" action="#">
+			<!-- 필수 항목(required)을 채우기 전까지 다음 버튼 비활성화 (user/js/signup.js) -->
+			<form class="form-signup" action="signup-lifestyle.html" data-required-check>
 				<fieldset class="group-select">
 					<legend class="sr-only">생년월일 선택</legend>
 
 					<label for="birth-year" class="sr-only">연도</label>
-					<select id="birth-year" class="select-birth year">
+					<select id="birth-year" class="select-birth year" required>
 						<option value="">연도</option>
 						<option value="2012">2012년</option>
 						<option value="2011">2011년</option>
@@ -122,7 +123,7 @@
 					</select>
 
 					<label for="birth-month" class="sr-only">월</label>
-					<select id="birth-month" class="select-birth">
+					<select id="birth-month" class="select-birth" required>
 						<option value="">월</option>
 						<option value="1">1월</option>
 						<option value="2">2월</option>
@@ -139,7 +140,7 @@
 					</select>
 
 					<label for="birth-day" class="sr-only">일</label>
-					<select id="birth-day" class="select-birth">
+					<select id="birth-day" class="select-birth" required>
 						<option value="">일</option>
 						<option value="1">1일</option>
 						<option value="2">2일</option>
@@ -177,10 +178,7 @@
 
 				<div class="group-btn">
 					<a href="signup-gender.html" class="btn-prev"><img src="../../assets/images/user/icons/icon-chevron-left.svg" alt="" width="20" height="20" />이전</a>
-					<!-- 화면 흐름 확인용: 다음 단계로 이동하는 링크 -->
-					<a href="signup-lifestyle.html" class="btn-primary">다음<img src="../../assets/images/user/icons/icon-chevron-right.svg" alt="" width="20" height="20" /></a>
-					<!-- 유효성 검사 연결 시 사용할 실제 버튼 (위 링크 대신 사용 예정) -->
-					<!-- <button type="submit" class="btn-primary">다음</button> -->
+					<button type="submit" class="btn-primary" disabled>다음<img src="../../assets/images/user/icons/icon-chevron-right.svg" alt="" width="20" height="20" /></button>
 				</div>
 			</form>
 		</section>
@@ -189,6 +187,8 @@
 	<!-- Footer -->
 	<div data-include="../_include/footer.html"></div>
 	<script src="../../assets/js/include.js"></script>
+	<script src="../js/common.js"></script>
+	<script src="../js/signup.js"></script>
 </body>
 
 </html>

@@ -23,11 +23,12 @@
 				<p class="text-desc">가입을 하시려면 다음의 정책에 대한 동의가 필요합니다.</p>
 			</div>
 
-			<form class="form-signup" action="#">
+			<!-- 필수 항목(required)을 채우기 전까지 다음 버튼 비활성화 (user/js/signup.js) -->
+			<form class="form-signup" action="signup-nickname.html" data-required-check>
 				<fieldset>
 					<legend class="sr-only">약관 동의</legend>
 
-					<!-- 전체 동의: 개별 항목 일괄 선택은 JS 사용 시 연결 예정 -->
+					<!-- 전체 동의: 개별 항목 일괄 선택 (user/js/signup.js) -->
 					<div class="group-agree-all">
 						<input type="checkbox" id="agree-all" class="input-check" />
 						<label for="agree-all">모두 동의합니다.</label>
@@ -62,10 +63,7 @@
 				</fieldset>
 
 				<div class="group-btn">
-					<!-- 화면 흐름 확인용: 다음 단계로 이동하는 링크 -->
-					<a href="signup-nickname.html" class="btn-primary">다음<img src="../../assets/images/user/icons/icon-chevron-right.svg" alt="" width="20" height="20" /></a>
-					<!-- 유효성 검사 연결 시 사용할 실제 버튼 (위 링크 대신 사용 예정) -->
-					<!-- <button type="submit" class="btn-primary">다음</button> -->
+					<button type="submit" class="btn-primary" disabled>다음<img src="../../assets/images/user/icons/icon-chevron-right.svg" alt="" width="20" height="20" /></button>
 				</div>
 			</form>
 		</section>
@@ -74,6 +72,8 @@
 	<!-- Footer -->
 	<div data-include="../_include/footer.html"></div>
 	<script src="../../assets/js/include.js"></script>
+	<script src="../js/common.js"></script>
+	<script src="../js/signup.js"></script>
 </body>
 
 </html>

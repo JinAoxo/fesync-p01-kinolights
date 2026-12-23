@@ -113,6 +113,27 @@
 	color: var(--color-primary);
 }
 
+/* 로그인 / 프로필 버튼 전환: 기본은 로그인 버튼, body.is-login 페이지(현재 마이페이지)에서는 프로필 버튼 */
+#header .btn-profile {
+	display: none;
+}
+
+.is-login #header .btn-login {
+	display: none;
+}
+
+.is-login #header .btn-profile {
+	display: inline-flex;
+}
+
+/* 프로필 글자: 현재 페이지 표시(프라이머리 색) 없이 마이페이지 본문 프로필과 같은 색 */
+#header .text-profile {
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-bold);
+	line-height: 1;
+	color: var(--color-text-sub);
+}
+
 /* 아이콘: SVG를 mask로 사용하고 글자색(currentColor)으로 채움 (관리자 헤더와 같은 방식) */
 #header .icon-util {
 	flex-shrink: 0;
