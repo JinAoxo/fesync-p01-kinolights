@@ -123,6 +123,12 @@
 
 .list-agree label {
 	flex: 1;
+
+	cursor: pointer;
+}
+
+.group-agree-all label {
+	cursor: pointer;
 }
 
 .list-agree .text-required {
@@ -134,9 +140,26 @@
 }
 
 .list-agree .link-view {
+	display: inline-flex;
 	flex-shrink: 0;
+	align-items: center;
+	gap: var(--spacing-4);
 
 	color: var(--color-primary);
+}
+
+/* 보기 뒤 오른쪽 화살표: 글자 높이(14px)에 맞춘 chevron-right 아이콘 (mask + 글자색) */
+.list-agree .link-view::after {
+	width: 14px;
+	height: 14px;
+
+	background-color: currentColor;
+
+	mask-image: url("../../assets/images/user/icons/icon-chevron-right.svg");
+	mask-repeat: no-repeat;
+	mask-position: center;
+	mask-size: contain;
+	content: "";
 }
 
 /* 입력 (닉네임) */
@@ -253,42 +276,7 @@
 	outline: none;
 }
 
-/* 구독 서비스 */
-.list-ott {
-	display: grid;
-	grid-template-columns: repeat(4, 1fr);
-	gap: var(--spacing-24) var(--spacing-12);
-}
-
-.list-ott .label-ott {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: var(--spacing-8);
-
-	font-size: var(--font-size-caption);
-	text-align: center;
-	color: var(--color-text-sub);
-
-	cursor: pointer;
-	opacity: 0.4;
-}
-
-.list-ott .label-ott img {
-	width: 56px;
-	border-radius: 50%;
-}
-
-.list-ott input:checked + .label-ott {
-	color: var(--color-text);
-
-	opacity: 1;
-}
-
-.list-ott input:focus-visible + .label-ott {
-	outline: 2px solid var(--color-primary);
-	outline-offset: 4px;
-}
+/* 구독 서비스 목록(.list-ott)은 구독 OTT 팝업과 함께 쓰므로 components.css에서 관리 */
 
 /* 하단 버튼 */
 .group-btn {
@@ -320,6 +308,11 @@
 	flex: 1;
 }
 
+/* 필수 항목을 채우기 전 비활성 상태 */
+.area-signup .btn-primary:disabled {
+	opacity: 0.4;
+}
+
 .group-btn .btn-prev {
 	flex-shrink: 0;
 	padding-left: var(--spacing-16);
@@ -336,13 +329,10 @@
 	text-align: center;
 }
 
+/* 이미지 안 원형(112px) 둘레에 여백이 있어 위아래를 40px씩 당겨 간격 맞춤 */
 .area-welcome .img-welcome {
-	width: 140px;
-	height: 140px;
-	margin-bottom: var(--spacing-24);
-
-	background-color: var(--color-surface);
-	border-radius: 50%;
+	width: 240px;
+	margin: calc(var(--spacing-40) * -1) 0;
 }
 
 .area-welcome .title-welcome {
@@ -364,11 +354,4 @@
 
 .area-welcome .btn-primary {
 	width: 100%;
-}
-
-/* XS ~ SM */
-@media (width < 768px) {
-	.list-ott {
-		grid-template-columns: repeat(3, 1fr);
-	}
 }
