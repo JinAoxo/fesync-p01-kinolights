@@ -59,6 +59,11 @@ input[type="reset"] {
 	cursor: pointer;
 }
 
+/* 검색 입력창: 브라우저 기본 지우기(X) 버튼 제거 */
+input[type="search"]::-webkit-search-cancel-button {
+	appearance: none;
+}
+
 button:disabled,
 input:disabled,
 select:disabled,

@@ -2,6 +2,195 @@
 
 /* 사용자 공통 UI */
 
+/* 페이지 제목 영역 (예정작 & 신작, 탐색, 검색) */
+.area-title {
+	margin-bottom: var(--spacing-32);
+}
+
+.area-title .title-page {
+	font-size: var(--font-size-page-title);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--line-height-title);
+}
+
+.area-title .text-desc {
+	margin-top: var(--spacing-8);
+
+	font-size: var(--font-size-base);
+	color: var(--color-text-sub);
+}
+
+/* 검색 입력창 (탐색, 검색) */
+.form-search {
+	display: flex;
+	flex: 1;
+	gap: var(--spacing-8);
+	min-width: 0;
+}
+
+.form-search .input-search {
+	flex: 1;
+	min-width: 0;
+	padding: var(--spacing-8) var(--spacing-12);
+
+	background-color: var(--color-surface);
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-input);
+
+	font-size: var(--font-size-caption);
+	color: var(--color-text);
+
+	transition: border-color var(--transition-fast);
+}
+
+.form-search .input-search::placeholder {
+	color: var(--color-text-sub);
+}
+
+.form-search .input-search:focus-visible {
+	border-color: var(--color-primary);
+	outline: none;
+}
+
+.form-search .btn-search {
+	flex-shrink: 0;
+	padding: var(--spacing-8) var(--spacing-12);
+
+	background-color: var(--color-primary);
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-caption);
+	font-weight: var(--font-weight-semibold);
+	white-space: nowrap;
+	color: var(--color-text);
+
+	transition: opacity var(--transition-fast);
+}
+
+.form-search .btn-search:hover,
+.form-search .btn-search:focus-visible {
+	opacity: 0.9;
+}
+
+/* 작품 카드 목록 (예정작 & 신작, 탐색, 검색) */
+.list-poster {
+	display: grid;
+	grid-template-columns: repeat(5, minmax(0, 1fr)); /* minmax(0, 1fr): 긴 제목이 칸을 넓히지 않도록 해서 말줄임(.ellipsis) 동작 */
+	gap: var(--spacing-16);
+}
+
+.card-movie {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-4);
+}
+
+/* 포스터 자리 */
+.card-movie .img-poster {
+	display: block;
+	aspect-ratio: var(--ratio-poster);
+	margin-bottom: var(--spacing-4);
+
+	background-color: var(--color-surface);
+	border-radius: var(--radius-card);
+}
+
+/* 포스터 이미지 (JSON에 poster 값이 없으면 기본 이미지) */
+.card-movie .img-poster img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+
+	border-radius: inherit;
+}
+
+/* 제목 + OTT 로고 한 줄 배치 */
+.card-movie .group-title {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-8);
+}
+
+.card-movie .title-card {
+	flex: 1;
+	min-width: 0; /* 말줄임(.ellipsis) 동작을 위해 flex 항목 최소 너비 해제 */
+
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-semibold);
+}
+
+/* 평점 */
+.card-movie .text-rating {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-4);
+
+	font-size: var(--font-size-caption);
+	font-weight: var(--font-weight-semibold);
+	line-height: var(--line-height-caption);
+}
+
+/* 평점 색상 점 (글자색과 같은 색) */
+.card-movie .text-rating::before {
+	width: 8px;
+	height: 8px;
+
+	background-color: currentColor;
+	border-radius: 50%;
+
+	content: "";
+}
+
+/* 평점 구간별 색상: JS가 rating-none / low / mid / high 클래스 추가 */
+.card-movie .rating-none {
+	color: var(--color-text-sub);
+}
+
+.card-movie .rating-low {
+	color: var(--color-danger);
+}
+
+.card-movie .rating-mid {
+	color: #fab005; /* 🟡 미확정: variables.css에 노랑 색상 변수 없음 */
+}
+
+.card-movie .rating-high {
+	color: var(--color-primary);
+}
+
+/* 장르 */
+.card-movie .text-genre {
+	font-size: var(--font-size-caption);
+	line-height: var(--line-height-caption);
+	color: var(--color-text-sub);
+}
+
+/* OTT 로고 (OTT 이름은 sr-only) */
+.card-movie .text-platform {
+	flex-shrink: 0;
+	font-size: 0;
+	line-height: 0;
+}
+
+.card-movie .text-platform img {
+	width: var(--icon-size-base);
+	height: var(--icon-size-base);
+
+	/* 아주 옅은 그레이 외곽선 */
+	border: 1px solid var(--color-border);
+	border-radius: 50%;
+}
+
+/* OTT 정보가 없는 작품: 로고 자리 숨김 */
+.card-movie .text-platform img:not([src]) {
+	display: none;
+}
+
+.card-movie:hover .title-card,
+.card-movie:focus-visible .title-card {
+	text-decoration: underline;
+}
+
 /* OTT 구독 서비스 선택 목록 (회원가입 구독 서비스 단계, 구독 중인 OTT 팝업) */
 .list-ott {
 	display: grid;
@@ -163,6 +352,23 @@ body.is-modal-open {
 
 /* XS ~ SM */
 @media (width < 768px) {
+	.area-title {
+		margin-bottom: var(--spacing-24);
+	}
+
+	.area-title .title-page {
+		font-size: 24px;
+	}
+
+	.area-title .text-desc {
+		font-size: var(--font-size-caption);
+	}
+
+	.list-poster {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: var(--spacing-12);
+	}
+
 	.list-ott {
 		grid-template-columns: repeat(3, 1fr);
 	}
