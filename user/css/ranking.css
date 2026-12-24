@@ -107,3 +107,15 @@
     object-fit: cover;
     border-radius: 8px;
 }
+
+/* 페이지 제목 하단 여백 설정 */
+#main>.area-title {
+    margin-bottom: 32px;
+}
+
+/* 모바일 화면 제목 하단 여백 조정 */
+@media (max-width: 768px) {
+    #main>.area-title {
+        margin-bottom: 24px;
+    }
+}
