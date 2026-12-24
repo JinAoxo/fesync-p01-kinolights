@@ -45,7 +45,7 @@
 							aria-label="이름, 이메일로 검색"
 						/>
 
-						<select aria-label="권한 설정">
+						<select aria-label="권한">
 							<option>전체 권한</option>
 						</select>
 
@@ -60,15 +60,27 @@
 				</div>
 
 				<table class="table-account">
+					<caption class="sr-only">
+						관리자 계정 목록
+					</caption>
+					<colgroup>
+						<col />
+						<col />
+						<col />
+						<col />
+						<col />
+						<col />
+						<col />
+					</colgroup>
 					<thead>
 						<tr>
-							<th>체크</th>
-							<th>이름</th>
-							<th>이메일</th>
-							<th>권한</th>
-							<th>상태</th>
-							<th>최근 로그인</th>
-							<th>관리</th>
+							<th scope="col">체크</th>
+							<th scope="col">이름</th>
+							<th scope="col">이메일</th>
+							<th scope="col">권한</th>
+							<th scope="col">상태</th>
+							<th scope="col">최근 로그인</th>
+							<th scope="col">관리</th>
 						</tr>
 					</thead>
 					<tbody>
@@ -85,7 +97,7 @@
 				</table>
 
 				<div class="group-bottom">
-					<button type="button" class="btn-delete">선택삭제</button>
+					<button type="button" class="btn-delete">선택 삭제</button>
 					<div>페이지 번호</div>
 				</div>
 			</section>

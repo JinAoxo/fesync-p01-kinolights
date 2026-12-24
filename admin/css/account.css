@@ -120,6 +120,28 @@
 	border-collapse: collapse;
 }
 
+/*표 열 너비*/
+.table-account col:nth-child(1) {
+	width: 6%;
+}
+.table-account col:nth-child(2) {
+	width: 14%;
+}
+.table-account col:nth-child(3) {
+	width: 26%;
+}
+.table-account col:nth-child(4) {
+	width: 16%;
+}
+.table-account col:nth-child(5) {
+	width: 12%;
+}
+.table-account col:nth-child(6) {
+	width: 16%;
+}
+.table-account col:nth-child(7) {
+	width: 10%;
+}
 /*칸  여백, 가로줄*/
 .table-account th,
 .table-account td {
