@@ -1,26 +1,240 @@
 <!doctype html>
-
 <html lang="ko">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>대시보드 | 키노라이츠</title>
-		<link rel="stylesheet" href="../assets/css/admin/style.css" />
-		<link rel="stylesheet" href="css/dashboard.css" />
-	</head>
 
-	<body>
-		<!-- Header -->
-		<div data-include="_include/header.html"></div>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>대시보드 | 키노라이츠</title>
+	<link rel="stylesheet" href="../assets/css/admin/style.css">
+	<link rel="stylesheet" href="css/dashboard.css">
+	<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
 
-		<!-- Sidebar -->
-		<div data-include="_include/sidebar.html"></div>
+<body>
 
-		<!-- Main -->
-		<main id="main">
-			<h2>대시보드</h2>
-		</main>
+	<div data-include="_include/header.html"></div>
 
-		<script src="../assets/js/include.js"></script>
-	</body>
+
+	<div data-include="_include/sidebar.html"></div>
+
+
+	<main id="main">
+		<div class="area-dashboard">
+
+			<div class="area-page-title">
+				<svg class="icon-title" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+					stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+					<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+					<polyline points="9 22 9 12 15 12 15 22"></polyline>
+				</svg>
+				<div class="group-page-title">
+					<h2 class="title-page">대시보드</h2>
+					<p class="text-page-desc">운영 현황과 주요 지표를 한눈에 확인할 수 있습니다.</p>
+				</div>
+			</div>
+
+
+			<section class="group-summary" aria-label="주요 지표 요약">
+				<article class="card-summary">
+					<div class="wrap-summary-info">
+						<p class="text-summary-label">
+							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+								stroke-width="2" aria-hidden="true">
+								<rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+								<line x1="7" y1="2" x2="7" y2="22"></line>
+								<line x1="17" y1="2" x2="17" y2="22"></line>
+								<line x1="2" y1="12" x2="22" y2="12"></line>
+							</svg>
+							전체 콘텐츠
+						</p>
+						<strong class="text-summary-value" id="total-contents"></strong>
+						<p class="text-summary-diff" id="diff-contents"></p>
+					</div>
+					<div class="icon-summary-deco" aria-hidden="true">
+						<svg width="36" height="36" viewBox="0 0 24 24" fill="#c6f0df">
+							<path
+								d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z">
+							</path>
+						</svg>
+					</div>
+				</article>
+
+				<article class="card-summary">
+					<div class="wrap-summary-info">
+						<p class="text-summary-label">
+							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+								stroke-width="2" aria-hidden="true">
+								<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+								<circle cx="9" cy="7" r="4"></circle>
+								<path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+								<path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+							</svg>
+							전체 회원
+						</p>
+						<strong class="text-summary-value" id="total-members"></strong>
+						<p class="text-summary-diff" id="diff-members"></p>
+					</div>
+					<div class="icon-summary-deco" aria-hidden="true">
+						<svg width="36" height="36" viewBox="0 0 24 24" fill="#c6f0df">
+							<path
+								d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z">
+							</path>
+						</svg>
+					</div>
+				</article>
+
+				<article class="card-summary">
+					<div class="wrap-summary-info">
+						<p class="text-summary-label">
+							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+								stroke-width="2" aria-hidden="true">
+								<line x1="8" y1="6" x2="21" y2="6"></line>
+								<line x1="8" y1="12" x2="21" y2="12"></line>
+								<line x1="8" y1="18" x2="21" y2="18"></line>
+								<line x1="3" y1="6" x2="3.01" y2="6"></line>
+								<line x1="3" y1="12" x2="3.01" y2="12"></line>
+								<line x1="3" y1="18" x2="3.01" y2="18"></line>
+							</svg>
+							전체 컬렉션
+						</p>
+						<strong class="text-summary-value" id="total-collections"></strong>
+						<p class="text-summary-diff" id="diff-collections"></p>
+					</div>
+					<div class="icon-summary-deco" aria-hidden="true">
+						<svg width="36" height="36" viewBox="0 0 24 24" fill="#c6f0df">
+							<path d="M17 3H7c-1.1 0-1.99.9-1.99 2L5 21l7-3 7 3V5c0-1.1-.9-2-2-2z"></path>
+						</svg>
+					</div>
+				</article>
+
+				<article class="card-summary">
+					<div class="wrap-summary-info">
+						<p class="text-summary-label">
+							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+								stroke-width="2" aria-hidden="true">
+								<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+								<circle cx="12" cy="12" r="3"></circle>
+							</svg>
+							총 조회수
+						</p>
+						<strong class="text-summary-value" id="total-views"></strong>
+						<p class="text-summary-diff" id="diff-views"></p>
+					</div>
+					<div class="icon-summary-deco" aria-hidden="true">
+						<svg width="36" height="36" viewBox="0 0 24 24" fill="#c6f0df">
+							<path d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"></path>
+						</svg>
+					</div>
+				</article>
+			</section>
+
+
+			<section class="group-chart" aria-label="통계 차트">
+
+				<article class="card-panel">
+					<div class="wrap-panel-header">
+						<h3 class="title-panel">콘텐츠 등록 현황 <span class="icon-info" title="기간별 등록 추이">ⓘ</span></h3>
+						<div class="tab-period" role="tablist">
+							<button type="button" class="btn-period active" data-period="7d">7일</button>
+							<button type="button" class="btn-period" data-period="30d">30일</button>
+							<button type="button" class="btn-period" data-period="all">전체</button>
+						</div>
+					</div>
+					<div class="wrap-chart">
+						<canvas id="content-line-chart"></canvas>
+					</div>
+				</article>
+
+
+				<article class="card-panel">
+					<div class="wrap-panel-header">
+						<h3 class="title-panel">콘텐츠 상태 <span class="icon-info" title="공개/비공개 비율">ⓘ</span></h3>
+					</div>
+					<div class="box-donut">
+						<div class="wrap-donut">
+							<canvas id="content-donut-chart"></canvas>
+							<div class="wrap-donut-center">
+								<span class="text-donut-label">전체</span>
+								<strong class="text-donut-total" id="donut-total"></strong>
+							</div>
+						</div>
+						<ul class="list-legend">
+							<li class="item-legend">
+								<span class="text-legend-label"><i class="badge-dot badge-public"></i>공개</span>
+								<span class="text-legend-val" id="legend-public"></span>
+							</li>
+							<li class="item-legend">
+								<span class="text-legend-label"><i class="badge-dot badge-private"></i>비공개</span>
+								<span class="text-legend-val" id="legend-private"></span>
+							</li>
+						</ul>
+					</div>
+				</article>
+			</section>
+
+
+			<section class="group-bottom" aria-label="최근 내역">
+
+				<article class="card-panel">
+					<div class="wrap-panel-header">
+						<h3 class="title-panel">최근 등록된 콘텐츠</h3>
+						<a href="pages/contents.html" class="btn-more">전체 보기 →</a>
+					</div>
+					<div class="wrap-table">
+						<table class="table-list">
+							<caption class="blind">최근 등록된 콘텐츠 목록</caption>
+							<thead>
+								<tr>
+									<th scope="col">No.</th>
+									<th scope="col">제목</th>
+									<th scope="col">장르</th>
+									<th scope="col">등록일</th>
+									<th scope="col">상태</th>
+								</tr>
+							</thead>
+							<tbody id="recent-contents-body"></tbody>
+						</table>
+					</div>
+				</article>
+
+				<article class="card-panel">
+					<div class="wrap-panel-header">
+						<h3 class="title-panel">최근 활동 내역</h3>
+						<a href="pages/account.html" class="btn-more">전체 보기 →</a>
+					</div>
+					<ul class="list-activity" id="recent-activity-list"></ul>
+				</article>
+			</section>
+		</div>
+	</main>
+
+
+	<div class="wrap-template" hidden>
+		<table>
+			<tbody>
+				<tr class="row-content">
+					<td class="cell-no"></td>
+					<td class="text-td-title cell-title"></td>
+					<td><span class="badge-genre cell-genre"></span></td>
+					<td class="cell-date"></td>
+					<td><span class="text-status cell-status"><i class="badge-dot cell-dot"></i><span
+								class="cell-status-text"></span></span></td>
+				</tr>
+			</tbody>
+		</table>
+
+		<ul>
+			<li class="item-activity">
+				<span class="icon-activity icon-add">+</span>
+				<strong class="text-activity-type"></strong>
+				<span class="text-activity-desc"></span>
+				<span class="text-activity-time"></span>
+			</li>
+		</ul>
+	</div>
+
+	<script src="../assets/js/include.js"></script>
+	<script src="js/dashboard.js"></script>
+</body>
+
 </html>
