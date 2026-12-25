@@ -24,13 +24,10 @@
 			<!-- ==================== 왼쪽 검색 사이드바 ==================== -->
 			<aside class="search-sidebar">
 				<form class="form-search" role="search">
-					<div class="search-input-wrap">
-						<label for="search-input" class="blind">작품, 인물 검색</label>
-						<input type="search" id="search-input" class="input-search" placeholder="작품, 인물을 검색해보세요" />
-					</div>
-					<button type="submit" class="btn-search-submit">검색</button>
+					<label for="search-input" class="sr-only">작품, 인물 검색</label>
+					<input type="search" id="search-input" class="input-search" placeholder="작품, 인물을 검색해보세요" />
+					<button type="submit" class="btn-search">검색</button>
 				</form>
-
 			</aside>
 
 			<!-- ==================== 오른쪽 콘텐츠 영역 ==================== -->
@@ -38,29 +35,28 @@
 				<h3 class="title-section" id="search-list-title">오늘의 인기 작품</h3>
 
 				<!-- 작품 카드 그리드 -->
-				<div class="list-poster"></div>
+				<ul class="list-poster"></ul>
 
 				<!-- JS가 cloneNode(true)로 복제해 쓰는 숨긴 틀 -->
 				<div class="wrap-template" hidden>
-					<article class="card-movie">
-						<a href="#">
-							<div class="img-poster">
-								<img src="" alt="" />
-								<span class="badge-platform">
-									<img src="" alt="" width="24" height="24" />
+					<ul>
+						<!-- 틀: 작품 카드 (예정작 & 신작과 같은 구조, 스타일은 assets/css/user/components.css) -->
+						<li>
+							<a href="detail.html" class="card-movie">
+								<span class="img-poster"><img alt="" /></span>
+								<!-- 제목 + OTT 로고 (OTT 이름은 스크린리더 전용) -->
+								<span class="group-title">
+									<strong class="title-card ellipsis"></strong>
+									<span class="text-platform"><img alt="" width="24" height="24" /><span class="text-name sr-only"></span></span>
 								</span>
-							</div>
-							<div class="info-card">
-								<h4 class="title-card"></h4>
-								<p class="text-rating">
-									<span class="dot-rating" aria-hidden="true"></span>
-									<span class="text-score"></span>
-								</p>
-								<p class="text-tag"></p>
-							</div>
-						</a>
-					</article>
-					<p class="text-empty"></p>
+								<!-- 평점 색상: rating-none / low / mid / high 클래스를 JS가 추가 -->
+								<span class="text-rating"><span class="sr-only">평점</span><span class="text-score"></span></span>
+								<span class="text-genre"></span>
+							</a>
+						</li>
+						<!-- 틀: 안내 문구 (결과 없음, 불러오기 실패) -->
+						<li class="text-empty"></li>
+					</ul>
 				</div>
 			</section>
 		</div>
@@ -70,6 +66,7 @@
 	<div data-include="../_include/footer.html"></div>
 	<script src="../../assets/js/include.js"></script>
 	<script src="../js/common.js"></script>
+	<script src="../js/search.js"></script>
 </body>
 
 </html>

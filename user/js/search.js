@@ -9,6 +9,19 @@ var PLATFORM_ICON_PATH = "../../assets/images/common/platform/icon-platform-";
 var POSTER_PATH = "../../assets/images/common/poster/";
 var POSTER_EMPTY = "img-poster-empty.svg";
 
+var PLATFORM_NAMES = {
+    netflix: "넷플릭스",
+    tving: "티빙",
+    "coupang-play": "쿠팡플레이",
+    "disney-plus": "디즈니+",
+    wavve: "웨이브",
+    laftel: "라프텔",
+    watcha: "왓챠",
+    "apple-tv": "Apple TV",
+    "amazon-video": "아마존 프라임 비디오",
+    cinefox: "씨네폭스"
+};
+
 var allContents = [];
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -94,10 +107,9 @@ function cloneTemplate(selector) {
 }
 
 function createCard(item) {
-    var node = cloneTemplate(".card-movie");
-    var poster = node.querySelector(".img-poster > img");
-    var badgeWrap = node.querySelector(".badge-platform");
-    var platformIcon = badgeWrap.querySelector("img");
+    var node = cloneTemplate("li");
+    var poster = node.querySelector(".img-poster img");
+    var platformIcon = node.querySelector(".text-platform img");
 
     if (!item.poster) {
         poster.src = POSTER_PATH + POSTER_EMPTY;
@@ -108,14 +120,8 @@ function createCard(item) {
     }
     poster.alt = item.title;
 
-    var firstPlatform = item.platform && item.platform[0];
-    if (firstPlatform) {
-        platformIcon.src = PLATFORM_ICON_PATH + firstPlatform + ".svg";
-        platformIcon.alt = firstPlatform;
-    } else {
-        badgeWrap.style.display = "none";
-    }
-
+    // 누르면 해당 작품의 상세 페이지로 이동 (예정작 & 신작과 같은 방식)
+    node.querySelector(".card-movie").href = "detail.html?id=" + item.id;
     node.querySelector(".title-card").textContent = item.title;
 
     var rating = node.querySelector(".text-rating");
@@ -123,14 +129,16 @@ function createCard(item) {
     rating.querySelector(".text-score").textContent =
         item.rating === null || item.rating === undefined ? "-" : item.rating.toFixed(1) + "%";
 
-    // 해시태그 또는 장르 표시
-    var tagEl = node.querySelector(".text-tag");
-    if (item.tag) {
-        tagEl.textContent = item.tag;
-    } else if (item.genre && item.genre.length > 0) {
-        tagEl.textContent = "# " + item.genre[0];
-    } else {
-        tagEl.textContent = "";
+    node.querySelector(".text-genre").textContent =
+        item.genre && item.genre.length > 0
+            ? item.genre.join(", ")
+            : (item.type || []).join(", ");
+
+    var firstPlatform = item.platform && item.platform[0];
+    if (firstPlatform) {
+        platformIcon.src = PLATFORM_ICON_PATH + firstPlatform + ".svg";
+        node.querySelector(".text-platform .text-name").textContent =
+            PLATFORM_NAMES[firstPlatform] || firstPlatform;
     }
 
     return node;

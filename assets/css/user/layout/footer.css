@@ -119,6 +119,44 @@
 	mask-image: url("../../../images/user/icons/icon-playstore.svg");
 }
 
+/* 맨 위로 가기 버튼: 화면 오른쪽 아래 고정 */
+.btn-top {
+	display: flex;
+	position: fixed;
+	right: var(--spacing-24);
+	bottom: var(--spacing-24);
+	z-index: 15;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+
+	background-color: var(--color-surface);
+	border: 1px solid var(--color-border);
+	border-radius: 50%;
+
+	color: var(--color-text);
+
+	transition: background-color var(--transition-fast);
+}
+
+.btn-top:hover,
+.btn-top:focus-visible {
+	background-color: var(--color-gray);
+}
+
+/* 아이콘: SVG를 mask로 사용하고 글자색(currentColor)으로 채움 */
+.btn-top .icon-top {
+	width: 20px;
+	height: 20px;
+
+	background-color: currentColor;
+	mask-image: url("../../../images/user/icons/icon-arrow-up.svg");
+	mask-repeat: no-repeat;
+	mask-position: center;
+	mask-size: contain;
+}
+
 /* Responsive: Mobile (768px 미만) */
 @media (width < 768px) {
 	/* 회사 정보 아래로 앱 버튼 배치 */
@@ -149,5 +187,12 @@
 	#footer .footer-app {
 		order: -1;
 		gap: var(--spacing-8);
+	}
+
+	.btn-top {
+		right: var(--spacing-16);
+		bottom: var(--spacing-16);
+		width: 40px;
+		height: 40px;
 	}
 }

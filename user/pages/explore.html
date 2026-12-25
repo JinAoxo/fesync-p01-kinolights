@@ -15,21 +15,24 @@
 
 	<!-- Main -->
 	<main id="main">
-		<h2>탐색</h2>
+		<div class="area-title">
+			<h2 class="title-page">탐색</h2>
+		</div>
+
 		<div class="explore-layout">
 			<!-- ==================== 왼쪽 필터 사이드바 ==================== -->
 			<aside class="filter-sidebar">
 				<!-- 모바일 고정 영역: 검색 창 + 필터 접기/펼치기 버튼 -->
 				<div class="filter-top-bar">
-					<form class="filter-search" role="search">
-						<label for="filter-search-input" class="blind">작품 검색</label>
-						<input type="search" id="filter-search-input" class="search-input"
-							placeholder="작품, 감독, 배우 검색" />
+					<form class="form-search" role="search">
+						<label for="filter-search-input" class="sr-only">작품, 인물 검색</label>
+						<input type="search" id="filter-search-input" class="input-search" placeholder="작품, 인물을 검색해보세요" />
 						<button type="submit" class="btn-search">검색</button>
 					</form>
-					<!-- 모바일에서만 보이는 필터 열기/닫기 버튼 (TODO: Figma SVG 아이콘 교체) -->
+					<!-- 모바일에서만 보이는 필터 열기/닫기 버튼 (화살표: 닫힘 아래, 열림 위) -->
 					<button type="button" class="btn-filter-toggle" aria-expanded="false" aria-controls="filter-detail">
 						필터
+						<span class="icon-arrow"></span>
 					</button>
 				</div>
 
@@ -37,9 +40,8 @@
 				<div id="filter-detail" class="filter-detail">
 					<div class="filter-header">
 						<h3 class="filter-title">필터</h3>
-						<!-- TODO: Figma SVG 아이콘으로 교체 -->
 						<button type="button" class="btn-reset">
-							<img src="../../assets/images/user/icons/icon-reset.svg" alt="" width="16" height="16" />
+							<span class="icon-reset"></span>
 							초기화
 						</button>
 					</div>
@@ -50,10 +52,8 @@
 							<h4 class="filter-group-title">추천</h4>
 						</div>
 						<div class="filter-box recommend-box">
-							<button type="button" class="btn-chip" data-recommend="exclude-purchase"
-								aria-pressed="false">구매/대여 제외</button>
-							<button type="button" class="btn-chip" data-recommend="exclude-watched"
-								aria-pressed="false">본 작품 제외</button>
+							<button type="button" class="btn-chip" data-recommend="exclude-purchase" aria-pressed="false">구매/대여 제외</button>
+							<button type="button" class="btn-chip" data-recommend="exclude-watched" aria-pressed="false">본 작품 제외</button>
 							<button type="button" class="btn-chip" data-recommend="kino-pick" aria-pressed="false">키노
 								추천</button>
 						</div>
@@ -70,68 +70,45 @@
 							<div class="genre-top">
 								<button type="button" class="btn-rect" data-type="영화 · 드라마" aria-pressed="false">영화 ·
 									드라마</button>
-								<button type="button" class="btn-rect" data-type="애니메이션"
-									aria-pressed="false">애니메이션</button>
+								<button type="button" class="btn-rect" data-type="애니메이션" aria-pressed="false">애니메이션</button>
 								<button type="button" class="btn-rect" data-type="예능" aria-pressed="false">예능</button>
-								<button type="button" class="btn-rect" data-type="시사/교양"
-									aria-pressed="false">시사/교양</button>
+								<button type="button" class="btn-rect" data-type="시사/교양" aria-pressed="false">시사/교양</button>
 								<button type="button" class="btn-rect" data-type="공연" aria-pressed="false">공연</button>
 							</div>
 							<div class="genre-bottom">
 								<button type="button" class="btn-chip" data-genre="액션" aria-pressed="false">액션</button>
 								<button type="button" class="btn-chip" data-genre="SF" aria-pressed="false">SF</button>
-								<button type="button" class="btn-chip" data-genre="판타지"
-									aria-pressed="false">판타지</button>
-								<button type="button" class="btn-chip" data-genre="스릴러"
-									aria-pressed="false">스릴러</button>
-								<button type="button" class="btn-chip" data-genre="미스터리"
-									aria-pressed="false">미스터리</button>
-								<button type="button" class="btn-chip" data-genre="어드벤처"
-									aria-pressed="false">어드벤처</button>
-								<button type="button" class="btn-chip" data-genre="뮤지컬"
-									aria-pressed="false">뮤지컬</button>
-								<button type="button" class="btn-chip" data-genre="코미디"
-									aria-pressed="false">코미디</button>
-								<button type="button" class="btn-chip" data-genre="멜로/로맨스"
-									aria-pressed="false">멜로/로맨스</button>
-								<button type="button" class="btn-chip" data-genre="서사/드라마"
-									aria-pressed="false">서사/드라마</button>
-								<button type="button" class="btn-chip" data-genre="애니메이션"
-									aria-pressed="false">애니메이션</button>
-								<button type="button" class="btn-chip" data-genre="공포(호러)"
-									aria-pressed="false">공포(호러)</button>
-								<button type="button" class="btn-chip" data-genre="다큐멘터리"
-									aria-pressed="false">다큐멘터리</button>
+								<button type="button" class="btn-chip" data-genre="판타지" aria-pressed="false">판타지</button>
+								<button type="button" class="btn-chip" data-genre="스릴러" aria-pressed="false">스릴러</button>
+								<button type="button" class="btn-chip" data-genre="미스터리" aria-pressed="false">미스터리</button>
+								<button type="button" class="btn-chip" data-genre="어드벤처" aria-pressed="false">어드벤처</button>
+								<button type="button" class="btn-chip" data-genre="뮤지컬" aria-pressed="false">뮤지컬</button>
+								<button type="button" class="btn-chip" data-genre="코미디" aria-pressed="false">코미디</button>
+								<button type="button" class="btn-chip" data-genre="멜로/로맨스" aria-pressed="false">멜로/로맨스</button>
+								<button type="button" class="btn-chip" data-genre="서사/드라마" aria-pressed="false">서사/드라마</button>
+								<button type="button" class="btn-chip" data-genre="애니메이션" aria-pressed="false">애니메이션</button>
+								<button type="button" class="btn-chip" data-genre="공포(호러)" aria-pressed="false">공포(호러)</button>
+								<button type="button" class="btn-chip" data-genre="다큐멘터리" aria-pressed="false">다큐멘터리</button>
 								<button type="button" class="btn-chip" data-genre="성인" aria-pressed="false">성인</button>
 								<button type="button" class="btn-chip" data-genre="범죄" aria-pressed="false">범죄</button>
-								<button type="button" class="btn-chip" data-genre="서부극(웨스턴)"
-									aria-pressed="false">서부극(웨스턴)</button>
+								<button type="button" class="btn-chip" data-genre="서부극(웨스턴)" aria-pressed="false">서부극(웨스턴)</button>
 								<button type="button" class="btn-chip" data-genre="무협" aria-pressed="false">무협</button>
-								<button type="button" class="btn-chip" data-genre="사극/시대물"
-									aria-pressed="false">사극/시대물</button>
+								<button type="button" class="btn-chip" data-genre="사극/시대물" aria-pressed="false">사극/시대물</button>
 								<button type="button" class="btn-chip" data-genre="키즈" aria-pressed="false">키즈</button>
-								<button type="button" class="btn-chip" data-genre="버라이어티"
-									aria-pressed="false">버라이어티</button>
-								<button type="button" class="btn-chip" data-genre="토크쇼"
-									aria-pressed="false">토크쇼</button>
-								<button type="button" class="btn-chip" data-genre="서바이벌"
-									aria-pressed="false">서바이벌</button>
-								<button type="button" class="btn-chip" data-genre="리얼리티"
-									aria-pressed="false">리얼리티</button>
+								<button type="button" class="btn-chip" data-genre="버라이어티" aria-pressed="false">버라이어티</button>
+								<button type="button" class="btn-chip" data-genre="토크쇼" aria-pressed="false">토크쇼</button>
+								<button type="button" class="btn-chip" data-genre="서바이벌" aria-pressed="false">서바이벌</button>
+								<button type="button" class="btn-chip" data-genre="리얼리티" aria-pressed="false">리얼리티</button>
 								<button type="button" class="btn-chip" data-genre="스탠드업 코미디" aria-pressed="false">스탠드업
 									코미디</button>
 								<button type="button" class="btn-chip" data-genre="역사" aria-pressed="false">역사</button>
 								<button type="button" class="btn-chip" data-genre="시사" aria-pressed="false">시사</button>
 								<button type="button" class="btn-chip" data-genre="교양" aria-pressed="false">교양</button>
-								<button type="button" class="btn-chip" data-genre="시상식"
-									aria-pressed="false">시상식</button>
-								<button type="button" class="btn-chip" data-genre="콘서트"
-									aria-pressed="false">콘서트</button>
-								<button type="button" class="btn-chip" data-genre="음악회"
-									aria-pressed="false">음악회</button>
+								<button type="button" class="btn-chip" data-genre="시상식" aria-pressed="false">시상식</button>
+								<button type="button" class="btn-chip" data-genre="콘서트" aria-pressed="false">콘서트</button>
+								<button type="button" class="btn-chip" data-genre="음악회" aria-pressed="false">음악회</button>
 								<button type="button" class="btn-chip" data-genre="연극" aria-pressed="false">연극</button>
-								<button type="button" class="btn-chip" data-genre="오페라"
-									aria-pressed="false">오페라</button>
+								<button type="button" class="btn-chip" data-genre="오페라" aria-pressed="false">오페라</button>
 							</div>
 						</div>
 					</div>
@@ -153,8 +130,7 @@
 							<button type="button" class="btn-chip" data-country="대만" aria-pressed="false">대만</button>
 							<button type="button" class="btn-chip" data-country="독일" aria-pressed="false">독일</button>
 							<button type="button" class="btn-chip" data-country="캐나다" aria-pressed="false">캐나다</button>
-							<button type="button" class="btn-chip" data-country="이탈리아"
-								aria-pressed="false">이탈리아</button>
+							<button type="button" class="btn-chip" data-country="이탈리아" aria-pressed="false">이탈리아</button>
 							<button type="button" class="btn-chip" data-country="러시아" aria-pressed="false">러시아</button>
 							<button type="button" class="btn-chip" data-country="호주" aria-pressed="false">호주</button>
 							<button type="button" class="btn-chip" data-country="스페인" aria-pressed="false">스페인</button>
@@ -176,10 +152,8 @@
 							<div class="range-block">
 								<span class="range-label">신호등 지수 (취향 평점)</span>
 								<div class="range-track-wrap range-traffic">
-									<input type="range" class="filter-range" min="0" max="100" step="1" value="0"
-										data-range="rating-min" aria-label="신호등 지수 최소" />
-									<input type="range" class="filter-range" min="0" max="100" step="1" value="100"
-										data-range="rating-max" aria-label="신호등 지수 최대" />
+									<input type="range" class="filter-range" min="0" max="100" step="1" value="0" data-range="rating-min" aria-label="신호등 지수 최소" />
+									<input type="range" class="filter-range" min="0" max="100" step="1" value="100" data-range="rating-max" aria-label="신호등 지수 최대" />
 								</div>
 								<div class="range-minmax">
 									<span data-range-label="rating-min">0%</span>
@@ -189,10 +163,8 @@
 							<div class="range-block">
 								<span class="range-label">별점</span>
 								<div class="range-track-wrap">
-									<input type="range" class="filter-range" min="0.5" max="5.0" step="0.5" value="0.5"
-										data-range="star-min" aria-label="별점 최소" />
-									<input type="range" class="filter-range" min="0.5" max="5.0" step="0.5" value="5.0"
-										data-range="star-max" aria-label="별점 최대" />
+									<input type="range" class="filter-range" min="0.5" max="5.0" step="0.5" value="0.5" data-range="star-min" aria-label="별점 최소" />
+									<input type="range" class="filter-range" min="0.5" max="5.0" step="0.5" value="5.0" data-range="star-max" aria-label="별점 최대" />
 								</div>
 								<div class="range-minmax">
 									<span data-range-label="star-min">0.5</span>
@@ -224,10 +196,8 @@
 						<div class="filter-box filter-box-column">
 							<div class="range-block">
 								<div class="range-track-wrap">
-									<input type="range" class="filter-range" min="1874" max="2027" step="1" value="1874"
-										data-range="year-min" aria-label="공개연도 최소" />
-									<input type="range" class="filter-range" min="1874" max="2027" step="1" value="2027"
-										data-range="year-max" aria-label="공개연도 최대" />
+									<input type="range" class="filter-range" min="1874" max="2027" step="1" value="1874" data-range="year-min" aria-label="공개연도 최소" />
+									<input type="range" class="filter-range" min="1874" max="2027" step="1" value="2027" data-range="year-max" aria-label="공개연도 최대" />
 								</div>
 								<div class="range-minmax">
 									<span data-range-label="year-min">1874</span>
@@ -236,14 +206,10 @@
 							</div>
 							<div class="range-chips">
 								<button type="button" class="btn-chip" data-year="this" aria-pressed="false">올해</button>
-								<button type="button" class="btn-chip" data-year="2020s"
-									aria-pressed="false">2020년대</button>
-								<button type="button" class="btn-chip" data-year="2010s"
-									aria-pressed="false">2010년대</button>
-								<button type="button" class="btn-chip" data-year="2000s"
-									aria-pressed="false">2000년대</button>
-								<button type="button" class="btn-chip" data-year="1990s"
-									aria-pressed="false">1990년대</button>
+								<button type="button" class="btn-chip" data-year="2020s" aria-pressed="false">2020년대</button>
+								<button type="button" class="btn-chip" data-year="2010s" aria-pressed="false">2010년대</button>
+								<button type="button" class="btn-chip" data-year="2000s" aria-pressed="false">2000년대</button>
+								<button type="button" class="btn-chip" data-year="1990s" aria-pressed="false">1990년대</button>
 							</div>
 						</div>
 					</div>
@@ -257,10 +223,8 @@
 							<div class="range-block">
 								<span class="range-label">IMDB 평점</span>
 								<div class="range-track-wrap">
-									<input type="range" class="filter-range" min="1.0" max="10.0" step="0.5" value="1.0"
-										data-range="imdb-min" aria-label="IMDB 평점 최소" />
-									<input type="range" class="filter-range" min="1.0" max="10.0" step="0.5"
-										value="10.0" data-range="imdb-max" aria-label="IMDB 평점 최대" />
+									<input type="range" class="filter-range" min="1.0" max="10.0" step="0.5" value="1.0" data-range="imdb-min" aria-label="IMDB 평점 최소" />
+									<input type="range" class="filter-range" min="1.0" max="10.0" step="0.5" value="10.0" data-range="imdb-max" aria-label="IMDB 평점 최대" />
 								</div>
 								<div class="range-minmax">
 									<span data-range-label="imdb-min">1.0</span>
@@ -270,10 +234,8 @@
 							<div class="range-block">
 								<span class="range-label">로튼토마토 평점</span>
 								<div class="range-track-wrap">
-									<input type="range" class="filter-range" min="0" max="100" step="5" value="0"
-										data-range="rt-min" aria-label="로튼토마토 평점 최소" />
-									<input type="range" class="filter-range" min="0" max="100" step="5" value="100"
-										data-range="rt-max" aria-label="로튼토마토 평점 최대" />
+									<input type="range" class="filter-range" min="0" max="100" step="5" value="0" data-range="rt-min" aria-label="로튼토마토 평점 최소" />
+									<input type="range" class="filter-range" min="0" max="100" step="5" value="100" data-range="rt-max" aria-label="로튼토마토 평점 최대" />
 								</div>
 								<div class="range-minmax">
 									<span data-range-label="rt-min">0</span>
@@ -291,10 +253,8 @@
 						<div class="filter-box filter-box-column">
 							<div class="range-block">
 								<div class="range-track-wrap">
-									<input type="range" class="filter-range" min="0" max="4000" step="500" value="0"
-										data-range="price-min" aria-label="가격 최소" />
-									<input type="range" class="filter-range" min="0" max="4000" step="500" value="4000"
-										data-range="price-max" aria-label="가격 최대" />
+									<input type="range" class="filter-range" min="0" max="4000" step="500" value="0" data-range="price-min" aria-label="가격 최소" />
+									<input type="range" class="filter-range" min="0" max="4000" step="500" value="4000" data-range="price-max" aria-label="가격 최대" />
 								</div>
 								<div class="range-minmax">
 									<span data-range-label="price-min">0원</span>
@@ -325,10 +285,8 @@
 						<div class="filter-box filter-box-column">
 							<div class="range-block">
 								<div class="range-track-wrap">
-									<input type="range" class="filter-range" min="0" max="700" step="10" value="0"
-										data-range="runtime-min" aria-label="상영시간 최소" />
-									<input type="range" class="filter-range" min="0" max="700" step="10" value="700"
-										data-range="runtime-max" aria-label="상영시간 최대" />
+									<input type="range" class="filter-range" min="0" max="700" step="10" value="0" data-range="runtime-min" aria-label="상영시간 최소" />
+									<input type="range" class="filter-range" min="0" max="700" step="10" value="700" data-range="runtime-max" aria-label="상영시간 최대" />
 								</div>
 								<div class="range-minmax">
 									<span data-range-label="runtime-min">0분</span>
@@ -360,44 +318,34 @@
 				<div class="group-filter">
 					<button type="button" class="btn-filter" data-platform="all" aria-pressed="true">전체</button>
 					<button type="button" class="btn-filter" data-platform="netflix" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="20"
-							height="20" />넷플릭스
+						<img src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="20" height="20" />넷플릭스
 					</button>
 					<button type="button" class="btn-filter" data-platform="tving" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-tving.svg" alt="" width="20"
-							height="20" />티빙
+						<img src="../../assets/images/common/platform/icon-platform-tving.svg" alt="" width="20" height="20" />티빙
 					</button>
 					<button type="button" class="btn-filter" data-platform="coupang-play" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-coupang-play.svg" alt="" width="20"
-							height="20" />쿠팡플레이
+						<img src="../../assets/images/common/platform/icon-platform-coupang-play.svg" alt="" width="20" height="20" />쿠팡플레이
 					</button>
 					<button type="button" class="btn-filter" data-platform="disney-plus" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" width="20"
-							height="20" />디즈니+
+						<img src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" width="20" height="20" />디즈니+
 					</button>
 					<button type="button" class="btn-filter" data-platform="wavve" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="" width="20"
-							height="20" />웨이브
+						<img src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="" width="20" height="20" />웨이브
 					</button>
 					<button type="button" class="btn-filter" data-platform="laftel" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-laftel.svg" alt="" width="20"
-							height="20" />라프텔
+						<img src="../../assets/images/common/platform/icon-platform-laftel.svg" alt="" width="20" height="20" />라프텔
 					</button>
 					<button type="button" class="btn-filter" data-platform="watcha" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-watcha.svg" alt="" width="20"
-							height="20" />왓챠
+						<img src="../../assets/images/common/platform/icon-platform-watcha.svg" alt="" width="20" height="20" />왓챠
 					</button>
 					<button type="button" class="btn-filter" data-platform="apple-tv" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-apple-tv.svg" alt="" width="20"
-							height="20" />Apple TV
+						<img src="../../assets/images/common/platform/icon-platform-apple-tv.svg" alt="" width="20" height="20" />Apple TV
 					</button>
 					<button type="button" class="btn-filter" data-platform="amazon-video" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-amazon-video.svg" alt="" width="20"
-							height="20" />아마존 프라임 비디오
+						<img src="../../assets/images/common/platform/icon-platform-amazon-video.svg" alt="" width="20" height="20" />아마존 프라임 비디오
 					</button>
 					<button type="button" class="btn-filter" data-platform="cinefox" aria-pressed="false">
-						<img src="../../assets/images/common/platform/icon-platform-cinefox.svg" alt="" width="20"
-							height="20" />씨네폭스
+						<img src="../../assets/images/common/platform/icon-platform-cinefox.svg" alt="" width="20" height="20" />씨네폭스
 					</button>
 				</div>
 
@@ -428,36 +376,35 @@
 				<div class="list-header">
 					<span class="list-title">작품 목록</span>
 					<select class="sort-select" aria-label="정렬 기준">
-						<option value="popular">인기순</option>
+						<option value="popular" selected>인기순</option>
 						<option value="latest">최신순</option>
 						<option value="rating">평점순</option>
 					</select>
 				</div>
 
 				<!-- 작품 카드 그리드 -->
-				<div class="list-poster"></div>
+				<ul class="list-poster"></ul>
 
 				<!-- JS가 cloneNode(true)로 복제해 쓰는 숨긴 틀 -->
 				<div class="wrap-template" hidden>
-					<article class="card-movie">
-						<a href="#">
-							<div class="img-poster">
-								<img src="" alt="" />
-							</div>
-							<div class="info-card">
-								<h3 class="title-card"></h3>
-								<p class="text-rating">
-									<span class="text-score"></span>
-								</p>
-								<p class="text-genre"></p>
-								<p class="text-platform">
-									<img src="" alt="" width="16" height="16" />
-									<span class="text-name"></span>
-								</p>
-							</div>
-						</a>
-					</article>
-					<p class="text-empty"></p>
+					<ul>
+						<!-- 틀: 작품 카드 (예정작 & 신작과 같은 구조, 스타일은 assets/css/user/components.css) -->
+						<li>
+							<a href="detail.html" class="card-movie">
+								<span class="img-poster"><img alt="" /></span>
+								<!-- 제목 + OTT 로고 (OTT 이름은 스크린리더 전용) -->
+								<span class="group-title">
+									<strong class="title-card ellipsis"></strong>
+									<span class="text-platform"><img alt="" width="24" height="24" /><span class="text-name sr-only"></span></span>
+								</span>
+								<!-- 평점 색상: rating-none / low / mid / high 클래스를 JS가 추가 -->
+								<span class="text-rating"><span class="sr-only">평점</span><span class="text-score"></span></span>
+								<span class="text-genre"></span>
+							</a>
+						</li>
+						<!-- 틀: 안내 문구 (결과 없음, 불러오기 실패) -->
+						<li class="text-empty"></li>
+					</ul>
 				</div>
 			</section>
 		</div>
@@ -467,6 +414,7 @@
 	<div data-include="../_include/footer.html"></div>
 	<script src="../../assets/js/include.js"></script>
 	<script src="../js/common.js"></script>
+	<script src="../js/explore.js"></script>
 </body>
 
 </html>

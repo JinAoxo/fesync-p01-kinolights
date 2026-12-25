@@ -232,7 +232,7 @@ function bindEvents(list) {
     initDualRanges(list);
 
     // 검색
-    var searchForm = document.querySelector(".filter-search");
+    var searchForm = document.querySelector(".form-search");
     var searchInput = document.querySelector("#filter-search-input");
     if (searchForm && searchInput) {
         searchForm.addEventListener("submit", function (e) {
@@ -561,7 +561,7 @@ function cloneTemplate(selector) {
 }
 
 function createCard(item) {
-    var node = cloneTemplate(".card-movie");
+    var node = cloneTemplate("li");
     var poster = node.querySelector(".img-poster img");
     var platformIcon = node.querySelector(".text-platform img");
 
@@ -574,6 +574,8 @@ function createCard(item) {
     }
     poster.alt = item.title;
 
+    // 누르면 해당 작품의 상세 페이지로 이동 (예정작 & 신작과 같은 방식)
+    node.querySelector(".card-movie").href = "detail.html?id=" + item.id;
     node.querySelector(".title-card").textContent = item.title;
 
     var rating = node.querySelector(".text-rating");

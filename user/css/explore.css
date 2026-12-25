@@ -1,79 +1,14 @@
 @charset "utf-8";
 
 /* 탐색 */
-/* 왼쪽 필터 상단 검색 창 + 모바일 필터 토글 버튼 */
+/* 왼쪽 필터 상단 검색 창(.form-search: components.css에서 공통 관리) + 모바일 필터 토글 버튼 */
 .filter-sidebar .filter-top-bar {
     display: flex;
     gap: var(--spacing-8);
-    margin-bottom: var(--spacing-16);
+    margin-bottom: var(--spacing-24);
 }
 
-.filter-sidebar .filter-search {
-    display: flex;
-    flex: 1;
-    gap: var(--spacing-8);
-    min-width: 0;
-}
-
-.filter-sidebar .filter-search .search-input {
-    flex: 1;
-    min-width: 0;
-    padding: var(--spacing-8) var(--spacing-12);
-
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-card);
-
-    font-size: var(--font-size-caption);
-    color: var(--color-text);
-
-    transition: border-color var(--transition-fast);
-}
-
-.filter-sidebar .filter-search .search-input::placeholder {
-    color: var(--color-text-sub);
-}
-
-.filter-sidebar .filter-search .search-input:focus-visible {
-    border-color: var(--color-primary);
-    outline: none;
-}
-
-.filter-sidebar .filter-search .btn-search {
-    flex-shrink: 0;
-    padding: var(--spacing-8) var(--spacing-12);
-
-    background-color: var(--color-primary);
-    border: none;
-    border-radius: var(--radius-card);
-
-    font-size: var(--font-size-caption);
-    font-weight: var(--font-weight-semibold);
-    color: var(--color-text);
-    white-space: nowrap;
-    cursor: pointer;
-
-    transition: opacity var(--transition-fast);
-}
-
-.filter-sidebar .filter-search .btn-search:hover,
-.filter-sidebar .filter-search .btn-search:focus-visible {
-    opacity: 0.9;
-}
-
-.filter-sidebar .filter-search .blind {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    margin: -1px;
-    padding: 0;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
-}
-
-/* 모바일 전용 필터 접기/펼치기 버튼 (PC에서는 숨김) */
+/* 태블릿, 모바일 전용 필터 접기/펼치기 버튼 (PC에서는 숨김) */
 .filter-sidebar .btn-filter-toggle {
     display: none;
     flex-shrink: 0;
@@ -90,17 +25,6 @@
     cursor: pointer;
 }
 
-/* Page Title */
-.area-title {
-    margin-bottom: var(--spacing-32);
-}
-
-.area-title .title-page {
-    font-size: var(--font-size-page-title);
-    font-weight: var(--font-weight-bold);
-    line-height: var(--line-height-title);
-}
-
 /* 좌우 2단 레이아웃: 왼쪽 필터 + 오른쪽 콘텐츠 */
 .explore-layout {
     display: flex;
@@ -114,21 +38,19 @@
     width: 300px;
 }
 
-/* 필터 상단 헤더 (필터 / 초기화) */
+/* 필터 제목 영역 (필터 / 초기화): 검색 창과 구분선으로 나눔 */
 .filter-sidebar .filter-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: var(--spacing-16);
     margin-bottom: var(--spacing-24);
+    padding: 18px var(--spacing-4) 0; /* 좌우: 추천, 장르 제목(.filter-group-header)과 같은 선 */
 
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-card);
+    border-top: 1px solid var(--color-border);
 }
 
 .filter-sidebar .filter-title {
-    font-size: var(--font-size-base);
+    font-size: var(--font-size-sub-title);
     font-weight: var(--font-weight-bold);
     color: var(--color-text);
 }
@@ -150,6 +72,16 @@
 .filter-sidebar .btn-select-all:hover,
 .filter-sidebar .btn-select-all:focus-visible {
     color: var(--color-text);
+}
+
+/* 초기화 아이콘: CSS mask로 표시해 글자색(기본, 호버)과 항상 같은 색 */
+.filter-sidebar .btn-reset .icon-reset {
+    width: 12px;
+    height: 12px;
+
+    background-color: currentColor;
+
+    mask: url("../../assets/images/user/icons/icon-reset.svg") no-repeat center / contain;
 }
 
 /* 각 필터 그룹 */
@@ -483,100 +415,19 @@
     color: var(--color-text-sub);
 }
 
+/* 회원가입 생년월일 셀렉트(.select-birth)와 같은 화살표, 작은 크기에 맞게 아이콘 20px → 16px, 글자와의 간격 8px → 4px */
 .explore-content .list-header .sort-select {
-    padding: var(--spacing-4) var(--spacing-12);
+    padding: var(--spacing-4) calc(var(--spacing-12) + 16px + var(--spacing-4)) var(--spacing-4) var(--spacing-12);
 
-    background-color: var(--color-surface);
+    background: var(--color-surface) url("../../assets/images/user/icons/icon-chevron-down.svg") no-repeat right var(--spacing-12) center / 16px;
     border: 1px solid var(--color-border);
     border-radius: 6px;
 
     font-size: var(--font-size-caption);
     color: var(--color-text);
-}
 
-/* Poster List (PC: 5열 그리드) */
-.explore-content .list-poster {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: var(--spacing-16);
-}
-
-.explore-content .card-movie {
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-4);
-}
-
-/* 포스터 이미지 */
-.explore-content .card-movie .img-poster {
-    display: block;
-    aspect-ratio: var(--ratio-poster);
-    margin-bottom: var(--spacing-4);
-    overflow: hidden;
-
-    background-color: var(--color-surface);
-    border-radius: var(--radius-card);
-}
-
-.explore-content .card-movie .img-poster img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.explore-content .card-movie .title-card {
-    font-size: var(--font-size-small);
-    font-weight: var(--font-weight-semibold);
-}
-
-/* 평점 색상 (신호등 지수) */
-.explore-content .card-movie .text-rating {
-    font-size: var(--font-size-caption);
-    font-weight: var(--font-weight-semibold);
-}
-
-.explore-content .card-movie .text-rating.rating-high {
-    color: #22c55e;
-}
-
-.explore-content .card-movie .text-rating.rating-mid {
-    color: #eab308;
-}
-
-.explore-content .card-movie .text-rating.rating-low {
-    color: #ef4444;
-}
-
-.explore-content .card-movie .text-rating.rating-none {
-    color: var(--color-text-sub);
-}
-
-/* 장르 */
-.explore-content .card-movie .text-genre {
-    font-size: var(--font-size-caption);
-    color: var(--color-text-sub);
-}
-
-.explore-content .card-movie .text-platform {
-    display: flex;
-    align-items: center;
-    gap: var(--spacing-4);
-
-    font-size: var(--font-size-caption);
-    font-weight: var(--font-weight-semibold);
-    line-height: var(--line-height-caption);
-    color: var(--color-primary);
-}
-
-.explore-content .card-movie .text-platform img {
-    flex-shrink: 0;
-    width: var(--icon-size-small);
-    height: var(--icon-size-small);
-}
-
-.explore-content .card-movie:hover .title-card,
-.explore-content .card-movie:focus-visible .title-card {
-    text-decoration: underline;
+    cursor: pointer;
+    appearance: none;
 }
 
 /* 빈 목록 안내 문구 */
@@ -587,28 +438,51 @@
     color: var(--color-text-sub);
 }
 
-/* ===== Responsive (모바일: 1단 전환, 필터 접기/펼치기, 포스터 3열) ===== */
-@media (width < 768px) {
-    .area-title .title-page {
-        font-size: 24px;
-    }
-
+/* ===== Responsive (태블릿, 모바일: 1단 전환, 필터 접기/펼치기) ===== */
+@media (width <= 1024px) {
     .explore-layout {
         flex-direction: column;
+        gap: var(--spacing-24);
+    }
+
+    .explore-content {
+        width: 100%;
     }
 
     .filter-sidebar {
         width: 100%;
     }
 
-    /* 모바일에서만 필터 열기/닫기 버튼 표시 */
+    /* 태블릿, 모바일에서만 필터 열기/닫기 버튼 표시 */
     .filter-sidebar .btn-filter-toggle {
         display: inline-flex;
         align-items: center;
         justify-content: center;
+        gap: var(--spacing-4);
     }
 
-    /* 모바일에서는 기본적으로 필터 상세 접기 */
+    /* 화살표: 필터가 열리면 위쪽으로 회전 (버튼의 aria-expanded 값 기준) */
+    .filter-sidebar .btn-filter-toggle .icon-arrow {
+        width: 14px;
+        height: 14px;
+
+        background-color: currentColor;
+
+        mask: url("../../assets/images/user/icons/icon-chevron-down.svg") no-repeat center / contain;
+
+        transition: transform var(--transition-fast);
+    }
+
+    .filter-sidebar .btn-filter-toggle[aria-expanded="true"] .icon-arrow {
+        transform: rotate(180deg);
+    }
+
+    /* 필터를 닫았을 때 검색 창 아래 여백 제거 (여백은 필터가 열렸을 때만 .filter-detail에 적용) */
+    .filter-sidebar .filter-top-bar {
+        margin-bottom: 0;
+    }
+
+    /* 태블릿, 모바일에서는 기본적으로 필터 상세 접기 */
     .filter-sidebar .filter-detail {
         display: none;
     }
@@ -616,10 +490,45 @@
     /* JS가 .is-open 클래스를 붙이면 펼쳐짐 */
     .filter-sidebar .filter-detail.is-open {
         display: block;
+        margin-top: var(--spacing-24);
+    }
+}
+
+/* ===== Responsive (모바일: OTT 필터, 탭 메뉴 가로 스크롤) ===== */
+@media (width < 768px) {
+    .explore-layout {
+        gap: 0; /* 간격은 OTT 필터 높이(63px)의 위아래 여유로 처리 */
     }
 
-    .explore-content .list-poster {
-        grid-template-columns: repeat(3, 1fr);
-        gap: var(--spacing-12);
+    /* OTT 필터, 탭 메뉴: 한 줄 + 가로 스크롤 */
+    .explore-content .group-filter,
+    .explore-content .tab-menu {
+        overflow-x: auto;
+
+        scrollbar-width: none; /* 스크롤바 숨김 (터치로 가로 스크롤) */
+    }
+
+    .explore-content .group-filter,
+    .explore-content .tab-menu ul {
+        flex-wrap: nowrap;
+    }
+
+    /* OTT 필터 높이: 예정작 & 신작 페이지와 동일 */
+    .explore-content .group-filter {
+        align-items: center;
+        height: 63px;
+        margin-bottom: 0;
+    }
+
+    .explore-content .group-filter .btn-filter,
+    .explore-content .tab-menu li {
+        flex-shrink: 0;
+
+        white-space: nowrap;
+    }
+
+    /* 강조선이 스크롤 영역 밖으로 나가 잘리지 않도록 */
+    .explore-content .tab-menu .btn-tab[aria-current="page"]::after {
+        bottom: 0;
     }
 }
