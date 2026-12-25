@@ -42,3 +42,294 @@ body {
 	line-height: var(--line-height-title); /* 제목 줄 간격 (1.4) */
 	color: var(--color-text); /* 제목 글자색 */
 }
+
+/* 오른쪽 '더보기' 누르는 글자 */
+.btn-text {
+	font-size: var(--font-size-small); /* 약간 작은 글자 크기 (14px) */
+	font-weight: var(--font-weight-semibold); /* 중간 굵기 (600) */
+	color: var(--color-text); /* 기본 글자색 */
+	text-decoration: none; /* 글자 아래 밑줄 없애기 */
+	transition: color var(--transition-fast); /* 마우스를 올릴 때 글자색이 부드럽게 바뀜 (0.2초) */
+}
+
+/* '더보기' 글자에 마우스를 올렸을 때 */
+.btn-text:hover,
+.btn-text:focus-visible {
+	color: var(--color-primary); /* 강조 색상으로 글자색 변경 */
+}
+
+/* ==========================================================================
+   [2. OTT 선택 버튼 줄] (.tab-list / .tab-btn)
+   - '전체', '박스오피스', '넷플릭스' 등 둥근 알약 모양의 선택 버튼들입니다.
+   ========================================================================== */
+
+/* 선택 버튼들을 가로로 한 줄에 모아두는 틀 */
+.tab-list {
+	display: flex; /* 버튼들을 가로로 나란히 세움 */
+	align-items: center; /* 버튼 높이 가운데 맞춤 */
+	gap: var(--spacing-8); /* 버튼과 버튼 사이의 좌우 간격 (8px) */
+	margin-bottom: var(--spacing-24); /* 버튼 줄과 아래 포스터 그림 사이의 간격 (24px) */
+	overflow-x: auto; /* 화면이 좁아지면 버튼이 아래로 떨어지지 않고 옆으로 밀어서 볼 수 있게 함 */
+	scrollbar-width: none; /* 파이어폭스 브라우저에서 가로 스크롤 막대 숨김 */
+	-ms-overflow-style: none; /* 인터넷 익스플로러에서 가로 스크롤 막대 숨김 */
+}
+
+/* 크롬/사파리 브라우저에서 가로 스크롤 막대 숨김 */
+.tab-list::-webkit-scrollbar {
+	display: none;
+}
+
+/* 개별 선택 버튼 (아직 누르지 않은 기본 상태) */
+.tab-btn {
+	flex-shrink: 0; /* 옆으로 밀어서 볼 때 버튼 크기가 찌그러지지 않게 고정 */
+	padding: var(--spacing-8) var(--spacing-16); /* 버튼 안쪽 여백 (위아래 8px, 양옆 16px) */
+	font-family: var(--font-family-base); /* 기본 글씨체 */
+	font-size: var(--font-size-small); /* 버튼 글자 크기 (14px) */
+	font-weight: var(--font-weight-semibold); /* 버튼 글자 굵기 (600) */
+	color: var(--color-text); /* 버튼 글자색 */
+	background-color: var(--color-surface); /* 버튼 바탕색 */
+	border: 1px solid var(--color-border); /* 버튼 테두리 선 (두께 1px, 실선) */
+	border-radius: 999px; /* 버튼 모서리를 완전히 둥글게(알약 모양) 만듦 */
+	cursor: pointer; /* 마우스를 올리면 손가락 모양으로 바뀜 */
+	transition:
+		background-color var(--transition-fast),
+		color var(--transition-fast),
+		border-color var(--transition-fast); /* 바탕·글자·테두리 색이 부드럽게 바뀌는 속도 (0.2초) */
+}
+
+/* 선택 버튼에 마우스를 올렸을 때 */
+.tab-btn:hover,
+.tab-btn:focus-visible {
+	border-color: var(--color-primary); /* 테두리 선 색깔을 강조 색으로 변경 */
+	color: var(--color-primary); /* 글자 색깔을 강조 색으로 변경 */
+}
+
+/* 현재 선택되어 있는 버튼 (.is-active) */
+.tab-btn.is-active {
+	background-color: var(--color-primary); /* 버튼 바탕을 강조 색으로 채움 */
+	border-color: var(--color-primary); /* 테두리 선도 강조 색으로 맞춤 */
+	color: var(--color-surface); /* 글자는 밝은 흰색 계열로 변경 */
+}
+
+/* ==========================================================================
+   [3. 영화·드라마 포스터 목록] (.card-*)
+   - 포스터 그림, 순위 숫자, 종료 알림 표식, 작품 제목, 평점 영역입니다.
+   ========================================================================== */
+
+.card-slider {
+	width: 100%; /* 가로 폭 전체 채움 */
+}
+
+/* 포스터 6개를 가로로 나란히 세우는 칸막이 틀 */
+.card-list-poster {
+	display: grid; /* 바둑판 칸막이처럼 정렬하는 방식 */
+	grid-template-columns: repeat(6, 1fr); /* 가로를 똑같은 너비의 6칸으로 나눔 */
+	gap: var(--spacing-16); /* 포스터와 포스터 사이의 간격 (16px) */
+	list-style: none; /* 목록 앞에 자동으로 붙는 검은 점(•) 없애기 */
+}
+
+/* 포스터 한 개 묶음 */
+.card-poster {
+	min-width: 0; /* 작품 제목이 길어서 '...'으로 줄어들 때 칸이 억지로 넓어지는 것 방지 */
+}
+
+/* 포스터와 제목 전체를 누를 수 있게 감싸는 링크 */
+.card-link {
+	display: block; /* 네모 칸 전체가 눌리도록 설정 */
+	text-decoration: none; /* 링크 밑줄 없애기 */
+	color: inherit; /* 바깥 글자색 그대로 따라감 */
+}
+
+/* 포스터 그림이 들어가는 세로로 긴 네모 상자 (2:3 비율) */
+.card-thumb {
+	position: relative; /* 그림 위에 순위 숫자(1,2,3)나 '오늘 종료' 표식을 겹쳐 올리기 위한 기준 틀 */
+	width: 100%; /* 가로 폭 꽉 채움 */
+	aspect-ratio: var(--ratio-poster); /* 포스터 가로:세로 비율을 2:3으로 자동 고정 */
+	background-color: var(--color-surface); /* 그림이 들어가기 전 빈 상자 바탕색 */
+	border: 1px solid var(--color-border); /* 포스터 바깥쪽 1px 테두리 선 */
+	border-radius: var(--radius-card); /* 포스터 네 귀퉁이 모서리를 둥글게 깎음 (8px) */
+	overflow: hidden; /* 둥글게 깎인 모서리 밖으로 그림이 튀어나오지 않게 깔끔히 자름 */
+	margin-bottom: var(--spacing-8); /* 포스터 그림과 아래 작품 제목 사이의 간격 (8px) */
+}
+
+/* 포스터 실제 그림 (<img>) */
+.card-thumb img {
+	width: 100%; /* 상자 가로 크기에 딱 맞춤 */
+	height: 100%; /* 상자 세로 크기에 딱 맞춤 */
+	object-fit: cover; /* 그림이 찌그러지지 않게 비율을 유지하며 상자에 꽉 채움 */
+	display: block; /* 그림 아래쪽에 생기는 미세한 빈 틈 제거 */
+	transition: transform var(--transition-fast); /* 마우스 올릴 때 그림이 커지는 속도 (0.2초) */
+}
+
+/* 포스터에 마우스를 올리면 그림이 살짝 커지는 효과 */
+.card-link:hover .card-thumb img {
+	transform: scale(1.04); /* 원래 크기보다 1.04배 부드럽게 확대 */
+}
+
+/* 포스터 왼쪽 아래에 겹쳐 보이는 순위 숫자 (1, 2, 3...) */
+.card-rank {
+	position: absolute; /* 포스터 그림 위에 겹쳐서 띄움 */
+	left: var(--spacing-12); /* 왼쪽 테두리에서 12px 안쪽으로 띄움 */
+	bottom: var(--spacing-8); /* 아래쪽 테두리에서 8px 위쪽으로 띄움 */
+	font-size: var(--font-size-page-title); /* 큰 순위 숫자 크기 (28px) */
+	font-weight: var(--font-weight-bold); /* 아주 굵은 숫자 (700) */
+	line-height: 1; /* 숫자 위아래 여백 최소화 */
+	color: var(--color-surface); /* 밝은 흰색 계열 숫자 */
+}
+
+/* 포스터 오른쪽 위에 겹쳐 보이는 빨간 알림 표식 (예: 오늘 종료, D-2) */
+.badge-danger {
+	position: absolute; /* 포스터 그림 위에 겹쳐서 띄움 */
+	top: var(--spacing-8); /* 위쪽 테두리에서 8px 아래로 띄움 */
+	right: var(--spacing-8); /* 오른쪽 테두리에서 8px 안쪽으로 띄움 */
+	padding: var(--spacing-4) var(--spacing-8); /* 알림 표식 안쪽 여백 (위아래 4px, 양옆 8px) */
+	font-size: var(--font-size-caption); /* 작은 알림 글자 크기 (12px) */
+	font-weight: var(--font-weight-bold); /* 굵은 글씨 (700) */
+	line-height: 1.2; /* 줄 간격 */
+	color: var(--color-surface); /* 밝은 흰색 계열 글자 */
+	background-color: var(--color-danger); /* 빨간색 경고 바탕색 */
+	border-radius: var(--radius-button); /* 알림 표식 모서리 살짝 둥글게 (4px) */
+}
+
+/* 포스터 아래쪽 글자 묶음 (제목 + 평점 + 장르 설명) */
+.card-info {
+	display: flex; /* 글자 줄을 세로로 차곡차곡 쌓음 */
+	flex-direction: column; /* 위에서 아래 방향으로 배치 */
+	gap: var(--spacing-4); /* 제목 줄, 평점 줄, 장르 줄 사이의 세로 간격 (4px) */
+}
+
+/* 영화·드라마 제목 글자 */
+.card-title {
+	font-size: var(--font-size-base); /* 제목 글자 크기 (16px) */
+	font-weight: var(--font-weight-semibold); /* 중간 굵기 (600) */
+	color: var(--color-text); /* 기본 글자색 */
+	white-space: nowrap; /* 제목이 길어도 두 줄로 바뀌지 않고 한 줄만 유지 */
+	overflow: hidden; /* 칸을 넘어가는 긴 글자 숨김 */
+	text-overflow: ellipsis; /* 잘린 글자 끝을 '...'으로 표시 */
+}
+
+/* 신호등 그림과 퍼센트(%) 점수를 가로로 나란히 놓는 줄 */
+.card-score {
+	display: flex; /* 그림과 숫자를 가로로 나란히 배치 */
+	align-items: center; /* 위아래 가운데 맞춤 */
+	gap: var(--spacing-4); /* 신호등 그림과 숫자 사이의 간격 (4px) */
+}
+
+/* 신호등 지수 퍼센트 숫자 (예: 91.2%) */
+.badge-score {
+	font-size: var(--font-size-small); /* 약간 작은 글자 크기 (14px) */
+	font-weight: var(--font-weight-bold); /* 굵은 글씨 (700) */
+	color: var(--color-primary); /* 강조 색상으로 표시 */
+}
+
+/* 개봉 연도 · 장르 · 몇 부작인지 알려주는 작은 설명 글자 */
+.card-meta {
+	font-size: var(--font-size-caption); /* 가장 작은 설명 글자 크기 (12px) */
+	color: var(--color-text); /* 기본 글자색 */
+	opacity: 0.7; /* 글자를 살짝 연하게(70% 진하기) 만들어 부가 설명 느낌 표현 */
+	white-space: nowrap; /* 한 줄 유지 */
+	overflow: hidden; /* 넘치는 글자 숨김 */
+	text-overflow: ellipsis; /* 잘린 글자 끝을 '...'으로 표시 */
+}
+
+/* ==========================================================================
+   [4. 중간 가로 광고·이벤트 배너] (.main-banner)
+   - 화면 중간에 들어가는 가로로 긴 홍보 그림 영역입니다.
+   ========================================================================== */
+
+.main-banner {
+	margin-bottom: var(--spacing-48); /* 배너 아래쪽 빈 공간 (48px) */
+}
+
+.banner-link {
+	display: block; /* 배너 그림 전체를 누를 수 있게 설정 */
+}
+
+/* 배너 그림이 들어가는 가로로 긴 상자 */
+.banner-thumb {
+	width: 100%; /* 가로 폭 100% 꽉 채움 */
+	aspect-ratio: var(--ratio-thumbnail); /* 16:9 가로로 긴 비율 기준 */
+	max-height: 140px; /* 큰 화면에서 배너가 위아래로 너무 커지지 않게 최대 높이 제한 */
+	background-color: var(--color-surface); /* 그림 넣기 전 빈 상자 바탕색 */
+	border: 1px solid var(--color-border); /* 배너 바깥쪽 1px 테두리 선 */
+	border-radius: var(--radius-card); /* 배너 네 모서리를 둥글게 깎음 (8px) */
+	overflow: hidden; /* 모서리 밖으로 그림이 튀어나오지 않게 자름 */
+}
+
+/* 배너 실제 그림 */
+.banner-thumb img {
+	width: 100%; /* 상자 가로에 맞춤 */
+	height: 100%; /* 상자 세로에 맞춤 */
+	object-fit: cover; /* 비율이 찌그러지지 않게 꽉 채움 */
+	display: block; /* 그림 아래 빈 틈 제거 */
+}
+
+/* ==========================================================================
+   [5. 화면 크기에 따른 자동 조절] 태블릿(992px 미만) & 스마트폰(768px 미만)
+   - 화면이 좁아져도 깨지지 않고 스마트폰 키노라이츠처럼 변하게 하는 규칙입니다.
+   ========================================================================== */
+
+/* 태블릿 화면 크기 (가로 992px 미만일 때 적용) */
+@media (max-width: 991px) {
+	#main {
+		padding: var(--spacing-16); /* 태블릿에서는 바깥 여백을 16px로 줄임 */
+	}
+
+	.card-list-poster {
+		grid-template-columns: repeat(4, 1fr); /* 가로 6칸에서 4칸으로 줄여서 배치 */
+		gap: var(--spacing-12); /* 포스터 사이 간격을 12px로 줄임 */
+	}
+}
+
+/* 스마트폰 화면 크기 (가로 768px 미만일 때 적용 - 손가락으로 옆으로 넘기는 방식) */
+@media (max-width: 767px) {
+	#main {
+		padding: var(--spacing-16); /* 스마트폰 상하좌우 여백 16px */
+	}
+
+	.main-section,
+	.main-banner {
+		margin-bottom: var(--spacing-32); /* 스마트폰에서는 각 구역 사이 간격을 32px로 줄임 */
+	}
+
+	.section-title {
+		font-size: var(--font-size-sub-title); /* 주제 제목 크기를 18px로 줄임 */
+	}
+
+	.tab-list {
+		margin-bottom: var(--spacing-16); /* 선택 버튼 줄과 포스터 사이 간격을 16px로 줄임 */
+	}
+
+	.tab-btn {
+		padding: var(--spacing-4) var(--spacing-12); /* 스마트폰 선택 버튼 안쪽 여백 줄임 */
+		font-size: var(--font-size-caption); /* 스마트폰 선택 버튼 글자 크기를 12px로 줄임 */
+	}
+
+	/* 스마트폰 포스터 리스트: 바둑판 배치를 풀고 손가락으로 옆으로 넘기는 가로 줄로 변경 */
+	.card-list-poster {
+		display: flex; /* 가로 한 줄로 길게 나열 */
+		gap: var(--spacing-12); /* 포스터 사이 간격 12px */
+		overflow-x: auto; /* 화면 밖으로 나간 포스터는 손가락으로 밀어서 옆으로 넘겨봄 */
+		scroll-snap-type: x mandatory; /* 옆으로 넘길 때 포스터가 어중간하게 걸치지 않고 딱딱 맞춰 멈춤 */
+		scrollbar-width: none; /* 스크롤 막대 숨김 */
+		-ms-overflow-style: none;
+	}
+
+	.card-list-poster::-webkit-scrollbar {
+		display: none; /* 크롬/사파리 스크롤바 숨김 */
+	}
+
+	/* 스마트폰 포스터 1개의 고정 크기 */
+	.card-poster {
+		flex: 0 0 132px; /* 포스터 가로 폭을 132px로 고정 (화면에 2개 반 정도 보임) */
+		scroll-snap-align: start; /* 스크롤이 멈출 때 포스터 왼쪽 끝을 기준선으로 맞춤 */
+	}
+
+	.card-title {
+		font-size: var(--font-size-small); /* 스마트폰 작품 제목 크기를 14px로 줄임 */
+	}
+
+	.banner-thumb {
+		max-height: 88px; /* 스마트폰 광고 배너 최대 높이를 88px로 줄임 */
+	}
+}
