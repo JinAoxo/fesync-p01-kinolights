@@ -38,12 +38,15 @@
 					<p>전체 n명</p>
 
 					<div class="group-action">
-						<input
-							type="search"
-							class="input-search"
-							placeholder="이름, 이메일로 검색"
-							aria-label="이름, 이메일로 검색"
-						/>
+						<div class="group-search">
+							<span class="icon-search"></span>
+							<input
+								type="search"
+								class="input-search"
+								placeholder="이름, 이메일로 검색"
+								aria-label="이름, 이메일로 검색"
+							/>
+						</div>
 
 						<select aria-label="권한">
 							<option>전체 권한</option>
@@ -55,7 +58,10 @@
 							<option>비활성</option>
 						</select>
 
-						<button type="button" class="btn-primary">관리자 등록</button>
+						<button type="button" class="btn-primary">
+							<span class="icon-plus"></span>
+							관리자 등록
+						</button>
 					</div>
 				</div>
 
@@ -98,7 +104,11 @@
 
 				<div class="group-bottom">
 					<button type="button" class="btn-delete">선택 삭제</button>
-					<div>페이지 번호</div>
+					<nav class="group-page" aria-label="페이지 이동">
+						<button type="button" class="btn-page" aria-label="이전 페이지" disabled>&lt;</button>
+						<button type="button" class="btn-page active" aria-current="page">1</button>
+						<button type="button" class="btn-page" aria-label="다음 페이지" disabled>&gt;</button>
+					</nav>
 				</div>
 			</section>
 		</main>
