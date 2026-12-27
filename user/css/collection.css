@@ -1,3 +1,111 @@
 @charset "utf-8";
 
-/* 컬렉션 */
+/* 페이지 제목 하단 여백 */
+#main>.area-title {
+    margin-bottom: 32px;
+}
+
+/* 컬렉션 전체 레이아웃 */
+.collection-container {
+    display: flex;
+    gap: 32px;
+}
+
+/* 사이드바 영역 */
+.collection-sidebar {
+    width: 30%;
+}
+
+.collection-sidebar button {
+    width: 100%;
+    padding: 16px 24px;
+    text-align: left;
+}
+
+.collection-sidebar button:hover {
+    border-radius: 8px;
+    background-color: #333333;
+}
+
+.collection-sidebar li.selected button {
+    border-radius: 8px;
+    background-color: #405de6;
+}
+
+/* 컬렉션 목록 영역 */
+.collection-list {
+    width: 70%;
+}
+
+/* 컬렉션 카드 3열 배치 */
+.collection-list ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* 컬렉션 카드 */
+.collection-list li {
+    width: calc((100% - 32px) / 3);
+    background-color: #252525;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.collection-list li a {
+    display: block;
+}
+
+/* 컬렉션 카드 호버 */
+.collection-list li:hover {
+    background-color: #333333;
+}
+
+/* 컬렉션 정보 영역 */
+.collection-info {
+    padding: 16px;
+    padding-right: 40px;
+    height: 100px;
+}
+
+/* 컬렉션 제목 */
+.collection-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+/* 작성자 및 작품 수 */
+.collection-meta {
+    font-size: 12px;
+    color: #999999;
+}
+
+/* 컬렉션 대표 이미지 */
+.collection-thumbnail {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+/* 북마크 버튼 */
+.collection-bookmark {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 16px;
+    height: 22px;
+    background-color: #aaaaaa;
+    clip-path: polygon(0 0,
+            100% 0,
+            100% 100%,
+            50% 75%,
+            0 100%);
+}
+
+.collection-bookmark:hover {
+    background-color: #ffffff;
+}
