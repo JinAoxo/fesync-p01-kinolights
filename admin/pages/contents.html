@@ -26,71 +26,217 @@
 				</ol>
 			</nav>
 
-			<section>
-				<div>
-					<h2>콘텐츠 목록</h2>
-					<p>등록된 영화 및 OTT 콘텐츠를 조회하고 관리할 수 있습니다.</p>
-				</div>
 
-				<div class="">
-					<p>검색등록</p>
+			<div class="section group-title">
+				<div class="title-page">
+					<span class="icon-title"></span>
+					<div>
+						<h2>콘텐츠 목록</h2>
+						<p>등록된 영화 및 OTT 콘텐츠를 조회하고 관리할 수 있습니다.</p>
+					</div>
 				</div>
+				<div class="group-action">
+					<div class="group-search">
+						<span class="icon-search"></span>
+						<input
+							type="search"
+							class="input-search"
+							placeholder="제목, 장르로 검색"
+							aria-label="제목, 장르로 검색"
+						/>
+					</div>
+					<button type="button" class="btn btn-filter">필터</button>
+					<button type="button" class="btn btn-primary">
+						<span class="icon-plus"></span>
+						콘텐츠 등록
+					</button>
+				</div>
+			</div>
+
+			<section class="section group-stat">
+				<article class="card-stat">
+					<span class="icon-stat total"></span>
+					<div>
+						<h3>전체 콘텐츠</h3>
+						<p>128</p>
+					</div>
+
+				</article>
+				<article class="card-stat active">
+					<span class="icon-stat public"></span>
+					<div>
+						<h3>공개</h3>
+						<p>112</p>
+					</div>
+				</article>
+				<article class="card-stat">
+					<span class="icon-stat private"></span>
+					<div>
+						<h3>비공개</h3>
+						<p>12</p>
+					</div>
+				</article>
+				<article class="card-stat">
+					<span class="icon-stat draft"></span>
+					<div>
+						<h3>임시저장</h3>
+						<p>4</p>
+					</div>
+				</article>
 			</section>
 
-			<section>
-				<article>
-					<h3>전체 콘텐츠</h3>
-					<p>n</p>
-				</article>
-				<article>
-					<h3>공개</h3>
-					<p>n</p>
-				</article>
-				<article>
-					<h3>비공개</h3>
-					<p>n</p>
-				</article>
-				<article>
-					<h3>임시저장</h3>
-					<p>n</p>
-				</article>
-			</section>
-
-			<section>
-				<table class="">
+			<section class="section box-contents">
+				<table class="table-contents">
+					<caption class="sr-only">콘텐츠 목록</caption>
+					<colgroup>
+						<col />
+						<col />
+						<col />
+						<col />
+						<col />
+						<col />
+						<col />
+						<col />
+						<col />
+					</colgroup>
 					<thead>
 						<tr>
-							<th>체크</th>
-							<th>No.</th>
-							<th>썸네일</th>
-							<th>제목</th>
-							<th>유형</th>
-							<th>상태</th>
-							<th>등록일</th>
-							<th>수정일</th>
-							<th>관리</th>
+							<th scope="col">
+								<input
+									type="checkbox"
+									aria-label="전체 선택"
+								/>
+							</th>
+							<th scope="col">No.</th>
+							<th scope="col">썸네일</th>
+							<th scope="col">제목</th>
+							<th scope="col">유형</th>
+							<th scope="col">상태</th>
+							<th scope="col">등록일</th>
+							<th scope="col">수정일</th>
+							<th scope="col">관리</th>
 						</tr>
 					</thead>
 					<tbody>
 						<tr>
-							<td></td>
-							<td></td>
-							<td></td>
-							<td></td>
-							<td></td>
-							<td></td>
-							<td></td>
-							<td></td>
-							<td></td>
+							<td>
+								<input
+									type="checkbox"
+									aria-label="콘텐츠 선택"
+								/>
+							</td>
+							<td>128</td>
+							<td><img src="../../assets/images/common/still/img-still-150680-02.webp" alt="" class="img-thumbnail" /></td>
+							<td>듄: 파트2</td>
+							<td><span class="badge-type movie">영화</span></td>
+							<td><span class="badge-status active">공개</span></td>
+							<td>2026-01-10</td>
+							<td>2026-01-12</td>
+							<td>
+								<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+								<button type="button" class="btn-remove">삭제</button>
+							</td>
 						</tr>
+						<tr>
+							<td>
+								<input
+									type="checkbox"
+									aria-label="콘텐츠 선택"
+								/>
+							</td>
+							<td>127</td>
+							<td><img src="../../assets/images/common/still/img-still-38343-05.webp" alt="" class="img-thumbnail" /></td>
+							<td>정년이</td>
+							<td><span class="badge-type series">시리즈</span></td>
+							<td><span class="badge-status active">공개</span></td>
+							<td>2026-01-09</td>
+							<td>2026-01-11</td>
+							<td>
+								<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+								<button type="button" class="btn-remove">삭제</button>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<input
+									type="checkbox"
+									aria-label="콘텐츠 선택"
+								/>
+							</td>
+							<td>126</td>
+							<td><img src="../../assets/images/common/still/img-still-110917-05.jpg" alt="" class="img-thumbnail" /></td>
+							<td>오징어 게임 시즌3</td>
+							<td><span class="badge-type series">시리즈</span></td>
+							<td><span class="badge-status inactive">비공개</span></td>
+							<td>2026-01-08</td>
+							<td>2026-01-10</td>
+							<td>
+								<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+								<button type="button" class="btn-remove">삭제</button>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<input
+									type="checkbox"
+									aria-label="콘텐츠 선택"
+								/>
+							</td>
+							<td>125</td>
+							<td><img src="../../assets/images/common/still/img-still-157023-01.webp" alt="" class="img-thumbnail" /></td>
+							<td>이웃집 토토로</td>
+							<td><span class="badge-type movie">영화</span></td>
+							<td><span class="badge-status active">공개</span></td>
+							<td>2026-01-08</td>
+							<td>2026-01-09</td>
+							<td>
+								<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+								<button type="button" class="btn-remove">삭제</button>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<input
+									type="checkbox"
+									aria-label="콘텐츠 선택"
+								/>
+							</td>
+							<td>124</td>
+							<td><img src="../../assets/images/common/still/img-still-10772-01.jpg" alt="" class="img-thumbnail" /></td>
+							<td>그해 우리는</td>
+							<td><span class="badge-type series">시리즈</span></td>
+							<td><span class="badge-status draft">임시저장</span></td>
+							<td>2026-01-07</td>
+							<td>2026-01-07</td>
+							<td>
+								<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+								<button type="button" class="btn-remove">삭제</button>
+							</td>
+						</tr>
+
 					</tbody>
 				</table>
-				<div class="">
-					<div>총 nnn건</div>
-					<div>페이지 번호</div>
-					<select aria-label="페이지당 개수">
-						<option>10개씩 보기</option>
-					</select>
+				<div class="group-bottom">
+					<div>총 128건</div>
+					<div class="group-action">
+						<nav class="group-page" aria-label="페이지 이동">
+							<button type="button" class="btn-page" aria-label="이전 페이지"><span class="icon-left">
+							</span></button>
+							<button type="button" class="btn-page active" aria-current="page">1</button>
+							<button type="button" class="btn-page">2</button>
+							<button type="button" class="btn-page">3</button>
+							<button type="button" class="btn-page">4</button>
+							<button type="button" class="btn-page">5</button>
+							<button type="button" class="btn-page" aria-label="다음 페이지"><span class="icon-right">
+							</span></button>
+						</nav>
+
+						<select aria-label="페이지당 개수">
+							<option>10개씩 보기</option>
+							<option>20개씩 보기</option>
+							<option>30개씩 보기</option>
+						</select>
+					</div>
 				</div>
 			</section>
 		</main>
