@@ -10,9 +10,19 @@
 	list-style: none;
 }
 .list-breadcrumb li + li::before {
-	margin: 0 var(--spacing-8);
+	display: inline-block;
 
-	content: ">";
+	width: 14px;
+	height: 14px;
+	margin: -2px var(--spacing-8) 0;
+
+	background-color: var(--color-text);
+
+	vertical-align: middle;
+
+	content: "";
+
+	mask: url("../../assets/images/user/icons/icon-chevron-right.svg") center / contain no-repeat;
 }
 
 /*큰 제목*/
