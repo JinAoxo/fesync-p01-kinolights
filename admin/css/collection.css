@@ -1,3 +1,429 @@
 @charset "utf-8";
 
 /* 컬렉션 관리 */
+
+/* 홈 > 콘텐츠 관리 > 컬렉션 관리 경로 */
+.list-breadcrumb {
+	display: flex;
+
+	font-size: var(--font-size-small);
+	list-style: none;
+}
+.list-breadcrumb li + li::before {
+	display: inline-block;
+
+	width: 14px;
+	height: 14px;
+	margin: -2px var(--spacing-8) 0;
+
+	background-color: var(--color-text);
+
+	vertical-align: middle;
+
+	content: "";
+
+	mask: url("../../assets/images/user/icons/icon-chevron-right.svg") center / contain no-repeat;
+}
+
+/*큰 제목*/
+.title-page {
+	display: flex;
+	gap: var(--spacing-12);
+	align-items: flex-start;
+}
+
+.title-page p {
+	margin-top: var(--spacing-4);
+
+	font-size: var(--font-size-small);
+}
+
+/*큰제목 왼쪽 아이콘  (좀 작은 느낌) */
+.icon-title {
+	width: 32px;
+	height: 32px;
+
+	background-color: var(--color-primary);
+
+	mask: url("../../assets/images/admin/icons/icon-stack-2.svg") center / contain no-repeat;
+}
+
+/*위층, 아래층: 끝으로 벌리기*/
+.group-filter,
+.group-bottom {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+/*오른쪽 도구*/
+.group-action {
+	display: flex;
+	gap: var(--spacing-8);
+	align-items: center;
+}
+
+/*검색창, 권한, 상태*/
+.input-search,
+.group-action select {
+	height: 40px;
+	padding: 0 var(--spacing-12);
+
+	background-color: var(--color-surface);
+
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+}
+
+.group-action select {
+	padding-right: 36px;
+
+	background-image: url("../../assets/images/user/icons/icon-chevron-down.svg");
+	background-repeat: no-repeat;
+	background-position: right 12px center;
+	background-size: 16px;
+
+	cursor: pointer;
+
+	appearance: none;
+}
+
+.input-search {
+	width: 240px;
+	padding-left: 36px;
+}
+
+/*검색창, 돋보기*/
+.group-search {
+	display: flex;
+	position: relative;
+}
+
+.group-search .icon-search {
+	position: absolute;
+	top: 12px;
+	left: 12px;
+
+	width: 16px;
+	height: 16px;
+
+	background-color: var(--color-text);
+
+	opacity: 0.5;
+
+	mask: url("../../assets/images/user/icons/icon-search.svg") center / contain no-repeat;
+}
+
+/*컬렉션 관리 버튼*/
+.btn-primary {
+	display: flex;
+	gap: var(--spacing-4);
+	align-items: center;
+
+	height: 40px;
+	padding: 0 var(--spacing-16);
+
+	background-color: var(--color-primary);
+
+	border: 0;
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-semibold);
+	color: var(--color-surface);
+
+	cursor: pointer;
+}
+
+/*+아이콘*/
+.icon-plus {
+	width: 16px;
+	height: 16px;
+
+	background-color: var(--color-surface);
+
+	mask: url("../../assets/images/user/icons/icon-plus.svg") center / contain no-repeat;
+}
+
+/*제목 왼, 검색/등록은 오른쪽*/
+.group-title {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+	margin-top: var(--spacing-16);
+}
+
+/*썸네일*/
+.img-thumbnail {
+	display: block;
+
+	width: 88px;
+	aspect-ratio: var(--ratio-thumbnail);
+
+	border-radius: var(--radius-button);
+
+	object-fit: cover;
+}
+
+/*유형, 상태 배지 공통 스타일*/
+.badge-type,
+.badge-status {
+	display: inline-block;
+
+	padding: var(--spacing-4) var(--spacing-12);
+
+	background-color: color-mix(in srgb, var(--color-text) 10%, transparent);
+
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+}
+
+/*상태: 둥근 모양과 앞의 점(공개, 비공개) */
+.badge-status {
+	border-radius: 999px;
+}
+
+.badge-status::before {
+	display: inline-block;
+
+	width: 8px;
+	height: 8px;
+	margin-right: var(--spacing-8);
+
+	background-color: color-mix(in srgb, var(--color-text) 40%, transparent);
+
+	border-radius: 50%;
+
+	content: "";
+}
+
+/*점: 공개, 임시저장은 글자색과 같게*/
+.badge-status.active::before,
+.badge-status.draft::before {
+	background-color: currentColor;
+}
+
+/*공개 초록, 임시저장 빨강, 비공개 회색*/
+.badge-status.active {
+	background-color: color-mix(in srgb, var(--color-primary) 10%, transparent);
+
+	color: var(--color-primary);
+}
+
+.badge-status.draft {
+	background-color: color-mix(in srgb, var(--color-danger) 10%, transparent);
+
+	color: var(--color-danger);
+}
+
+/*표를 감싸는 흰 상자*/
+.box-contents {
+	padding: var(--spacing-24);
+
+	background-color: var(--color-surface);
+
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-card);
+}
+
+/*표*/
+.table-contents {
+	width: 100%;
+
+	border-collapse: collapse;
+
+	font-size: var(--font-size-small);
+}
+
+.table-contents th,
+.table-contents td {
+	padding: var(--spacing-12) var(--spacing-8);
+
+	border-bottom: 1px solid var(--color-border);
+
+	text-align: left;
+}
+
+/*칸 너비: 다 더하면 100%*/
+.table-contents col:nth-child(1) {
+	width: 4%;
+}
+.table-contents col:nth-child(2) {
+	width: 12%;
+}
+.table-contents col:nth-child(3) {
+	width: 32%;
+}
+.table-contents col:nth-child(4) {
+	width: 11%;
+}
+.table-contents col:nth-child(5) {
+	width: 13%;
+}
+.table-contents col:nth-child(6) {
+	width: 14%;
+}
+.table-contents col:nth-child(7) {
+	width: 14%;
+}
+
+/*맨 아랫줄*/
+.group-bottom {
+	margin-top: var(--spacing-16);
+
+	font-size: var(--font-size-small);
+}
+
+/*페이지 번호*/
+.group-page {
+	display: flex;
+	gap: var(--spacing-4);
+}
+
+.btn-page {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	width: 32px;
+	height: 32px;
+
+	background-color: transparent;
+
+	border: 0;
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+
+	cursor: pointer;
+}
+
+/*지금 보고 있는 페이지*/
+.btn-page.active {
+	background-color: color-mix(in srgb, var(--color-primary) 10%, transparent);
+
+	color: var(--color-primary);
+}
+
+/*이전, 다음 화살표*/
+.btn-page .icon-left,
+.btn-page .icon-right {
+	width: 16px;
+	height: 16px;
+
+	background-color: var(--color-text);
+}
+
+.btn-page .icon-left {
+	mask: url("../../assets/images/user/icons/icon-chevron-left.svg") center / contain no-repeat;
+}
+
+.btn-page .icon-right {
+	mask: url("../../assets/images/user/icons/icon-chevron-right.svg") center / contain no-repeat;
+}
+
+.btn-edit,
+.btn-remove {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+
+	height: 32px;
+	padding: 0 var(--spacing-8);
+
+	background-color: var(--color-surface);
+
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+	vertical-align: middle;
+
+	cursor: pointer;
+}
+
+/*각 줄 삭제 버튼*/
+.btn-remove {
+	background-color: #fff5f5;
+
+	border-color: var(--color-danger);
+
+	color: var(--color-danger);
+}
+
+.btn-edit .icon-edit {
+	width: 16px;
+	height: 16px;
+
+	background-color: var(--color-text);
+
+	mask: url("../../assets/images/user/icons/icon-edit.svg") center / contain no-repeat;
+}
+/*수정: 연필과 글자를 나란히*/
+.btn-edit {
+	display: inline-flex;
+	gap: var(--spacing-4);
+	align-items: center;
+
+	width: auto;
+	padding: 0 var(--spacing-8);
+}
+
+/*버튼 두 개가 아래로 떨어지지 않게*/
+.table-contents td:last-child {
+	white-space: nowrap;
+}
+
+/*검색줄과 표 사이*/
+.group-filter {
+	margin-bottom: var(--spacing-16);
+
+	font-size: var(--font-size-small);
+}
+
+/*페이지 번호는 가운데*/
+.group-bottom {
+	justify-content: center;
+}
+
+/*페이지 번호: 시안처럼 간격, 테두리, 진한 초록*/
+.group-page {
+	gap: var(--spacing-8);
+}
+
+.btn-page.arrow {
+	background-color: var(--color-surface);
+
+	border: 1px solid var(--color-border);
+}
+
+.btn-page.active {
+	background-color: var(--color-primary);
+
+	color: var(--color-surface);
+}
+
+/*맨 처음, 맨 끝: 화살표 하나를 두 번 겹치기*/
+.btn-page .icon-first,
+.btn-page .icon-last {
+	width: 20px;
+	height: 16px;
+
+	background-color: var(--color-text);
+}
+
+.btn-page .icon-first {
+	mask:
+		url("../../assets/images/user/icons/icon-chevron-left.svg") left center / 16px no-repeat,
+		url("../../assets/images/user/icons/icon-chevron-left.svg") right center / 16px no-repeat;
+}
+
+.btn-page .icon-last {
+	mask:
+		url("../../assets/images/user/icons/icon-chevron-right.svg") left center / 16px no-repeat,
+		url("../../assets/images/user/icons/icon-chevron-right.svg") right center / 16px no-repeat;
+}
