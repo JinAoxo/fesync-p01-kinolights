@@ -2,7 +2,7 @@
 
 /* 관리자 계정 */
 
-/* 경로 */
+/* 홈 > 관리자 계정 경로 */
 .list-breadcrumb {
 	display: flex;
 
@@ -40,6 +40,7 @@
 	mask: url("../../assets/images/admin/icons/icon-user-shield.svg") center / contain no-repeat;
 }
 
+/*표 감싸기*/
 .box-account {
 	padding: var(--spacing-24);
 
@@ -57,6 +58,7 @@
 	justify-content: space-between;
 }
 
+/*오른쪽 도구*/
 .group-action {
 	display: flex;
 	gap: var(--spacing-8);
@@ -77,11 +79,25 @@
 	font-size: var(--font-size-small);
 }
 
+.group-action select {
+	padding-right: 36px;
+
+	background-image: url("../../assets/images/user/icons/icon-chevron-down.svg");
+	background-repeat: no-repeat;
+	background-position: right 12px center;
+	background-size: 16px;
+
+	cursor: pointer;
+
+	appearance: none;
+}
+
 .input-search {
 	width: 240px;
 	padding-left: 36px;
 }
 
+/*검색창, 돋보기*/
 .group-search {
 	display: flex;
 	position: relative;
@@ -102,7 +118,7 @@
 	mask: url("../../assets/images/user/icons/icon-search.svg") center / contain no-repeat;
 }
 
-
+/*관리자 등록 버튼*/
 .btn-primary {
 	display: flex;
 	gap: var(--spacing-4);
@@ -131,21 +147,6 @@
 	background-color: var(--color-surface);
 
 	mask: url("../../assets/images/user/icons/icon-plus.svg") center / contain no-repeat;
-}
-
-.btn-delete {
-	height: 40px;
-	padding: 0 var(--spacing-16);
-
-	background-color: #fff5f5; /*버튼 색 미지정 임의 결정*/
-
-	border: 1px solid var(--color-danger);
-	border-radius: var(--radius-button);
-
-	font-size: var(--font-size-small);
-	color: var(--color-danger);
-
-	cursor: pointer;
 }
 
 /*표*/
@@ -195,6 +196,37 @@
 	font-weight: var(--font-weight-semibold);
 }
 
+/*이름 앞 프로필 아이콘*/
+.icon-profile {
+	display: inline-block;
+
+	width: 24px;
+	height: 24px;
+	margin-right: var(--spacing-8);
+
+	background-color: var(--color-text);
+
+	opacity: 0.5;
+	vertical-align: middle;
+	mask: url("../../assets/images/admin/icons/icon-user-circle.svg") center / contain no-repeat;
+}
+
+/*선택 삭제 버튼*/
+.btn-delete {
+	height: 40px;
+	padding: 0 var(--spacing-16);
+
+	background-color: #fff5f5; /*버튼 색 미지정 임의 결정*/
+
+	border: 1px solid var(--color-danger);
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+	color: var(--color-danger);
+
+	cursor: pointer;
+}
+
 /*페이지 번호*/
 .group-page {
 	display: flex;
@@ -221,3 +253,104 @@
 	border-color: var(--color-primary);
 	color: var(--color-surface);
 }
+
+/*표 이전, 다음 버튼*/
+.btn-page .icon-left,
+.btn-page .icon-right {
+	display: block;
+
+	width: 16px;
+	height: 16px;
+	margin: 0 auto;
+
+	background-color: var(--color-text);
+}
+.btn-page .icon-left {
+	mask: url("../../assets/images/user/icons/icon-chevron-left.svg") center / contain no-repeat;
+}
+.btn-page .icon-right {
+	mask: url("../../assets/images/user/icons/icon-chevron-right.svg") center / contain no-repeat;
+}
+
+/*관리자 수정 삭제 버튼*/
+.btn-edit,
+.btn-remove {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+
+	height: 32px;
+	padding: 0 var(--spacing-8);
+
+	background-color: var(--color-surface);
+
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+	vertical-align: middle;
+
+	cursor: pointer;
+}
+
+/*각 줄 삭제 버튼*/
+.btn-remove {
+	background-color: #fff5f5;
+
+	border-color: var(--color-danger);
+
+	color: var(--color-danger);
+}
+
+.btn-edit .icon-edit {
+	width: 16px;
+	height: 16px;
+
+	background-color: var(--color-text);
+
+	mask: url("../../assets/images/user/icons/icon-edit.svg") center / contain no-repeat;
+}
+
+/*권한, 상태 배지*/
+.badge-role,
+.badge-status {
+	display: inline-block;
+
+	padding: var(--spacing-4) var(--spacing-12);
+
+	background-color: color-mix(in srgb, var(--color-text) 15%, transparent);
+
+	border-radius: 999px;
+
+	font-size: var(--font-size-caption);
+	color: var(--color-text);
+}
+
+/*초록- 최고관리자, 활성	*/
+.badge-role.super,
+.badge-status.active {
+	background-color: color-mix(in srgb, var(--color-primary) 15%, transparent);
+
+	color: var(--color-primary);
+}
+
+/*상태 점*/
+.badge-status::before {
+	display: inline-block;
+
+	width: 8px;
+	height: 8px;
+	margin-right: var(--spacing-4);
+
+	background-color: currentColor;
+
+	border-radius: 50%;
+
+	content: "";
+}
+
+/*비활성 점*/
+.badge-status:not(.active)::before {
+	opacity: 0.4;
+}
+
