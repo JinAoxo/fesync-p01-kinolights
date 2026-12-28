@@ -1,3 +1,297 @@
 @charset "utf-8";
 
 /* 콘텐츠 등록 및 수정 */
+
+/* 홈 > 콘텐츠 관리 > 콘텐츠 목록 경로 */
+.list-breadcrumb {
+	display: flex;
+
+	font-size: var(--font-size-small);
+	list-style: none;
+}
+.list-breadcrumb li + li::before {
+	display: inline-block;
+
+	width: 14px;
+	height: 14px;
+	margin: -2px var(--spacing-8) 0;
+
+	background-color: var(--color-text);
+
+	vertical-align: middle;
+
+	content: "";
+
+	mask: url("../../assets/images/user/icons/icon-chevron-right.svg") center / contain no-repeat;
+}
+
+/*큰 제목*/
+.title-page {
+	display: flex;
+	gap: var(--spacing-12);
+	align-items: flex-start;
+}
+
+.title-page p {
+	margin-top: var(--spacing-4);
+
+	font-size: var(--font-size-small);
+}
+
+/*큰제목 왼쪽 아이콘  (좀 작은 느낌) */
+.icon-title {
+	width: 32px;
+	height: 32px;
+
+	background-color: var(--color-primary);
+
+	mask: url("../../assets/images/admin/icons/icon-movie.svg") center / contain no-repeat;
+}
+
+/*입력 폼 상자*/
+.box-form {
+	padding: var(--spacing-24);
+
+	background-color: var(--color-surface);
+
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-card);
+}
+
+.group-form {
+	display: grid;
+	grid-template-columns: 1fr 3fr;
+	gap: var(--spacing-24);
+}
+
+.box-upload {
+	min-height: 400px;
+
+	border: 1px dashed var(--color-border);
+	border-radius: var(--radius-card);
+}
+
+.group-status,
+.group-bottom {
+	margin-top: var(--spacing-24);
+	padding-top: var(--spacing-24);
+
+	border-top: 1px solid var(--color-border);
+}
+
+.group-bottom {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+/*입력칸 위아래 간격*/
+.group-input {
+	display: grid;
+	gap: var(--spacing-24);
+	align-items: start;
+}
+
+/*장르, 개봉일, 상영시간 입력 행*/
+.group-row {
+	display: grid;
+	grid-template-columns: 4fr 3fr 3fr;
+	gap: var(--spacing-24);
+}
+
+/*이름 글자*/
+.box-input label {
+	display: block;
+
+	margin-bottom: var(--spacing-8);
+
+	font-weight: 600;
+}
+
+/*필수입력**/
+.text-required {
+	color: var(--color-danger);
+}
+
+/*입력칸 공통*/
+.box-input input,
+.box-input select,
+.box-input textarea {
+	width: 100%;
+	height: 40px;
+	padding: 0 var(--spacing-16);
+
+	background-color: var(--color-surface);
+
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+}
+
+/*장르 chevron-down아이콘*/
+.box-input select {
+	background-image: url("../../assets/images/user/icons/icon-chevron-down.svg");
+	background-repeat: no-repeat;
+	background-position: right var(--spacing-12) center;
+	background-size: 16px;
+
+	appearance: none;
+}
+
+/*줄거리*/
+.box-input textarea {
+	height: 180px;
+	padding: var(--spacing-12) var(--spacing-16);
+
+	resize: none;
+}
+
+/*글자 수*/
+.text-count {
+	font-size: var(--font-size-small);
+	text-align: right;
+}
+
+/*공개 비공개*/
+.group-status {
+	display: flex;
+	gap: var(--spacing-24);
+	align-items: center;
+}
+
+.group-status p {
+	font-weight: 600;
+}
+
+/*라디오버튼, 글자*/
+.input-radio {
+	display: flex;
+	gap: var(--spacing-8);
+	align-items: center;
+
+	padding: var(--spacing-8) var(--spacing-12);
+
+	border-radius: var(--radius-card);
+
+	cursor: pointer;
+}
+
+.input-radio input {
+	width: 18px;
+	height: 18px;
+
+	accent-color: var(--color-primary);
+}
+
+/*선택된 쪽 색 */
+.input-radio:has(input:checked) {
+	background-color: color-mix(in srgb, var(--color-primary) 10%, transparent);
+}
+
+/*포스터 칸: 점선, 내용은 가운데*/
+.box-upload {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-8);
+	align-items: center;
+	justify-content: center;
+
+	min-height: 400px;
+
+	border: 1px dashed var(--color-border);
+	border-radius: var(--radius-card);
+}
+
+/*포스터 칸 그림*/
+.img-upload {
+	width: 64px;
+	height: 64px;
+	margin-bottom: var(--spacing-8);
+
+	object-fit: contain;
+}
+
+.text-upload {
+	font-weight: 600;
+}
+
+.text-guide {
+	font-size: var(--font-size-small);
+
+	opacity: 0.6;
+}
+
+/*파일 선택 버튼*/
+.btn-upload {
+	display: flex;
+	gap: var(--spacing-8);
+	align-items: center;
+
+	height: 40px;
+	margin-top: var(--spacing-16);
+	padding: 0 var(--spacing-16);
+
+	background-color: color-mix(in srgb, var(--color-primary) 10%, transparent);
+
+	border: 1px solid var(--color-primary);
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+	font-weight: 600;
+	color: var(--color-primary);
+
+	cursor: pointer;
+}
+
+/*파일 선택 아이콘*/
+.icon-upload {
+	width: 16px;
+	height: 16px;
+
+	background-color: var(--color-primary);
+
+	mask: url("../../assets/images/user/icons/icon-share.svg") center / contain no-repeat;
+}
+
+/*취소, 저장 나란히*/
+.group-action {
+	display: flex;
+	gap: var(--spacing-12);
+}
+
+/*버튼 3개 공통 모양*/
+.group-bottom button {
+	display: flex;
+	gap: var(--spacing-8);
+	align-items: center;
+
+	height: 48px;
+	padding: 0 var(--spacing-24);
+
+	background-color: var(--color-surface);
+
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-card);
+
+	font-size: inherit;
+	font-weight: 600;
+
+	cursor: pointer;
+}
+
+/*삭제: 빨간 글자와 테두리*/
+.group-bottom .btn-remove {
+	border-color: var(--color-danger);
+
+	color: var(--color-danger);
+}
+
+/*저장: 초록 배경, 흰 글자*/
+.group-bottom .btn-primary {
+	background-color: var(--color-primary);
+
+	border-color: var(--color-primary);
+
+	color: var(--color-surface);
+}
