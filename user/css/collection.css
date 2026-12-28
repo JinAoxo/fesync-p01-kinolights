@@ -66,7 +66,6 @@
 .collection-info {
     padding: 16px;
     padding-right: 40px;
-    height: 100px;
 }
 
 /* 컬렉션 제목 */
@@ -86,9 +85,11 @@
 /* 컬렉션 대표 이미지 */
 .collection-thumbnail {
     display: block;
-    width: 100%;
+    width: calc(100% - 32px);
     height: 160px;
     object-fit: cover;
+    margin: 0 16px 16px;
+    border-radius: 8px;
 }
 
 /* 북마크 버튼 */
@@ -106,6 +107,42 @@
             0 100%);
 }
 
+/* 북마크 호버 시 색상 변경 */
 .collection-bookmark:hover {
     background-color: #ffffff;
+}
+
+/* 컬렉션 작품 갯수 강조 */
+.collection-meta span {
+    color: #405de6;
+}
+
+/* 모바일 반응형 */
+@media (max-width: 768px) {
+    .collection-container {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .collection-sidebar,
+    .collection-list {
+        width: 100%;
+    }
+
+    .collection-sidebar ul {
+        display: flex;
+        gap: 8px;
+    }
+
+    .collection-list li {
+        width: calc((100% - 12px) / 2);
+    }
+
+    .collection-list ul {
+        gap: 12px;
+    }
+
+    .collection-list li {
+        width: calc((100% - 12px) / 2);
+    }
 }
