@@ -2,41 +2,75 @@
 
 /* 검색 */
 
-/* Search Form */
-.form-search {
+/* 좌우 2단 레이아웃: 왼쪽 검색창 + 오른쪽 인기 작품/검색 결과 */
+.search-layout {
 	display: flex;
-	gap: var(--spacing-8);
-	margin-bottom: var(--spacing-32);
+	align-items: flex-start;
+	gap: var(--spacing-32);
 }
 
-.form-search .input-search {
-	flex: 1;
-	min-width: 0;
-	height: 48px;
-	padding: 0 var(--spacing-16);
+/* ===== 왼쪽 검색 사이드바 ===== */
+.search-sidebar {
+	flex-shrink: 0;
+	width: 320px;
+}
+
+/* 검색 입력창(.form-search), 작품 카드(.list-poster, .card-movie)는 assets/css/user/components.css에서 공통 관리 */
+
+/* 앱 다운로드 배너 카드 */
+.search-sidebar .banner-app {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-12);
+	padding: var(--spacing-16);
 
 	background-color: var(--color-surface);
 	border: 1px solid var(--color-border);
-	border-radius: var(--radius-input);
+	border-radius: var(--radius-card);
 
-	font-size: var(--font-size-base);
+	transition: border-color var(--transition-fast);
 }
 
-.form-search .input-search:focus {
-	border-color: var(--color-primary);
-	outline: none;
+.search-sidebar .banner-app:hover,
+.search-sidebar .banner-app:focus-visible {
+	border-color: var(--color-text-sub);
 }
 
-.form-search .btn-search-submit {
+.search-sidebar .banner-app-icon {
 	flex-shrink: 0;
-	height: 48px;
-	padding: 0 var(--spacing-24);
+	width: 40px;
+	height: 40px;
+	overflow: hidden;
+	border-radius: 10px;
+}
 
-	background-color: var(--color-primary);
-	border-radius: var(--radius-button);
+.search-sidebar .banner-app-icon img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
 
+.search-sidebar .banner-app-text {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.search-sidebar .title-banner {
+	font-size: var(--font-size-caption);
 	font-weight: var(--font-weight-semibold);
-	color: #ffffff;
+	color: var(--color-text);
+}
+
+.search-sidebar .link-download {
+	font-size: 11px;
+	color: var(--color-primary);
+}
+
+/* ===== 오른쪽 콘텐츠 영역 ===== */
+.search-content {
+	flex: 1;
+	min-width: 0;
 }
 
 .title-section {
@@ -45,4 +79,23 @@
 	font-size: var(--font-size-section-title);
 	font-weight: var(--font-weight-bold);
 	line-height: var(--line-height-title);
+}
+
+/* 빈 목록 안내 문구 */
+.search-content .text-empty {
+	grid-column: 1 / -1;
+	padding: 60px 0;
+	text-align: center;
+	color: var(--color-text-sub);
+}
+
+/* ===== Responsive (태블릿, 모바일: 1단 전환) ===== */
+@media (width <= 1024px) {
+	.search-layout {
+		flex-direction: column;
+	}
+
+	.search-sidebar {
+		width: 100%;
+	}
 }

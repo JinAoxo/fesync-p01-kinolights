@@ -29,7 +29,7 @@
 
 #footer .footer-logo img {
 	width: auto;
-	height: 22px;
+	height: 26px;
 
 	opacity: 0.5;
 	filter: grayscale(100%); /* 로고 그레이스케일 처리 */
@@ -64,7 +64,9 @@
 }
 
 #footer .footer-copyright {
-	margin-top: var(--spacing-16);
+	margin-top: var(--spacing-8);
+
+	font-size: var(--font-size-caption);
 }
 
 /* App Store Buttons */
@@ -79,12 +81,13 @@
 	align-items: center;
 	justify-content: center;
 	gap: var(--spacing-8);
-	height: 48px;
-	padding: 0 var(--spacing-24);
+	height: 38px;
+	padding: 0 var(--spacing-16);
 
 	border: 1px solid var(--color-border);
 	border-radius: 999px;
 
+	font-size: var(--font-size-caption);
 	font-weight: var(--font-weight-semibold);
 	color: var(--color-text-sub);
 
@@ -94,6 +97,64 @@
 #footer .btn-store:hover {
 	border-color: var(--color-text-sub);
 	color: var(--color-text);
+}
+
+/* 스토어 아이콘: SVG를 mask로 사용하고 글자색(currentColor)으로 채움 (hover 시 글자와 함께 색 변경) */
+#footer .icon-store {
+	flex-shrink: 0;
+	width: 20px;
+	height: 20px;
+
+	background-color: currentColor;
+	mask-repeat: no-repeat;
+	mask-position: center;
+	mask-size: contain;
+}
+
+#footer .icon-apple {
+	mask-image: url("../../../images/user/icons/icon-apple.svg");
+}
+
+#footer .icon-playstore {
+	mask-image: url("../../../images/user/icons/icon-playstore.svg");
+}
+
+/* 맨 위로 가기 버튼: 화면 오른쪽 아래 고정 */
+.btn-top {
+	display: flex;
+	position: fixed;
+	right: var(--spacing-24);
+	bottom: var(--spacing-24);
+	z-index: 15;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+
+	background-color: var(--color-surface);
+	border: 1px solid var(--color-border);
+	border-radius: 50%;
+
+	color: var(--color-text);
+
+	transition: background-color var(--transition-fast);
+}
+
+.btn-top:hover,
+.btn-top:focus-visible {
+	background-color: var(--color-gray);
+}
+
+/* 아이콘: SVG를 mask로 사용하고 글자색(currentColor)으로 채움 */
+.btn-top .icon-top {
+	width: 20px;
+	height: 20px;
+
+	background-color: currentColor;
+	mask-image: url("../../../images/user/icons/icon-arrow-up.svg");
+	mask-repeat: no-repeat;
+	mask-position: center;
+	mask-size: contain;
 }
 
 /* Responsive: Mobile (768px 미만) */
@@ -108,7 +169,7 @@
 	}
 
 	#footer .footer-logo img {
-		height: 18px;
+		height: 22px;
 	}
 
 	#footer .footer-menu li + li::before {
@@ -128,8 +189,10 @@
 		gap: var(--spacing-8);
 	}
 
-	#footer .btn-store {
+	.btn-top {
+		right: var(--spacing-16);
+		bottom: var(--spacing-16);
+		width: 40px;
 		height: 40px;
-		padding: 0 var(--spacing-16);
 	}
 }

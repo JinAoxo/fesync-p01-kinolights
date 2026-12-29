@@ -1,0 +1,133 @@
+{
+	"rankings": {
+		"all": [
+			{
+				"contentId": 110917,
+				"change": 0
+			},
+			{
+				"contentId": 140815,
+				"change": 0
+			},
+			{
+				"contentId": 150680,
+				"change": 0
+			},
+			{
+				"contentId": 155216,
+				"change": 2
+			},
+			{
+				"contentId": 156348,
+				"change": -1
+			},
+			{
+				"contentId": 94702,
+				"change": -1
+			},
+			{
+				"contentId": 139235,
+				"change": 1
+			},
+			{
+				"contentId": 78911,
+				"change": -1
+			},
+			{
+				"contentId": 100219,
+				"change": 0
+			},
+			{
+				"contentId": 154517,
+				"change": 2
+			},
+			{
+				"contentId": 153735,
+				"change": 0
+			},
+			{
+				"contentId": 152100,
+				"change": -2
+			},
+			{
+				"contentId": 121780,
+				"change": 2
+			},
+			{
+				"contentId": 137843,
+				"change": -1
+			},
+			{
+				"contentId": 146741,
+				"change": -1
+			},
+			{
+				"contentId": 152028,
+				"change": 3
+			},
+			{
+				"contentId": 141294,
+				"change": -1
+			},
+			{
+				"contentId": 152344,
+				"change": 0
+			},
+			{
+				"contentId": 130432,
+				"change": 3
+			},
+			{
+				"contentId": 155207,
+				"change": 0
+			},
+			{
+				"contentId": 80017,
+				"change": 0
+			},
+			{
+				"contentId": 110919,
+				"change": 4
+			},
+			{
+				"contentId": 45025,
+				"change": 1
+			},
+			{
+				"contentId": 156152,
+				"change": -7
+			},
+			{
+				"contentId": 144883,
+				"change": -2
+			},
+			{
+				"contentId": 11455,
+				"change": 4
+			},
+			{
+				"contentId": 156928,
+				"change": 13
+			},
+			{
+				"contentId": 68086,
+				"change": 5
+			},
+			{
+				"contentId": 142750,
+				"change": 13
+			},
+			{
+				"contentId": 148169,
+				"change": -3
+			}
+		],
+		"boxOffice": [],
+		"netflix": [],
+		"tving": [],
+		"coupang-play": [],
+		"wavve": [],
+		"disney-plus": [],
+		"watcha": []
+	}
+}

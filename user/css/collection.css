@@ -1,3 +1,236 @@
 @charset "utf-8";
 
-/* 컬렉션 */
+/* 페이지 제목 하단 여백 */
+#main>.area-title {
+    margin-bottom: 32px;
+}
+
+/* 컬렉션 전체 레이아웃 */
+.collection-container {
+    display: flex;
+    gap: 32px;
+}
+
+/* 사이드바 영역 */
+.collection-sidebar {
+    width: 300px;
+    flex-shrink: 0;
+}
+
+/* 사이드바 메뉴 사이 간격 */
+.collection-sidebar ul {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.collection-sidebar button {
+    width: 100%;
+    padding: 12px 24px;
+    text-align: left;
+}
+
+.collection-sidebar button:hover {
+    border-radius: 8px;
+    background-color: #333333;
+}
+
+.collection-sidebar li.selected button {
+    border-radius: 8px;
+    background-color: var(--color-primary);
+    font-weight: var(--font-weight-bold);
+}
+
+/* 컬렉션 목록 영역 */
+.collection-list {
+    flex: 1;
+    min-width: 0;
+}
+
+/* 컬렉션 카드 3열 배치 */
+.collection-list ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* 컬렉션 카드 */
+.collection-list li {
+    width: calc((100% - 32px) / 3);
+    background-color: #252525;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.collection-list li a {
+    display: block;
+}
+
+/* 컬렉션 카드 호버 */
+.collection-list li:hover {
+    background-color: #333333;
+}
+
+/* 컬렉션 정보 영역: 카드마다 높이 통일 (제목 한 줄 + 작품 수 한 줄) */
+.collection-info {
+    height: 82px;
+    padding: 16px;
+    padding-right: 40px;
+}
+
+/* 컬렉션 제목 */
+.collection-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+/* 작성자 및 작품 수 */
+.collection-meta {
+    font-size: 12px;
+    color: #999999;
+}
+
+/* 컬렉션 대표 이미지 및 비율 유지 */
+.collection-thumbnail {
+    display: block;
+    width: calc(100% - 32px);
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background-color: #181818;
+    margin: 0 16px 16px;
+    border-radius: 8px;
+}
+
+/* 북마크 버튼 */
+.collection-bookmark {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 16px;
+    height: 22px;
+    background-color: #aaaaaa;
+    clip-path: polygon(0 0,
+            100% 0,
+            100% 100%,
+            50% 75%,
+            0 100%);
+}
+
+/* 북마크 호버 시 색상 변경 */
+.collection-bookmark:hover {
+    background-color: #ffffff;
+}
+
+/* 컬렉션 작품 개수 강조 */
+.collection-meta span {
+    color: #405de6;
+}
+
+/* 안내 문구 (컬렉션 없음, 불러오기 실패) */
+.collection-list .text-empty {
+    text-align: center;
+    color: var(--color-text-sub);
+}
+
+/* 태블릿, 모바일 반응형 (1024px 이하) */
+@media (max-width: 1024px) {
+
+    /* 페이지 제목 하단 여백 */
+    #main>.area-title {
+        margin-bottom: 24px;
+    }
+
+    /* 전체 레이아웃 세로 배치 */
+    .collection-container {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    /* 사이드바 및 컬렉션 목록 너비 */
+    .collection-sidebar,
+    .collection-list {
+        width: 100%;
+    }
+
+    /* 사이드바 메뉴 한 줄 + 가로 스크롤 */
+    .collection-sidebar ul {
+        flex-direction: row;
+        gap: 8px;
+        overflow-x: auto;
+        scrollbar-width: none; /* 스크롤바 숨김 (터치로 가로 스크롤) */
+    }
+
+    /* 한 줄 배치에서 버튼이 줄어들지 않도록 */
+    .collection-sidebar li {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    /* 사이드바 버튼 크기 조정 */
+    .collection-sidebar button {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+
+    /* 컬렉션 목록 간격 설정 */
+    .collection-list ul {
+        gap: 16px;
+    }
+
+    /* 컬렉션 리스트형 레이아웃 */
+    .collection-list li {
+        width: 100%;
+        background-color: transparent;
+        border-radius: 8px;
+    }
+
+    /* 이미지와 작품 정보 가로 배치 */
+    .collection-list li a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 0 40px 0 0; /* 오른쪽: 북마크 버튼 자리 */
+    }
+
+    /* 컬렉션 대표 이미지 왼쪽 배치: 높이 80px (카드 전체 높이와 동일) */
+    .collection-thumbnail {
+        order: -1;
+        width: auto;
+        height: 80px;
+        flex-shrink: 0;
+        aspect-ratio: 16 / 9;
+        margin: 0;
+        border-radius: 6px;
+    }
+
+    /* 컬렉션 정보 영역 조정 */
+    .collection-info {
+        flex: 1;
+        height: auto;
+        min-width: 0;
+        padding: 0;
+    }
+
+    /* 컬렉션 제목 크기 조정 */
+    .collection-title {
+        font-size: 14px;
+        margin-bottom: 6px;
+    }
+
+    /* 작성자 및 작품 수 크기 조정 */
+    .collection-meta {
+        font-size: 11px;
+    }
+
+    /* 북마크 버튼 우측 중앙 배치 */
+    .collection-bookmark {
+        top: 50%;
+        right: 12px;
+        transform: translateY(-50%);
+        width: 14px;
+        height: 20px;
+    }
+}

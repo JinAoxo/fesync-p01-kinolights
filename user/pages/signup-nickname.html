@@ -1,0 +1,50 @@
+<!doctype html>
+
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>회원가입 - 닉네임 | 키노라이츠</title>
+	<link rel="stylesheet" href="../../assets/css/user/style.css" />
+	<link rel="stylesheet" href="../css/signup.css" />
+</head>
+
+<body>
+	<!-- Header -->
+	<div data-include="../_include/header.html"></div>
+
+	<!-- Main -->
+	<main id="main">
+		<!-- 회원가입: 닉네임 입력 -->
+		<section class="area-signup">
+			<div class="group-title">
+				<h2 class="title-page"><span class="text-point">닉네임</span>을 입력해 주세요</h2>
+			</div>
+
+			<!-- 필수 항목(required)을 채우기 전까지 다음 버튼 비활성화 (user/js/signup.js) -->
+			<form class="form-signup" action="signup-gender.html" data-required-check>
+				<div class="group-input">
+					<label for="signup-nickname" class="label-text">닉네임</label>
+					<div class="group-nickname">
+						<input type="text" id="signup-nickname" class="input-text" placeholder="닉네임을 입력해주세요" required />
+						<!-- 중복 체크: JS 사용 시 기능 연결 예정 -->
+						<button type="button" class="btn-check">중복 체크</button>
+					</div>
+				</div>
+
+				<div class="group-btn">
+					<button type="submit" class="btn-primary" disabled>다음<img src="../../assets/images/user/icons/icon-chevron-right.svg" alt="" width="20" height="20" /></button>
+				</div>
+			</form>
+		</section>
+	</main>
+
+	<!-- Footer -->
+	<div data-include="../_include/footer.html"></div>
+	<script src="../../assets/js/include.js"></script>
+	<script src="../js/common.js"></script>
+	<script src="../js/signup.js"></script>
+</body>
+
+</html>

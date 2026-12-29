@@ -1,3 +1,480 @@
 @charset "utf-8";
 
 /* 설정 */
+
+/* 🟡 미확정: 관리자 variables.css에 없는 값이라 이 페이지에서만 사용 */
+.page-settings {
+	--color-text-sub: #666666;
+	--color-primary-light: #e6f7f1;
+	--form-height: 36px;
+}
+
+/* 아이콘: SVG를 mask로 사용하고 글자색(currentColor)으로 채움 (사이드바 아이콘과 같은 방식) */
+.page-settings .icon-setting {
+	display: block;
+	flex-shrink: 0;
+	width: var(--icon-size-base);
+	height: var(--icon-size-base);
+
+	background-color: currentColor;
+
+	mask-repeat: no-repeat;
+	mask-position: center;
+	mask-size: contain;
+}
+
+.page-settings .icon-home {
+	width: 20px;
+	height: 20px;
+
+	mask-image: url("../../assets/images/admin/icons/icon-home.svg");
+}
+
+.page-settings .icon-world {
+	mask-image: url("../../assets/images/admin/icons/icon-world.svg");
+}
+
+.page-settings .icon-users {
+	mask-image: url("../../assets/images/admin/icons/icon-users.svg");
+}
+
+.page-settings .icon-bell {
+	mask-image: url("../../assets/images/admin/icons/icon-bell.svg");
+}
+
+.page-settings .icon-user-shield {
+	mask-image: url("../../assets/images/admin/icons/icon-user-shield.svg");
+}
+
+.page-settings .icon-check {
+	width: var(--icon-size-small);
+	height: var(--icon-size-small);
+
+	mask-image: url("../../assets/images/user/icons/icon-check.svg");
+}
+
+/* 현재 위치 */
+.list-breadcrumb {
+	display: flex;
+	align-items: center;
+
+	font-size: var(--font-size-small);
+}
+
+.list-breadcrumb li {
+	display: flex;
+	align-items: center;
+}
+
+/* 구분 화살표 (장식용) */
+.list-breadcrumb li + li::before {
+	width: var(--icon-size-small);
+	height: var(--icon-size-small);
+	margin: 0 var(--spacing-4);
+
+	background-color: var(--color-text-sub);
+
+	content: "";
+
+	mask: url("../../assets/images/user/icons/icon-chevron-right.svg") no-repeat center / contain;
+}
+
+/* 페이지 제목 */
+.page-settings .area-title {
+	margin: var(--spacing-16) 0 var(--spacing-24);
+}
+
+.page-settings .title-page {
+	font-size: var(--font-size-page-title);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--line-height-title);
+}
+
+.page-settings .text-desc {
+	font-size: var(--font-size-small);
+	color: var(--color-text-sub);
+}
+
+/* 카드 배치: 기본 1열, 넓은 화면 2열 */
+.form-settings .list-card {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--layout-section-gap);
+}
+
+/* 카드 기본: card만 쓰면 한 줄 전체 너비 */
+.card {
+	display: flex;
+	flex-direction: column;
+	grid-column: 1 / -1;
+	gap: var(--spacing-16);
+	width: 100%;
+	padding: var(--spacing-24);
+
+	background-color: var(--color-surface);
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-card);
+
+	font-size: var(--font-size-small);
+}
+
+/* card와 함께 사용: 한 칸만 차지 (넓은 화면에서 2열) */
+.card-setting {
+	grid-column: auto;
+}
+
+.card .card-head {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-16);
+	margin-bottom: var(--spacing-8);
+}
+
+.card .box-icon {
+	display: flex;
+	flex-shrink: 0;
+	justify-content: center;
+	align-items: center;
+	width: 48px;
+	height: 48px;
+
+	background-color: var(--color-primary-light);
+	border-radius: var(--radius-card);
+
+	color: var(--color-primary);
+}
+
+.card .title-card {
+	font-size: var(--font-size-sub-title);
+	font-weight: var(--font-weight-semibold);
+	line-height: var(--line-height-base);
+}
+
+/* 항목 한 줄: 항목 이름 + 입력 영역 */
+.row-setting {
+	display: grid;
+	grid-template-columns: 120px minmax(0, 1fr);
+	align-items: center;
+	gap: var(--spacing-8) var(--spacing-16);
+	min-height: var(--form-height);
+}
+
+.row-setting.row-top {
+	align-items: start;
+}
+
+.row-setting.row-top .label-text {
+	padding-top: var(--spacing-8);
+}
+
+.card .label-text {
+	font-weight: var(--font-weight-semibold);
+}
+
+/* legend는 float를 줘야 fieldset의 grid 칸에 배치됨 */
+.row-setting legend {
+	float: left;
+}
+
+.card .text-required {
+	color: var(--color-danger);
+}
+
+/* 입력칸 */
+.card .input-text,
+.card .select-text,
+.card .box-textarea {
+	width: 100%;
+
+	background-color: var(--color-surface);
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-input);
+}
+
+.card .input-text,
+.card .select-text {
+	height: var(--form-height);
+	padding: 0 var(--spacing-12);
+}
+
+.card .input-text:read-only {
+	background-color: var(--color-bg);
+
+	color: var(--color-text-sub);
+}
+
+.card .input-text:focus,
+.card .select-text:focus,
+.card .box-textarea:focus-within {
+	border-color: var(--color-primary);
+	outline: 1px solid var(--color-primary);
+}
+
+/* 사이트 설명 + 글자 수 */
+.card .box-textarea {
+	padding: var(--spacing-8) var(--spacing-12);
+}
+
+.card .input-desc {
+	display: block;
+	width: 100%;
+	resize: none;
+
+	background-color: transparent;
+	border: 0;
+	outline: none; /* 포커스 표시는 바깥 .box-textarea에 적용 */
+}
+
+.card .text-count {
+	font-size: var(--font-size-caption);
+	text-align: right;
+	color: var(--color-text-sub);
+}
+
+/* 선택 상자: 기본 화살표 대신 아이콘 사용 */
+.card .box-select {
+	position: relative;
+}
+
+.card .select-text {
+	padding-right: var(--spacing-40);
+
+	cursor: pointer;
+	appearance: none;
+}
+
+.card .box-select::after {
+	position: absolute;
+	top: 50%;
+	right: var(--spacing-12);
+	width: var(--icon-size-small);
+	height: var(--icon-size-small);
+
+	background-color: var(--color-text);
+
+	content: "";
+
+	pointer-events: none;
+	transform: translateY(-50%);
+
+	mask: url("../../assets/images/user/icons/icon-chevron-down.svg") no-repeat center / contain;
+}
+
+/* 대표 로고 */
+.card .group-logo {
+	display: flex;
+	position: relative; /* 숨긴 파일 입력칸(sr-only)의 위치 기준 */
+	align-items: center;
+	gap: var(--spacing-12);
+}
+
+.card .box-logo {
+	display: flex;
+	flex: 1;
+	align-items: center;
+	min-width: 0;
+	height: var(--form-height);
+	padding: 0 var(--spacing-8) 0 var(--spacing-12);
+
+	background-color: var(--color-bg);
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-input);
+}
+
+.card .img-logo {
+	height: 20px;
+	width: auto;
+}
+
+.card .text-logo {
+	flex: 1;
+	min-width: 0;
+}
+
+.card .btn-delete {
+	flex-shrink: 0;
+	width: 28px;
+	height: 28px;
+
+	border-radius: var(--radius-button);
+}
+
+/* 이미지 추가 예정: 아이콘 적용 전까지 X 표시 임시 처리 */
+.card .btn-delete::before {
+	font-size: 20px;
+	line-height: 28px;
+
+	content: "\00D7";
+}
+
+.card .btn-delete:hover {
+	background-color: var(--color-border);
+}
+
+/* 버튼 */
+.form-settings .btn-line,
+.form-settings .btn-primary {
+	display: inline-flex;
+	flex-shrink: 0;
+	justify-content: center;
+	align-items: center;
+	justify-self: start;
+	gap: var(--spacing-8);
+	height: var(--form-height);
+	padding: 0 var(--spacing-16);
+
+	border-radius: var(--radius-button);
+
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-semibold);
+
+	cursor: pointer;
+	transition: background-color var(--transition-fast), opacity var(--transition-fast);
+}
+
+.form-settings .btn-line {
+	background-color: var(--color-surface);
+	border: 1px solid var(--color-border);
+}
+
+.form-settings .btn-line:hover {
+	background-color: var(--color-bg);
+}
+
+.form-settings .btn-primary {
+	background-color: var(--color-primary);
+
+	color: #ffffff;
+}
+
+.form-settings .btn-primary:hover {
+	opacity: 0.9;
+}
+
+/* 키보드 포커스 표시 */
+.form-settings button:focus-visible,
+.form-settings .input-switch:focus-visible,
+.form-settings .label-option input:focus-visible,
+.form-settings .input-file:focus-visible + .btn-line {
+	outline: 2px solid var(--color-primary);
+	outline-offset: 2px;
+}
+
+/* 스위치: 실제 checkbox의 기본 모양만 바꿔서 사용 */
+.card .group-switch {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-12);
+}
+
+.card .input-switch {
+	position: relative;
+	flex-shrink: 0;
+	width: 44px;
+	height: 24px;
+
+	background-color: #868e96;
+	border-radius: 999px;
+
+	cursor: pointer;
+	appearance: none;
+	transition: background-color var(--transition-fast);
+}
+
+.card .input-switch::before {
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 18px;
+	height: 18px;
+
+	background-color: #ffffff;
+	border-radius: 50%;
+
+	content: "";
+
+	transition: transform var(--transition-fast);
+}
+
+.card .input-switch:checked {
+	background-color: var(--color-primary);
+}
+
+.card .input-switch:checked::before {
+	transform: translateX(20px);
+}
+
+/* 알림 목록 */
+.list-notice li {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: var(--spacing-16);
+	padding: var(--spacing-12) 0;
+
+	border-top: 1px solid var(--color-border);
+}
+
+/* 상태 글자 길이가 달라도 스위치 위치가 같도록 너비 고정 */
+.list-notice .text-switch {
+	width: 64px;
+}
+
+/* 라디오, 체크박스 */
+.card .group-option {
+	display: flex;
+	flex-wrap: wrap;
+	align-content: center;
+	gap: var(--spacing-8) var(--spacing-24);
+	min-height: var(--form-height); /* fieldset 줄 높이를 다른 줄과 맞춤 */
+}
+
+.card .label-option {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-8);
+
+	cursor: pointer;
+}
+
+.card .label-option input {
+	width: 18px;
+	height: 18px;
+
+	cursor: pointer;
+	accent-color: var(--color-primary);
+}
+
+/* 하단 버튼 */
+.form-settings .group-btn {
+	display: flex;
+	justify-content: flex-end;
+	gap: var(--spacing-12);
+	margin-top: var(--layout-section-gap);
+}
+
+/* Responsive: XL 이상 (카드 2열) */
+@media (width >= 1200px) {
+	.form-settings .list-card {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+/* Responsive: SM 미만 (항목 이름을 입력칸 위로) */
+@media (width < 576px) {
+	.card {
+		padding: var(--spacing-16);
+	}
+
+	.row-setting {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.row-setting.row-top .label-text {
+		padding-top: 0;
+	}
+
+	.form-settings .group-btn > button {
+		flex: 1;
+	}
+}

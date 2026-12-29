@@ -1,5 +1,4 @@
 <!doctype html>
-
 <html lang="ko">
 
 <head>
@@ -16,12 +15,56 @@
 
 	<!-- Main -->
 	<main id="main">
-		<h2>컬렉션</h2>
+		<div class="area-title">
+			<h2 class="title-page">컬렉션</h2>
+		</div>
+
+		<!-- 컬렉션 전체 영역 -->
+		<div class="collection-container">
+
+			<!-- 컬렉션 사이드바: data-collection 값은 assets/data/collections.json의 category 값과 동일 -->
+			<div class="collection-sidebar">
+				<ul>
+					<li class="selected">
+						<button type="button" data-collection="kinolights" aria-pressed="true">키노라이츠</button>
+					</li>
+					<li>
+						<button type="button" data-collection="new" aria-pressed="false">신작</button>
+					</li>
+				</ul>
+			</div>
+
+			<!-- 컬렉션 목록 (collections.json 컬렉션 + contents.json 작품 정보를 user/js/collection.js로 출력) -->
+			<div class="collection-list">
+				<ul></ul>
+				<!-- 안내 문구: 컬렉션 없음, 불러오기 실패 -->
+				<p class="text-empty" role="status"></p>
+			</div>
+		</div>
+
+		<!-- 복제용 틀: 화면과 스크린리더에서 숨김(hidden), JS가 복사해서 JSON 값을 채움 -->
+		<div class="wrap-template" hidden>
+			<!-- 틀: 컬렉션 카드 -->
+			<ul>
+				<li class="collection-item">
+					<a href="#">
+						<div class="collection-info">
+							<h3 class="collection-title ellipsis"></h3>
+							<p class="collection-meta">키노라이츠 · 작품 <span></span></p>
+						</div>
+						<img class="collection-thumbnail" alt="">
+					</a>
+					<button class="collection-bookmark" type="button"></button>
+				</li>
+			</ul>
+		</div>
 	</main>
 
 	<!-- Footer -->
 	<div data-include="../_include/footer.html"></div>
 	<script src="../../assets/js/include.js"></script>
+	<script src="../js/common.js"></script>
+	<script src="../js/collection.js"></script>
 </body>
 
 </html>

@@ -1,0 +1,357 @@
+@charset "utf-8";
+
+/* 회원가입 */
+/* 너비·타이틀·간격은 로그인 페이지(login.css)와 같은 기준 (560px, 타이틀 아래 40px, 폼 gap 24px) */
+
+.area-signup {
+	max-width: 560px;
+	margin: var(--spacing-40) auto;
+}
+
+/* 타이틀 + 설명 묶음: 아래 폼과 40px 간격 */
+.group-title {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-8);
+	margin-bottom: var(--spacing-40);
+}
+
+.group-title .title-page {
+	font-size: var(--font-size-page-title);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--line-height-title);
+	text-align: left;
+}
+
+.area-signup .text-desc {
+	font-size: var(--font-size-small);
+	color: var(--color-text-sub);
+}
+
+.area-signup .text-point {
+	color: var(--color-primary);
+}
+
+/* Step Bar */
+.bar-step {
+	height: 4px;
+	margin-bottom: var(--spacing-40);
+
+	background-color: var(--color-border);
+	border-radius: 2px;
+	overflow: hidden;
+}
+
+.bar-step-fill {
+	display: block;
+	height: 100%;
+
+	background-color: var(--color-primary);
+}
+
+.bar-step-fill.step-1 {
+	width: 25%;
+}
+
+.bar-step-fill.step-2 {
+	width: 50%;
+}
+
+.bar-step-fill.step-3 {
+	width: 75%;
+}
+
+.bar-step-fill.step-4 {
+	width: 100%;
+}
+
+/* Signup Form */
+.form-signup {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-24);
+}
+
+/* 약관 동의 */
+.form-signup .input-check {
+	flex-shrink: 0;
+	width: 24px;
+	height: 24px;
+
+	border: 1px solid var(--color-text-sub);
+	border-radius: 50%;
+	outline-offset: 2px;
+
+	cursor: pointer;
+	appearance: none;
+}
+
+.form-signup .input-check:checked {
+	background: var(--color-primary) url("../../assets/images/user/icons/icon-check.svg") no-repeat center / 16px;
+	border-color: var(--color-primary);
+}
+
+.form-signup .input-check:focus-visible {
+	outline: 2px solid var(--color-primary);
+}
+
+.group-agree-all {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-12);
+	padding-bottom: var(--spacing-16);
+	margin-bottom: var(--spacing-16);
+
+	border-bottom: 1px solid var(--color-border);
+
+	font-weight: var(--font-weight-bold);
+}
+
+.list-agree {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-16);
+}
+
+.list-agree li {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-12);
+
+	font-size: var(--font-size-small);
+}
+
+.list-agree label {
+	flex: 1;
+
+	cursor: pointer;
+}
+
+.group-agree-all label {
+	cursor: pointer;
+}
+
+.list-agree .text-required {
+	color: var(--color-primary);
+}
+
+.list-agree .text-optional {
+	color: var(--color-text-sub);
+}
+
+.list-agree .link-view {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	gap: var(--spacing-4);
+
+	color: var(--color-primary);
+}
+
+/* 보기 뒤 오른쪽 화살표: 글자 높이(14px)에 맞춘 chevron-right 아이콘 (mask + 글자색) */
+.list-agree .link-view::after {
+	width: 14px;
+	height: 14px;
+
+	background-color: currentColor;
+
+	mask-image: url("../../assets/images/user/icons/icon-chevron-right.svg");
+	mask-repeat: no-repeat;
+	mask-position: center;
+	mask-size: contain;
+	content: "";
+}
+
+/* 입력 (닉네임) */
+.form-signup .group-input {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-4);
+}
+
+.form-signup .label-text {
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-semibold);
+}
+
+.group-nickname {
+	display: flex;
+	gap: var(--spacing-8);
+}
+
+.form-signup .input-text {
+	flex: 1;
+	min-width: 0;
+	height: var(--form-height-large);
+	padding: 0 var(--spacing-16);
+
+	background-color: var(--color-surface);
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-input);
+}
+
+.form-signup .input-text::placeholder {
+	color: var(--color-text-sub);
+}
+
+.form-signup .input-text:focus {
+	border-color: var(--color-primary);
+	outline: none;
+}
+
+.form-signup .btn-check {
+	flex-shrink: 0;
+	height: var(--form-height-large);
+	padding: 0 var(--spacing-16);
+
+	border: 1px solid var(--color-primary);
+	border-radius: var(--radius-button);
+
+	font-weight: var(--font-weight-semibold);
+	color: var(--color-primary);
+}
+
+/* 선택 옵션 (성별, OTT 라이프스타일) */
+.list-option {
+	display: grid;
+	gap: var(--spacing-12);
+}
+
+.list-option.col-2 {
+	grid-template-columns: repeat(2, 1fr);
+}
+
+.list-option .label-option {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: var(--form-height-large);
+
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-button);
+
+	font-weight: var(--font-weight-semibold);
+
+	cursor: pointer;
+}
+
+.list-option input:checked + .label-option {
+	border-color: var(--color-primary);
+
+	color: var(--color-primary);
+}
+
+.list-option input:focus-visible + .label-option {
+	outline: 2px solid var(--color-primary);
+	outline-offset: 2px;
+}
+
+/* 생년월일 */
+.group-select {
+	display: flex;
+	gap: var(--spacing-8);
+}
+
+/* 기본 화살표 대신 이미지 화살표 사용: 오른쪽 여백을 왼쪽 여백(12px)과 동일하게 */
+.select-birth {
+	flex: 1;
+	min-width: 0;
+	height: var(--form-height-large);
+	padding: 0 calc(var(--spacing-12) + 20px + var(--spacing-8)) 0 var(--spacing-12);
+
+	background: var(--color-surface) url("../../assets/images/user/icons/icon-chevron-down.svg") no-repeat right var(--spacing-12) center / 20px;
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-input);
+
+	cursor: pointer;
+	appearance: none;
+}
+
+.select-birth.year {
+	flex: 2;
+}
+
+.select-birth:focus {
+	border-color: var(--color-primary);
+	outline: none;
+}
+
+/* 구독 서비스 목록(.list-ott)은 구독 OTT 팝업과 함께 쓰므로 components.css에서 관리 */
+
+/* 하단 버튼 */
+.group-btn {
+	display: flex;
+	gap: var(--spacing-8);
+}
+
+.area-signup .btn-primary,
+.group-btn .btn-prev {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: var(--spacing-4);
+	height: var(--form-height-large);
+	padding: 0 var(--spacing-24);
+
+	border-radius: var(--radius-button);
+
+	font-weight: var(--font-weight-semibold);
+}
+
+.area-signup .btn-primary {
+	background-color: var(--color-primary);
+
+	color: #ffffff;
+}
+
+.group-btn .btn-primary {
+	flex: 1;
+}
+
+/* 필수 항목을 채우기 전 비활성 상태 */
+.area-signup .btn-primary:disabled {
+	opacity: 0.4;
+}
+
+.group-btn .btn-prev {
+	flex-shrink: 0;
+	padding-left: var(--spacing-16);
+
+	background-color: var(--color-gray);
+}
+
+/* 가입 완료 */
+.area-welcome {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+
+	text-align: center;
+}
+
+/* 이미지 안 원형(112px) 둘레에 여백이 있어 위아래를 40px씩 당겨 간격 맞춤 */
+.area-welcome .img-welcome {
+	width: 240px;
+	margin: calc(var(--spacing-40) * -1) 0;
+}
+
+.area-welcome .title-welcome {
+	margin-bottom: var(--spacing-24);
+
+	font-size: var(--font-size-page-title);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--line-height-title);
+}
+
+.area-welcome .title-welcome > span {
+	display: block;
+}
+
+.area-welcome .text-desc {
+	max-width: 280px;
+	margin-bottom: var(--spacing-40);
+}
+
+.area-welcome .btn-primary {
+	width: 100%;
+}

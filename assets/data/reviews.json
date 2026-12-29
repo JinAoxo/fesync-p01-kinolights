@@ -1,0 +1,26 @@
+{
+	"reviews": [
+		{
+			"id": 1,
+			"contentId": 139235,
+			"userName": "리뷰어 1",
+			"userImage": null,
+			"date": "2026-12-20",
+			"score": 4.5,
+			"title": "리뷰 제목 예시 1",
+			"text": "리뷰 내용 예시입니다.",
+			"likeCount": 3
+		},
+		{
+			"id": 2,
+			"contentId": 139235,
+			"userName": "리뷰어 2",
+			"userImage": null,
+			"date": "2026-12-18",
+			"score": 3.0,
+			"title": null,
+			"text": "제목 없이 내용만 쓴 리뷰 예시입니다.",
+			"likeCount": 0
+		}
+	]
+}
