@@ -3,13 +3,13 @@ var lineChartInstance = null;
 
 // 임시 더미 데이터
 var DUMMY_SUMMARY = {
-    contentsDiff: "전일 대비 +3건",
+    contentsDiff: "+3",
     members: 3782,
-    membersDiff: "전일 대비 +42명",
+    membersDiff: "+42",
     collections: 9,
-    collectionsDiff: "전일 대비 +1개",
+    collectionsDiff: "+1",
     views: 425317,
-    viewsDiff: "전일 대비 +12,450회"
+    viewsDiff: "+12,450"
 };
 
 var DUMMY_LINE_DATA = {
@@ -28,12 +28,22 @@ var DUMMY_LINE_DATA = {
 };
 
 var DUMMY_ACTIVITIES = [
-    { icon: "+", cls: "icon-add", type: "콘텐츠 등록", desc: "신규 영화 '인터스텔라' 등록 완료", time: "10분 전" },
-    { icon: "✎", cls: "icon-edit", type: "콘텐츠 수정", desc: "'오펜하이머' OTT 플랫폼 정보 업데이트", time: "1시간 전" },
-    { icon: "★", cls: "icon-col", type: "컬렉션 추가", desc: "'연말에 보기 좋은 영화' 컬렉션 생성", time: "3시간 전" },
-    { icon: "→", cls: "icon-login", type: "관리자 접속", desc: "admin 계정 로그인", time: "5시간 전" },
-    { icon: "×", cls: "icon-del", type: "콘텐츠 숨김", desc: "만료된 예정작 1건 비공개 전환", time: "어제" }
+    { cls: "icon-add", type: "콘텐츠 등록", desc: "신규 영화 '인터스텔라' 등록 완료", time: "10분 전" },
+    { cls: "icon-edit", type: "콘텐츠 수정", desc: "'오펜하이머' OTT 플랫폼 정보 업데이트", time: "1시간 전" },
+    { cls: "icon-col", type: "컬렉션 추가", desc: "'연말에 보기 좋은 영화' 컬렉션 생성", time: "3시간 전" },
+    { cls: "icon-login", type: "관리자 접속", desc: "admin 계정 로그인", time: "5시간 전" },
+    { cls: "icon-del", type: "콘텐츠 삭제", desc: "만료된 예정작 1건 비공개 전환", time: "어제" }
 ];
+
+// 장르별 배지 색상 클래스 (badge-type과 함께 사용, 없는 장르는 기본 회색)
+var GENRE_CLASSES = {
+    "범죄": "crime",
+    "다큐멘터리": "documentary",
+    "서사/드라마": "drama"
+};
+
+// 임시: 예정작이지만 공개로 보여 줄 작품 id (트래커 시즌 4, 배트맨 비긴즈)
+var TEMP_PUBLIC_IDS = [156464, 5426];
 
 document.addEventListener("DOMContentLoaded", function () {
     loadDashboardData();
@@ -100,13 +110,13 @@ function renderLineChart(period) {
                 {
                     label: "등록 수",
                     data: chartData.values,
-                    borderColor: "#10b981",
-                    backgroundColor: "rgba(16, 185, 129, 0.1)",
+                    borderColor: "#0ca678",
+                    backgroundColor: "rgba(12, 166, 120, 0.1)",
                     borderWidth: 2,
                     fill: true,
                     tension: 0.35,
                     pointRadius: 3,
-                    pointBackgroundColor: "#10b981"
+                    pointBackgroundColor: "#0ca678"
                 }
             ]
         },
@@ -155,7 +165,7 @@ function renderDonutChart(contents) {
             datasets: [
                 {
                     data: [publicCount, privateCount],
-                    backgroundColor: ["#10b981", "#e2e8f0"],
+                    backgroundColor: ["#0ca678", "#e2e8f0"],
                     borderWidth: 0,
                     hoverOffset: 4
                 }
@@ -187,7 +197,7 @@ function bindPeriodTabs() {
     });
 }
 
-// 최근 등록된 콘텐츠 5건 
+// 최근 등록된 콘텐츠 5건 (contents.json의 제목, 장르, openDate 사용)
 function renderRecentContents(contents) {
     var tbody = document.getElementById("recent-contents-body");
 
@@ -197,28 +207,34 @@ function renderRecentContents(contents) {
 
     tbody.textContent = "";
 
-    var sorted = contents.slice().sort(function (a, b) {
-        var dateA = a.releaseDate || a.openDate || "";
-        var dateB = b.releaseDate || b.openDate || "";
-        return dateB.localeCompare(dateA);
+    // openDate(공개일)가 있는 작품만 최근 날짜 순으로 정렬
+    var sorted = contents.filter(function (item) {
+        return item.openDate;
+    }).sort(function (a, b) {
+        return b.openDate.localeCompare(a.openDate);
     });
 
     sorted.slice(0, 5).forEach(function (item, index) {
         var row = cloneTemplate(".row-content");
-        var isUpcoming = item.isUpcoming === true;
+        var isPrivate = item.isUpcoming === true && !TEMP_PUBLIC_IDS.includes(item.id);
         var genre = Array.isArray(item.genre) && item.genre.length > 0 ? item.genre[0] : "-";
-        var date = item.releaseDate || item.openDate || "-";
 
         row.querySelector(".cell-no").textContent = String(index + 1);
         row.querySelector(".cell-title").textContent = item.title || "-";
-        row.querySelector(".cell-genre").textContent = genre;
-        row.querySelector(".cell-date").textContent = date;
+        row.querySelector(".cell-date").textContent = item.openDate;
 
+        // 장르 배지: badge-type + 장르별 색상 클래스
+        var genreEl = row.querySelector(".cell-genre");
+        genreEl.textContent = genre;
+
+        if (GENRE_CLASSES[genre]) {
+            genreEl.classList.add(GENRE_CLASSES[genre]);
+        }
+
+        // 상태 배지: 공개만 active, 비공개는 기본 회색
         var statusEl = row.querySelector(".cell-status");
-        var dotEl = row.querySelector(".cell-dot");
-        statusEl.classList.add(isUpcoming ? "text-private" : "text-public");
-        dotEl.classList.add(isUpcoming ? "badge-private" : "badge-public");
-        row.querySelector(".cell-status-text").textContent = isUpcoming ? "비공개" : "공개";
+        statusEl.textContent = isPrivate ? "비공개" : "공개";
+        statusEl.classList.toggle("active", !isPrivate);
 
         tbody.appendChild(row);
     });
@@ -236,10 +252,8 @@ function renderRecentActivities() {
 
     DUMMY_ACTIVITIES.forEach(function (item) {
         var li = cloneTemplate(".item-activity");
-        var iconEl = li.querySelector(".icon-activity");
 
-        iconEl.className = "icon-activity " + item.cls;
-        iconEl.textContent = item.icon;
+        li.querySelector(".icon-activity").className = "icon-activity " + item.cls;
         li.querySelector(".text-activity-type").textContent = item.type;
         li.querySelector(".text-activity-desc").textContent = item.desc;
         li.querySelector(".text-activity-time").textContent = item.time;

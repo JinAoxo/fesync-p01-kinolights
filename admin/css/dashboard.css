@@ -1,65 +1,57 @@
 @charset "utf-8";
 
-/* Dashboard */
+/* Dashboard: 영역, 카드, 패널 사이 간격은 margin 대신 gap으로 통일 (위아래 24px, 좌우 16px) */
 .area-dashboard {
-    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.group-summary,
+.group-chart,
+.group-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px 16px;
 }
 
 /* Page Title */
 .area-page-title {
-    margin-bottom: 20px;
-
-    font-size: 0;
+    display: flex;
+    align-items: flex-start;
 }
 
-.area-page-title>img {
-    display: inline-block;
-    vertical-align: middle;
-    width: 36px;
-    height: 36px;
+/* 아이콘: SVG를 mask로 사용하고 배경을 기본 글자색으로 채움 */
+.icon-page-title {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
     margin-right: 12px;
 
-    object-fit: contain;
+    background-color: var(--color-text);
+
+    mask: url("../../assets/images/admin/icons/icon-home.svg") no-repeat center / contain;
 }
 
-.group-page-title {
-    display: inline-block;
-    vertical-align: middle;
-
-    font-size: 14px;
-}
-
+/* 줄 높이를 아이콘 높이(40px)와 같게 맞춰 제목과 아이콘을 가운데 정렬 */
 .title-page {
-    font-size: 22px;
+    font-size: var(--font-size-page-title);
     font-weight: 700;
-    line-height: 1.3;
-    color: #0f172a;
+    line-height: 40px;
+    color: var(--color-text);
 }
 
 .text-page-desc {
-    margin-top: 2px;
-
-    font-size: 13px;
-    color: #64748b;
+    font-size: var(--font-size-small);
+    color: #666666;
 }
 
-/* Summary Cards (4열 inline-block) */
-.group-summary {
-    margin-right: -8px;
-    margin-bottom: 20px;
-    margin-left: -8px;
-
-    font-size: 0;
-}
-
+/* Summary Cards (4열) */
 .card-summary {
-    display: inline-block;
     position: relative;
-    vertical-align: top;
     box-sizing: border-box;
-    width: calc(25% - 16px);
+    width: calc((100% - 48px) / 4);
     min-height: 112px;
-    margin: 0 8px;
     padding: 20px 22px;
 
     background-color: #ffffff;
@@ -71,65 +63,125 @@
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
 }
 
-.wrap-summary-info {
-    padding-right: 44px;
-}
-
 .text-summary-label {
+    display: flex;
+    align-items: center;
     margin-bottom: 8px;
 
-    font-size: 13px;
-    font-weight: 600;
-    line-height: 16px;
-    color: #475569;
+    font-size: var(--font-size-sub-title);
+    font-weight: 700;
+    white-space: nowrap;
+    color: var(--color-text);
 }
 
-.text-summary-label>img {
-    display: inline-block;
-    vertical-align: middle;
-    width: 32px;
-    height: 32px;
+.icon-summary {
+    flex-shrink: 0;
+    width: var(--icon-size-base);
+    height: var(--icon-size-base);
     margin-right: 4px;
 
-    object-fit: contain;
+    background-color: var(--color-text);
+
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
 }
 
+.icon-summary-movie {
+    mask-image: url("../../assets/images/admin/icons/icon-movie.svg");
+}
+
+.icon-summary-users {
+    mask-image: url("../../assets/images/admin/icons/icon-users.svg");
+}
+
+.icon-summary-list {
+    mask-image: url("../../assets/images/admin/icons/icon-list.svg");
+}
+
+.icon-summary-eye {
+    mask-image: url("../../assets/images/user/icons/icon-eye.svg");
+}
+
+/* 값, 전일 대비: 라벨 글자 시작선에 맞춰 왼쪽 정렬 (아이콘 24px + 간격 4px) */
+.text-summary-value,
+.text-summary-diff {
+    padding-left: 28px;
+}
+
+/* 한 줄 말줄임: 오른쪽 장식 아이콘(48px)과 겹치지 않게 너비 제한 */
 .text-summary-value {
     display: block;
+    max-width: calc(100% - 52px);
     min-height: 31px;
-    margin-bottom: 6px;
+    overflow: hidden;
 
     font-size: 26px;
     font-weight: 800;
-    color: #0f172a;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--color-text);
 }
 
 .text-summary-diff {
     min-height: 15px;
 
     font-size: 12px;
-    color: #64748b;
+    white-space: nowrap;
+    color: #666666;
 }
 
 .text-diff-up {
     font-weight: 600;
-    color: #10b981;
+    color: var(--color-primary);
 }
 
-.icon-summary-deco {
+/* 상승 표시: 위쪽 삼각형, 글자색을 따라감 */
+.text-diff-up::before {
+    display: inline-block;
+    vertical-align: middle;
+    margin-top: -2px;
+    margin-right: 4px;
+
+    border-right: 5px solid transparent;
+    border-bottom: 8px solid currentColor;
+    border-left: 5px solid transparent;
+
+    content: "";
+}
+
+/* 카드 오른쪽 장식 아이콘: 카드별 deco- 클래스로 아이콘 지정 */
+.card-summary::after {
     position: absolute;
     top: 50%;
     right: 22px;
+    width: 48px;
+    height: 48px;
+    margin-top: -24px;
 
-    margin-top: -18px;
+    background-color: var(--color-primary);
+    opacity: 0.1;
+
+    content: "";
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
 }
 
-.icon-summary-deco>img {
-    display: block;
-    width: 36px;
-    height: 36px;
+.deco-movie::after {
+    mask-image: url("../../assets/images/admin/icons/icon-green-movie.svg");
+}
 
-    object-fit: contain;
+.deco-users::after {
+    mask-image: url("../../assets/images/admin/icons/icon-green-users.svg");
+}
+
+.deco-bookmark::after {
+    mask-image: url("../../assets/images/admin/icons/icon-green-bookmark.svg");
+}
+
+.deco-chart-bar::after {
+    mask-image: url("../../assets/images/admin/icons/icon-green-chart-bar.svg");
 }
 
 /* Panel Common */
@@ -160,10 +212,10 @@
 .title-panel {
     float: left;
 
-    font-size: 15px;
+    font-size: var(--font-size-sub-title);
     font-weight: 700;
     line-height: 24px;
-    color: #0f172a;
+    color: var(--color-text);
 }
 
 .icon-info {
@@ -171,7 +223,7 @@
 
     font-size: 13px;
     font-weight: 400;
-    color: #94a3b8;
+    color: #666666;
 
     cursor: help;
 }
@@ -182,7 +234,7 @@
     font-size: 12px;
     font-weight: 600;
     line-height: 24px;
-    color: #3b82f6;
+    color: #666666;
 }
 
 .btn-more:hover,
@@ -190,29 +242,32 @@
     text-decoration: underline;
 }
 
-/* Chart Area (2열 inline-block) */
-.group-chart {
-    margin-right: -8px;
-    margin-bottom: 20px;
-    margin-left: -8px;
-
-    font-size: 0;
+/* Panel Layout (2열, 6:4): 나란히 놓인 두 패널은 더 높은 쪽에 맞춰 높이가 같아짐 */
+.group-chart>.card-panel,
+.group-bottom>.card-panel {
+    min-width: 0;
 }
 
+/* 1열로 쌓일 때도 짝끼리 높이가 같도록 최소 높이를 같은 값으로 지정 */
 .group-chart>.card-panel {
-    display: inline-block;
-    vertical-align: top;
-    margin: 0 8px;
+    min-height: 304px;
 }
 
-.group-chart>.card-panel:first-child {
-    width: calc(60% - 16px);
+.group-bottom>.card-panel {
+    min-height: 325px;
 }
 
-.group-chart>.card-panel:last-child {
-    width: calc(40% - 16px);
+.group-chart>.card-panel:first-child,
+.group-bottom>.card-panel:first-child {
+    flex: 3 1 0;
 }
 
+.group-chart>.card-panel:last-child,
+.group-bottom>.card-panel:last-child {
+    flex: 2 1 0;
+}
+
+/* Chart Area */
 .tab-period {
     float: right;
     padding: 2px;
@@ -233,7 +288,7 @@
 
     font-size: 12px;
     font-weight: 600;
-    color: #64748b;
+    color: #666666;
 
     cursor: pointer;
 
@@ -241,33 +296,31 @@
 }
 
 .btn-period.active {
-    background-color: #10b981;
+    background-color: var(--color-primary);
     color: #ffffff;
 }
 
 .wrap-chart {
     position: relative;
-    height: 200px;
+    height: 216px;
 }
 
 /* Donut Chart */
+/* 폭이 좁으면 범례가 차트 아래로 내려감 */
 .box-donut {
-    height: 200px;
-
-    font-size: 0;
-    line-height: 200px;
-    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    gap: 16px 28px;
+    min-height: 220px;
 }
 
 .wrap-donut {
-    display: inline-block;
     position: relative;
-    vertical-align: middle;
     width: 155px;
     height: 155px;
-    margin-right: 28px;
-
-    line-height: normal;
 }
 
 .wrap-donut-center {
@@ -286,22 +339,18 @@
     display: block;
 
     font-size: 11px;
-    color: #64748b;
+    color: #666666;
 }
 
 .text-donut-total {
     font-size: 18px;
     font-weight: 800;
-    color: #0f172a;
+    color: var(--color-text);
 }
 
 .list-legend {
-    display: inline-block;
-    vertical-align: middle;
-
     font-size: 13px;
     line-height: normal;
-    text-align: left;
 }
 
 .item-legend {
@@ -317,18 +366,18 @@
     vertical-align: middle;
     min-width: 66px;
 
-    color: #475569;
+    color: var(--color-text);
 }
 
 .text-legend-val {
     display: inline-block;
     vertical-align: middle;
 
-    color: #64748b;
+    color: #666666;
 }
 
 .text-legend-val>strong {
-    color: #0f172a;
+    color: var(--color-text);
 }
 
 .badge-dot {
@@ -342,161 +391,199 @@
 }
 
 .badge-public {
-    background-color: #10b981;
+    background-color: var(--color-primary);
 }
 
 .badge-private {
     background-color: #cbd5e1;
 }
 
-/* Bottom Area (2열 inline-block) */
-.group-bottom {
-    margin-right: -8px;
-    margin-left: -8px;
-
-    font-size: 0;
-}
-
-.group-bottom>.card-panel {
-    display: inline-block;
-    vertical-align: top;
-    margin: 0 8px;
-}
-
-.group-bottom>.card-panel:first-child {
-    width: calc(60% - 16px);
-}
-
-.group-bottom>.card-panel:last-child {
-    width: calc(40% - 16px);
-}
-
+/* Bottom Area: 표가 600px보다 좁아지면 표 영역 안에서만 가로 스크롤 */
 .wrap-table {
     overflow-x: auto;
 }
 
 .table-list {
     width: 100%;
+    min-width: 600px;
 
     border-collapse: collapse;
+    table-layout: fixed;
 
-    font-size: 13px;
+    font-size: var(--font-size-small);
     text-align: left;
 }
 
+/* 칸 너비: 제목은 남는 너비를 모두 사용 */
+.table-list col:nth-child(1) {
+    width: 52px;
+}
+
+.table-list col:nth-child(3) {
+    width: 144px;
+}
+
+.table-list col:nth-child(4) {
+    width: 108px;
+}
+
+.table-list col:nth-child(5) {
+    width: 116px;
+}
+
 .table-list th {
-    padding: 10px 12px;
+    padding: 8px 12px;
 
-    background-color: #f8fafc;
-    border-bottom: 1px solid #e5e7eb;
+    background-color: #f9f9f9;
+    border-bottom: 1px solid var(--color-border);
 
-    font-weight: 600;
-    color: #475569;
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
 }
 
 .table-list td {
-    padding: 12px;
+    padding: 8px 12px;
 
-    border-bottom: 1px solid #f1f5f9;
-
-    color: #334155;
+    white-space: nowrap;
+    color: var(--color-text);
 }
 
+/* 제목: 한 줄 말줄임 */
 .text-td-title {
+    overflow: hidden;
+
     font-weight: 600;
-    color: #0f172a;
+    text-overflow: ellipsis;
 }
 
-.badge-genre {
-    display: inline-block;
-    padding: 3px 10px;
+/* 장르, 상태 배지: 콘텐츠 목록, 컬렉션 관리 페이지와 같은 색과 모양, 여백은 더 작게 */
+.badge-type,
+.badge-status {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    padding: 2px 8px;
 
+    background-color: color-mix(in srgb, var(--color-text) 10%, transparent);
+    border-radius: var(--radius-button);
+
+    font-size: var(--font-size-small);
+}
+
+/* 장르별 색상: badge-type과 함께 사용, 클래스가 없으면 기본 회색 */
+.badge-type.crime {
+    background-color: color-mix(in srgb, #b54708 10%, transparent);
+
+    color: #b54708;
+}
+
+.badge-type.documentary {
+    background-color: color-mix(in srgb, #1864ab 10%, transparent);
+
+    color: #1864ab;
+}
+
+.badge-type.drama {
+    background-color: color-mix(in srgb, #5f3dc4 10%, transparent);
+
+    color: #5f3dc4;
+}
+
+/* 상태: 둥근 모양과 앞의 점 (공개 초록, 비공개 회색) */
+.badge-status {
     border-radius: 999px;
-
-    font-size: 11px;
-    font-weight: 600;
 }
 
-.badge-sf {
-    background-color: #e0f2fe;
-    color: #0284c7;
+/* margin-bottom 1px: 한글 글자 가운데에 맞춰 점을 0.5px 올림 */
+.badge-status::before {
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    margin-right: 6px;
+    margin-bottom: 1px;
+
+    background-color: color-mix(in srgb, var(--color-text) 40%, transparent);
+    border-radius: 50%;
+
+    content: "";
 }
 
-.badge-musical {
-    background-color: #f3e8ff;
-    color: #7e22ce;
+.badge-status.active {
+    background-color: color-mix(in srgb, var(--color-primary) 10%, transparent);
+
+    color: var(--color-primary);
 }
 
-.badge-action {
-    background-color: #ffedd5;
-    color: #ea580c;
+.badge-status.active::before {
+    background-color: currentColor;
 }
 
-.badge-ani {
-    background-color: #fef3c7;
-    color: #d97706;
-}
-
-.badge-thriller {
-    background-color: #ede9fe;
-    color: #6d28d9;
-}
-
-.text-status {
-    display: inline-block;
-
-    font-size: 12px;
-    font-weight: 600;
-}
-
-.text-public {
-    color: #059669;
-}
-
-.text-private {
-    color: #64748b;
-}
-
-/* Activity List */
+/* Activity List: 표처럼 항목 위아래에 라인 */
 .list-activity {
-    min-height: 20px;
+    border-top: 1px solid #f1f5f9;
 }
 
 .item-activity {
     position: relative;
-    margin-bottom: 14px;
-    padding: 0 56px 0 38px;
+    padding: 9px 56px 9px 38px;
 
-    font-size: 13px;
+    border-bottom: 1px solid #f1f5f9;
+
+    font-size: var(--font-size-small);
     line-height: 28px;
 }
 
-.item-activity:last-child {
-    margin-bottom: 0;
-}
-
+/* 활동 아이콘: 연한 배경 위에 SVG를 mask로 사용하고 글자색(color)으로 채움 */
 .icon-activity {
     position: absolute;
-    top: 0;
+    top: 9px;
     left: 0;
     width: 28px;
     height: 28px;
 
     border-radius: 8px;
+}
 
-    font-size: 13px;
-    line-height: 28px;
-    text-align: center;
+.icon-activity::before {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    width: var(--icon-size-small);
+    height: var(--icon-size-small);
+
+    background-color: currentColor;
+
+    content: "";
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
 }
 
 .icon-add {
-    background-color: #dcfce7;
-    color: #16a34a;
+    background-color: #e6fcf5;
+    color: #087f5b;
+}
+
+.icon-add::before {
+    mask-image: url("../../assets/images/admin/icons/icon-square-plus.svg");
 }
 
 .icon-edit {
-    background-color: #dbeafe;
-    color: #2563eb;
+    background-color: #e6fcf5;
+    color: #087f5b;
+}
+
+.icon-edit::before {
+    mask-image: url("../../assets/images/admin/icons/icon-pencil.svg");
+}
+
+.icon-col {
+    background-color: #fff3bf;
+    color: #e67700;
+}
+
+.icon-col::before {
+    mask-image: url("../../assets/images/admin/icons/icon-bookmark.svg");
 }
 
 .icon-login {
@@ -504,45 +591,50 @@
     color: #475569;
 }
 
-.icon-col {
-    background-color: #e0e7ff;
-    color: #4f46e5;
+.icon-login::before {
+    mask-image: url("../../assets/images/admin/icons/icon-user-shield.svg");
 }
 
 .icon-del {
-    background-color: #fee2e2;
-    color: #dc2626;
+    background-color: #ffe3e3;
+    color: #c92a2a;
 }
 
-.text-activity-type {
-    display: inline-block;
-    vertical-align: middle;
-    min-width: 78px;
-    margin-right: 8px;
-
-    font-weight: 600;
-    color: #0f172a;
+.icon-del::before {
+    mask-image: url("../../assets/images/admin/icons/icon-trash.svg");
 }
 
+/* 활동 종류, 내용: 한 줄 말줄임 */
+.text-activity-type,
 .text-activity-desc {
     display: inline-block;
     vertical-align: middle;
-    max-width: calc(100% - 90px);
     overflow: hidden;
 
     text-overflow: ellipsis;
     white-space: nowrap;
-    color: #475569;
+    color: var(--color-text);
+}
+
+.text-activity-type {
+    width: 78px;
+    margin-right: 8px;
+
+    font-weight: 600;
+}
+
+.text-activity-desc {
+    max-width: calc(100% - 90px);
 }
 
 .text-activity-time {
     position: absolute;
-    top: 0;
+    top: 9px;
     right: 0;
 
-    font-size: 11px;
+    font-size: var(--font-size-caption);
     line-height: 28px;
-    color: #94a3b8;
+    color: #666666;
 }
 
 /* Screen Reader Only */
@@ -562,27 +654,33 @@
 }
 
 /* Responsive */
-@media (width < 1200px) {
+/* 요약 카드: 4열이 좁아 값이 말줄임되는 너비부터 2열 */
+@media (width < 1280px) {
     .card-summary {
-        width: calc(50% - 16px);
-        margin-bottom: 16px;
+        width: calc((100% - 16px) / 2);
     }
+}
 
+/* 패널: 1열 */
+@media (width < 1200px) {
     .group-chart>.card-panel:first-child,
     .group-chart>.card-panel:last-child,
     .group-bottom>.card-panel:first-child,
     .group-bottom>.card-panel:last-child {
-        width: calc(100% - 16px);
-        margin-bottom: 16px;
+        flex: 0 0 100%;
     }
 }
 
+/* 모바일: 간격 12px, 요약 카드 1열 */
 @media (width < 768px) {
-    .area-dashboard {
-        padding: 16px;
+    .area-dashboard,
+    .group-summary,
+    .group-chart,
+    .group-bottom {
+        gap: 12px;
     }
 
     .card-summary {
-        width: calc(100% - 16px);
+        width: 100%;
     }
 }
