@@ -10,19 +10,28 @@
 
 /* 사이드 바 너비 설정 */
 .ranking-sidebar {
-    width: 30%;
+    width: 300px;
+    flex-shrink: 0;
+}
+
+/* 사이드 바 메뉴 사이 간격 설정 */
+.ranking-sidebar ul {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
 }
 
 /* 사이드 바 메뉴 내부 여백 설정 */
 .ranking-sidebar button {
     width: 100%;
-    padding: 16px 24px;
+    padding: 12px 24px;
     text-align: left;
     display: flex;
     gap: 12px;
     align-items: center;
 }
 
+/* 사이드 바 OTT 아이콘 크기 설정 */
 .ranking-sidebar-platform {
     width: 24px;
     height: 24px;
@@ -37,19 +46,22 @@
 /* 현재 선택된 랭킹 메뉴 스타일 */
 .ranking-sidebar li.selected button {
     border-radius: 8px;
-    background-color: #405de6;
+    background-color: var(--color-primary);
+    font-weight: var(--font-weight-bold);
 }
 
 /* 영화 랭킹 목록 영역 너비 설정 */
 .ranking-list {
-    width: 70%;
+    flex: 1;
+    min-width: 0;
 }
 
 /* 영화 카드 가로 배치 및 줄바꿈 설정 */
 .ranking-list ol {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 20px 12px;
+    /* 위아래 20px, 좌우 12px */
 }
 
 /* 개별 영화 카드 크기 및 기본 스타일 */
@@ -58,15 +70,33 @@
     border-radius: 8px;
 }
 
-/* 1위 영화 카드 너비 확장 */
-.ranking-list ol li:nth-child(1) {
-    width: calc((100% - 36px) / 2 + 12px);
+/* 영화 포스터 영역 및 비율 설정 */
+.ranking-poster {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #181818;
 }
 
-/* 영화 포스터 영역 설정 */
-.ranking-poster {
-    height: 300px;
-    position: relative;
+/* 1위 영화 포스터 금색 테두리 및 발광 효과 */
+.ranking-list ol li:nth-child(1) .ranking-poster {
+    border: 3px solid #ffd700;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+    box-sizing: border-box;
+}
+
+/* 영화 포스터 이미지: 비율을 유지하며 너비에 맞춰 채우고, 넘치는 아래쪽은 숨김 (상단 기준) */
+.ranking-poster>img:not(.ranking-platform) {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 8px;
 }
 
 /* 순위 및 변동 정보 좌측 상단 배치 */
@@ -77,13 +107,16 @@
     display: flex;
     align-items: center;
     gap: 8px;
+    height: 28px;
+    /* 오른쪽 OTT 로고와 같은 높이로 세로 가운데 맞춤 */
+    line-height: 1;
 }
 
 /* 순위 숫자 스타일 */
 .ranking-number {
     font-size: 32px;
     font-weight: bold;
-    font-style: bold;
+    font-style: italic;
     color: #fff;
     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
 }
@@ -108,15 +141,6 @@
 /* 영화 카드 링크 영역 설정 */
 .ranking-list li a {
     display: block;
-    height: 100%;
-}
-
-/* 영화 포스터 크기 및 비율 설정 */
-.ranking-list li img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 8px;
 }
 
 /* 페이지 제목 하단 여백 설정 */
@@ -124,20 +148,29 @@
     margin-bottom: 32px;
 }
 
-/* 모바일 화면 제목 하단 여백 조정 */
-@media (max-width: 768px) {
-    #main>.area-title {
-        margin-bottom: 24px;
-    }
+/* 영화 제목(왼쪽) + 평가 점수(오른쪽) 한 줄 배치 */
+.ranking-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+/* 영화 제목: 평가 점수 영역을 넘지 않도록 말줄임 (.ellipsis) */
+.ranking-title {
+    flex: 1;
+    min-width: 0;
+    font-size: 14px;
+    font-weight: 600;
 }
 
 /* 영화 평가 점수 영역 설정 */
 .ranking-rating {
     display: flex;
-    justify-content: center;
+    flex-shrink: 0;
     align-items: center;
     gap: 6px;
-    margin-top: 8px;
     font-size: 14px;
     color: #fff;
 }
@@ -150,12 +183,89 @@
     border-radius: 50%;
 }
 
+/* 평점 구간별 점 색상: JS가 .ranking-rating에 클래스 추가 (예정작 & 신작 카드와 같은 기준) */
+.rating-none .ranking-dot {
+    background-color: var(--color-text-sub);
+}
+
+.rating-low .ranking-dot {
+    background-color: var(--color-danger);
+}
+
+.rating-mid .ranking-dot {
+    background-color: #fab005;
+}
+
+.rating-high .ranking-dot {
+    background-color: var(--color-primary);
+}
+
+/* No Data: 랭킹 데이터 없음 안내 (관리자 No Data와 같은 구성) */
+.no-data {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 320px;
+    padding: 40px 24px;
+    background-color: var(--color-surface);
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* display: flex가 hidden 속성을 덮어쓰지 않도록 처리 */
+.no-data[hidden] {
+    display: none;
+}
+
+/* 원형 아이콘 배경 */
+.no-data-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 88px;
+    height: 88px;
+    margin-bottom: 16px;
+    background-color: var(--color-bg);
+    border-radius: 50%;
+}
+
+.no-data-title {
+    font-weight: 700;
+}
+
+.no-data-desc {
+    margin-top: 4px;
+    font-size: 14px;
+    color: var(--color-text-sub);
+}
+
+/* 안내 문구 (불러오기 실패) */
+.ranking-list .text-empty {
+    text-align: center;
+    color: var(--color-text-sub);
+}
+
+.ranking-list .text-empty:not(:empty) {
+    padding: 80px 0;
+}
+
+/* 영화 카드 OTT 아이콘 우측 상단 배치 */
 .ranking-poster .ranking-platform {
     width: 28px;
     height: 28px;
     position: absolute;
     top: 10px;
     right: 10px;
+}
+
+/* 태블릿 반응형 레이아웃 (1024px 이하) */
+@media (max-width: 1024px) {
+
+    /* 랭킹 카드 3열 배치 */
+    .ranking-list ol li {
+        width: calc((100% - 24px) / 3);
+    }
 }
 
 /* 모바일 반응형 레이아웃 */
@@ -178,11 +288,19 @@
         width: 100%;
     }
 
-    /* 사이드바 메뉴 가로 배치 */
+    /* 사이드바 메뉴 한 줄 + 가로 스크롤 */
     .ranking-sidebar ul {
-        display: flex;
-        flex-wrap: wrap;
+        flex-direction: row;
         gap: 8px;
+        overflow-x: auto;
+        scrollbar-width: none;
+        /* 스크롤바 숨김 (터치로 가로 스크롤) */
+    }
+
+    /* 한 줄 배치에서 버튼이 줄어들지 않도록 */
+    .ranking-sidebar li {
+        flex-shrink: 0;
+        white-space: nowrap;
     }
 
     /* 사이드바 버튼 크기 조정 */
@@ -203,14 +321,9 @@
         width: calc((100% - 12px) / 2);
     }
 
-    /* 1위 카드 전체 너비 사용 */
-    .ranking-list ol li:nth-child(1) {
-        width: 100%;
-    }
-
-    /* 포스터 높이 조정 */
-    .ranking-poster {
-        height: 240px;
+    /* 순위 영역 높이: 모바일 OTT 로고 크기와 동일 */
+    .ranking-info {
+        height: 24px;
     }
 
     /* 순위 숫자 크기 조정 */

@@ -23,52 +23,56 @@
 		<!-- 랭킹 페이지 전체 영역 -->
 		<div class="ranking-container">
 
-			<!-- 랭킹 사이드바 -->
+			<!-- 랭킹 사이드바: data-ranking 값은 assets/data/rankings.json의 카테고리 이름과 동일 -->
 			<div class="ranking-sidebar">
 				<ul>
 					<li class="selected">
-						<button type="button">전체 랭킹</button>
+						<button type="button" data-ranking="all" aria-pressed="true">전체 랭킹</button>
 					</li>
 					<li>
-						<button type="button">박스오피스</button>
+						<button type="button" data-ranking="boxOffice" aria-pressed="false">
+							<img class="ranking-sidebar-platform"
+								src="../../assets/images/user/icons/icon-box-office.svg" alt="">
+							박스오피스
+						</button>
 					</li>
 					<li>
-						<button type="button">
+						<button type="button" data-ranking="netflix" aria-pressed="false">
 							<img class="ranking-sidebar-platform"
 								src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="">
 							넷플릭스
 						</button>
 					</li>
 					<li>
-						<button type="button">
+						<button type="button" data-ranking="tving" aria-pressed="false">
 							<img class="ranking-sidebar-platform"
 								src="../../assets/images/common/platform/icon-platform-tving.svg" alt="">
 							티빙
 						</button>
 					</li>
 					<li>
-						<button type="button">
+						<button type="button" data-ranking="coupang-play" aria-pressed="false">
 							<img class="ranking-sidebar-platform"
 								src="../../assets/images/common/platform/icon-platform-coupang-play.svg" alt="">
 							쿠팡플레이
 						</button>
 					</li>
 					<li>
-						<button type="button">
+						<button type="button" data-ranking="wavve" aria-pressed="false">
 							<img class="ranking-sidebar-platform"
 								src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="">
 							웨이브
 						</button>
 					</li>
 					<li>
-						<button type="button">
+						<button type="button" data-ranking="disney-plus" aria-pressed="false">
 							<img class="ranking-sidebar-platform"
 								src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="">
 							디즈니+
 						</button>
 					</li>
 					<li>
-						<button type="button">
+						<button type="button" data-ranking="watcha" aria-pressed="false">
 							<img class="ranking-sidebar-platform"
 								src="../../assets/images/common/platform/icon-platform-watcha.svg" alt="">
 							왓챠
@@ -77,228 +81,52 @@
 				</ul>
 			</div>
 
-			<!-- 영화 랭킹 목록 -->
+			<!-- 영화 랭킹 목록 (rankings.json 순위 + contents.json 작품 정보를 user/js/ranking.js로 출력) -->
 			<div class="ranking-list">
-				<ol>
-					<!-- 1위 영화 카드 -->
-					<li>
-						<a href="#">
-							<div class="ranking-poster">
-								<img src="../../assets/images/common/poster/img-poster-110917.webp"
-									alt="어벤져스: 둠스데이 포스터">
-
-								<div class="ranking-info">
-									<span class="ranking-number">1</span>
-									<span class="ranking-change">-</span>
-								</div>
-							</div>
-
-							<div class="ranking-rating">
-								<span class="ranking-dot"></span>
-								<span>98.2%</span>
-							</div>
-						</a>
-					</li>
-
-					<!-- 2위 영화 카드 -->
-					<li>
-						<a href="#">
-							<div class="ranking-poster">
-								<img src="../../assets/images/common/poster/img-poster-140815-04.jpg"
-									alt="천천히 강렬하게 포스터">
-
-								<div class="ranking-info">
-									<span class="ranking-number">2</span>
-									<span class="ranking-change up">▲ 2</span>
-								</div>
-
-								<!-- OTT 플랫폼 아이콘 -->
-								<img class="ranking-platform"
-									src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스">
-							</div>
-
-							<div class="ranking-rating">
-								<span class="ranking-dot"></span>
-								<span>95.6%</span>
-							</div>
-						</a>
-					</li>
-
-					<!-- 3위 영화 카드 -->
-					<li>
-						<a href="#">
-							<div class="ranking-poster">
-								<img src="../../assets/images/common/poster/img-poster-150680.webp" alt="듄:파트3 포스터">
-
-								<div class="ranking-info">
-									<span class="ranking-number">3</span>
-									<span class="ranking-change down">▼ 1</span>
-								</div>
-							</div>
-
-							<div class="ranking-rating">
-								<span class="ranking-dot"></span>
-								<span>93.4%</span>
-							</div>
-						</a>
-					</li>
-
-					<!-- 4위 영화 카드 -->
-					<li>
-						<a href="#">
-							<div class="ranking-poster">
-								<img src="../../assets/images/common/poster/img-poster-156348.webp" alt="굿파트너2 포스터">
-
-								<div class="ranking-info">
-									<span class="ranking-number">4</span>
-									<span class="ranking-change">-</span>
-								</div>
-
-								<img class="ranking-platform"
-									src="../../assets/images/common/platform/icon-platform-wavve.svg" alt="웨이브">
-							</div>
-
-							<div class="ranking-rating">
-								<span class="ranking-dot"></span>
-								<span>90.1%</span>
-							</div>
-						</a>
-					</li>
-
-					<!-- 5위 영화 카드 -->
-					<li>
-						<a href="#">
-							<div class="ranking-poster">
-								<img src="../../assets/images/common/poster/img-poster-94702.webp" alt="둠스데이 포스터">
-
-								<div class="ranking-info">
-									<span class="ranking-number">5</span>
-									<span class="ranking-change up">▲ 3</span>
-								</div>
-
-								<img class="ranking-platform"
-									src="../../assets/images/common/platform/icon-platform-watcha.svg" alt="왓챠">
-							</div>
-
-							<div class="ranking-rating">
-								<span class="ranking-dot"></span>
-								<span>88.9%</span>
-							</div>
-						</a>
-					</li>
-
-					<!-- 6위 영화 카드 -->
-					<li>
-						<a href="#">
-							<div class="ranking-poster">
-								<img src="../../assets/images/common/poster/img-poster-155216.webp" alt="기프트 포스터">
-
-								<div class="ranking-info">
-									<span class="ranking-number">6</span>
-									<span class="ranking-change down">▼ 2</span>
-								</div>
-
-								<img class="ranking-platform"
-									src="../../assets/images/common/platform/icon-platform-tving.svg" alt="티빙">
-							</div>
-
-							<div class="ranking-rating">
-								<span class="ranking-dot"></span>
-								<span>85.7%</span>
-							</div>
-						</a>
-					</li>
-
-					<!-- 7위 영화 카드 -->
-					<li>
-						<a href="#">
-							<div class="ranking-poster">
-								<img src="../../assets/images/common/poster/img-poster-78911.webp" alt="듄 포스터">
-
-								<div class="ranking-info">
-									<span class="ranking-number">7</span>
-									<span class="ranking-change">-</span>
-								</div>
-
-								<img class="ranking-platform"
-									src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스">
-							</div>
-
-							<div class="ranking-rating">
-								<span class="ranking-dot"></span>
-								<span>82.3%</span>
-							</div>
-						</a>
-					</li>
-
-					<!-- 8위 영화 카드 -->
-					<li>
-						<a href="#">
-							<div class="ranking-poster">
-								<img src="../../assets/images/common/poster/img-poster-139235.jpg" alt="신의 구슬 포스터">
-
-								<div class="ranking-info">
-									<span class="ranking-number">8</span>
-									<span class="ranking-change up">▲ 1</span>
-								</div>
-
-								<img class="ranking-platform"
-									src="../../assets/images/common/platform/icon-platform-disney-plus.svg" alt="디즈니+">
-							</div>
-
-							<div class="ranking-rating">
-								<span class="ranking-dot"></span>
-								<span>80.5%</span>
-							</div>
-						</a>
-					</li>
-
-					<!-- 9위 영화 카드 -->
-					<li>
-						<a href="#">
-							<div class="ranking-poster">
-								<img src="../../assets/images/common/poster/img-poster-100219.webp" alt="듄:파트2 포스터">
-
-								<div class="ranking-info">
-									<span class="ranking-number">9</span>
-									<span class="ranking-change down">▼ 3</span>
-								</div>
-
-								<img class="ranking-platform"
-									src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스">
-							</div>
-
-							<div class="ranking-rating">
-								<span class="ranking-dot"></span>
-								<span>80.5%</span>
-							</div>
-						</a>
-					</li>
-
-					<!-- 10위 영화 카드 -->
-					<li>
-						<a href="#">
-							<div class="ranking-poster">
-								<img src="../../assets/images/common/poster/img-poster-152100.webp" alt="가족계획 시즌2 포스터">
-
-								<div class="ranking-info">
-									<span class="ranking-number">10</span>
-									<span class="ranking-change">-</span>
-								</div>
-
-								<img class="ranking-platform"
-									src="../../assets/images/common/platform/icon-platform-coupang-play.svg"
-									alt="쿠팡플레이">
-							</div>
-
-							<div class="ranking-rating">
-								<span class="ranking-dot"></span>
-								<span>80.5%</span>
-							</div>
-						</a>
-					</li>
-				</ol>
+				<ol></ol>
+				<!-- No Data: 선택한 랭킹에 데이터가 없을 때 JS가 표시 (랭킹 이름은 선택한 버튼 이름으로 채움) -->
+				<div class="no-data" hidden>
+					<span class="no-data-icon"><img src="../../assets/images/common/icon-no-data.svg" alt="" width="40" height="40"></span>
+					<p class="no-data-title"><span class="no-data-name"></span> 랭킹을 준비 중입니다</p>
+					<p class="no-data-desc">다른 랭킹을 먼저 둘러보세요.</p>
+				</div>
+				<!-- 안내 문구: 불러오기 실패 -->
+				<p class="text-empty" role="status"></p>
 			</div>
+		</div>
+
+		<!-- 복제용 틀: 화면과 스크린리더에서 숨김(hidden), JS가 복사해서 JSON 값을 채움 -->
+		<div class="wrap-template" hidden>
+			<!-- 틀: 영화 카드 -->
+			<ol>
+				<li class="ranking-item">
+					<a href="detail.html">
+						<div class="ranking-poster">
+							<img class="ranking-image" alt="" loading="lazy">
+
+							<div class="ranking-info">
+								<span class="ranking-number"></span>
+								<!-- 순위 변동: 상승 up, 하락 down 클래스를 JS가 추가 -->
+								<span class="ranking-change"></span>
+							</div>
+
+							<!-- OTT 플랫폼 아이콘 (OTT 정보가 없는 작품은 JS가 삭제) -->
+							<img class="ranking-platform" alt="">
+						</div>
+
+						<!-- 제목(왼쪽) + 평점(오른쪽): 제목이 길면 평점 앞에서 말줄임 -->
+						<!-- 평점 색상: rating-none(데이터 없음), rating-low(33.3% 미만), rating-mid(33.3% 이상), rating-high(66.6% 이상) 클래스를 JS가 추가 -->
+						<div class="ranking-text">
+							<strong class="ranking-title ellipsis"></strong>
+							<div class="ranking-rating">
+								<span class="ranking-dot"></span>
+								<span class="sr-only">평점</span>
+								<span class="text-score"></span>
+							</div>
+						</div>
+					</a>
+				</li>
+			</ol>
 		</div>
 	</main>
 
@@ -306,6 +134,7 @@
 	<div data-include="../_include/footer.html"></div>
 	<script src="../../assets/js/include.js"></script>
 	<script src="../js/common.js"></script>
+	<script src="../js/ranking.js"></script>
 </body>
 
 </html>
