@@ -82,8 +82,9 @@
 			<!--
 				리뷰 & 평점 (id: 상단 리뷰 건수 링크의 이동 위치)
 				- 이미지 추가 예정: 로튼토마토 아이콘, IMDb 아이콘
-				- 리뷰 작성: 별점 선택, 작성 동작은 추후 추가 예정
-				- 리뷰 목록: assets/data/reviews.json (6건까지 먼저 표시)
+				- 별점: 라디오 버튼, 고른 별까지 li에 is-active 클래스를 JS가 추가
+				- 리뷰 작성 동작은 추후 추가 예정
+				- 리뷰 목록: assets/data/reviews.json (4건 표시, 더보기 버튼은 모양만 있고 기능 없음)
 			-->
 			<section id="section-review" class="section-detail area-review">
 				<h3 class="title-section">리뷰 &amp; 평점</h3>
@@ -104,18 +105,36 @@
 
 				<div class="box-write">
 					<p class="text-question">이 작품 어떠셨나요?</p>
-					<ul class="list-star">
-						<li><button type="button" class="btn-star"><span class="icon icon-star"></span><span class="sr-only">1점</span></button></li>
-						<li><button type="button" class="btn-star"><span class="icon icon-star"></span><span class="sr-only">2점</span></button></li>
-						<li><button type="button" class="btn-star"><span class="icon icon-star"></span><span class="sr-only">3점</span></button></li>
-						<li><button type="button" class="btn-star"><span class="icon icon-star"></span><span class="sr-only">4점</span></button></li>
-						<li><button type="button" class="btn-star"><span class="icon icon-star"></span><span class="sr-only">5점</span></button></li>
-					</ul>
+					<fieldset class="group-star">
+						<legend class="sr-only">별점 선택</legend>
+						<ul class="list-star">
+							<li>
+								<input type="radio" id="score-1" name="score" value="1" class="input-star sr-only" />
+								<label for="score-1" class="label-star"><span class="icon icon-star"></span><span class="sr-only">1점</span></label>
+							</li>
+							<li>
+								<input type="radio" id="score-2" name="score" value="2" class="input-star sr-only" />
+								<label for="score-2" class="label-star"><span class="icon icon-star"></span><span class="sr-only">2점</span></label>
+							</li>
+							<li>
+								<input type="radio" id="score-3" name="score" value="3" class="input-star sr-only" />
+								<label for="score-3" class="label-star"><span class="icon icon-star"></span><span class="sr-only">3점</span></label>
+							</li>
+							<li>
+								<input type="radio" id="score-4" name="score" value="4" class="input-star sr-only" />
+								<label for="score-4" class="label-star"><span class="icon icon-star"></span><span class="sr-only">4점</span></label>
+							</li>
+							<li>
+								<input type="radio" id="score-5" name="score" value="5" class="input-star sr-only" />
+								<label for="score-5" class="label-star"><span class="icon icon-star"></span><span class="sr-only">5점</span></label>
+							</li>
+						</ul>
+					</fieldset>
 					<button type="button" class="btn-write"><span class="icon icon-edit"></span>리뷰 작성하기</button>
 				</div>
 
 				<ul class="list-review"></ul>
-				<button type="button" class="btn-more btn-more-review" hidden>더보기</button>
+				<button type="button" class="btn-more">더보기</button>
 			</section>
 
 			<!--
@@ -156,7 +175,7 @@
 				보러가기: PC에서는 왼쪽에 고정, 모바일에서는 시청 주의 가이드 다음에 표시
 				- 이용 방식 선택: 작품이 없는 이용 방식은 JS가 disabled 처리
 				- 오류제보 화면은 추후 추가 예정
-				- 앱 안내 배너: PC에서만 표시 / 이미지 추가 예정: 키노라이츠 앱 아이콘
+				- 앱 안내 배너: PC에서만 표시 / 연결할 주소가 정해지면 href="#" 변경
 			-->
 			<aside class="section-detail area-watch">
 				<h3 class="title-section">보러가기</h3>
@@ -169,26 +188,23 @@
 				<ul class="list-watch"></ul>
 				<button type="button" class="btn-more btn-report">오류제보</button>
 
-				<div class="banner-app">
-					<p class="text-app">더 똑똑한 추천은 키노라이츠 앱에서</p>
-					<a href="#footer" class="btn-app">앱 다운로드</a>
-				</div>
+				<a href="#" class="banner-app"><img src="../../assets/images/user/img-banner-app.webp" alt="더 똑똑한 추천은 키노라이츠 앱에서, 앱 다운로드" width="688" height="80" /></a>
 			</aside>
 
-			<!-- 미디어: 영상 2개, 스틸컷, 포스터 순서 (나머지 영상은 더보기로 표시) -->
-			<!-- <section class="section-detail area-media">
+			<!-- 미디어: 영상 1개, 스틸컷 순서 (포스터는 주석 처리, 더보기 버튼은 모양만 있고 기능 없음) -->
+			<section class="section-detail area-media">
 				<h3 class="title-section">미디어</h3>
 				<ul class="list-video"></ul>
 				<ul class="list-still"></ul>
-				<ul class="list-poster"></ul>
-				<button type="button" class="btn-more btn-more-media" hidden>더보기</button>
-			</section> -->
+				<!-- <ul class="list-poster"></ul> -->
+				<button type="button" class="btn-more">더보기</button>
+			</section>
 
 			<!-- 이 작품이 담긴 컬렉션: 컬렉션 데이터가 생기기 전까지 같은 장르·유형의 작품을 묶어서 표시 -->
-			<!-- <section class="section-detail area-collection">
+			<section class="section-detail area-collection">
 				<h3 class="title-section">이 작품이 담긴 컬렉션</h3>
 				<ul class="list-collection"></ul>
-			</section> -->
+			</section>
 		</div>
 
 		<!--

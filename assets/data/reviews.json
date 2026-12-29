@@ -2,25 +2,47 @@
 	"reviews": [
 		{
 			"id": 1,
-			"contentId": 139235,
-			"userName": "리뷰어 1",
+			"contentId": null,
+			"userName": "무비토끼",
 			"userImage": null,
 			"date": "2026-12-20",
 			"score": 4.5,
-			"title": "리뷰 제목 예시 1",
-			"text": "리뷰 내용 예시입니다.",
-			"likeCount": 3
+			"title": null,
+			"text": "기대 없이 봤는데 끝까지 집중해서 봤어요. 여운이 오래 남네요.",
+			"likeCount": 24
 		},
 		{
 			"id": 2,
-			"contentId": 139235,
-			"userName": "리뷰어 2",
+			"contentId": null,
+			"userName": "팝콘한입",
 			"userImage": null,
 			"date": "2026-12-18",
-			"score": 3.0,
+			"score": 4.0,
 			"title": null,
-			"text": "제목 없이 내용만 쓴 리뷰 예시입니다.",
-			"likeCount": 0
+			"text": "분위기가 좋고 지루할 틈이 없었어요. 주말에 편하게 보기 좋아요.",
+			"likeCount": 17
+		},
+		{
+			"id": 3,
+			"contentId": null,
+			"userName": "새벽세시",
+			"userImage": null,
+			"date": "2026-12-15",
+			"score": 3.5,
+			"title": null,
+			"text": "전체적으로 만족스러웠지만 중간에 조금 늘어지는 부분은 아쉬웠어요.",
+			"likeCount": 9
+		},
+		{
+			"id": 4,
+			"contentId": null,
+			"userName": "정주행중",
+			"userImage": null,
+			"date": "2026-12-11",
+			"score": 5.0,
+			"title": null,
+			"text": "주변에 추천하고 다니는 중이에요. 시간이 지나면 한 번 더 볼 것 같아요.",
+			"likeCount": 31
 		}
 	]
 }
