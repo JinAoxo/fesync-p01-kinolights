@@ -60,7 +60,7 @@
 .ranking-list ol {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 20px 12px; /* 위아래 20px, 좌우 12px */
 }
 
 /* 개별 영화 카드 크기 및 기본 스타일 */
