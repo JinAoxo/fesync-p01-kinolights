@@ -38,10 +38,10 @@
 	font-size: var(--font-size-small);
 }
 
-/*큰제목 왼쪽 아이콘  (좀 작은 느낌) */
+/*큰제목 왼쪽 아이콘  (좀 작은 느낌32 -> 48) */
 .icon-title {
-	width: 32px;
-	height: 32px;
+	width: 48px;
+	height: 48px;
 
 	background-color: var(--color-primary);
 
@@ -158,6 +158,10 @@
 
 /*필터 버튼*/
 .btn-filter {
+	display: flex;
+	gap: var(--spacing-4);
+	align-items: center;
+
 	height: 40px;
 	padding: 0 var(--spacing-16);
 
@@ -169,6 +173,15 @@
 	font-size: var(--font-size-small);
 
 	cursor: pointer;
+}
+
+.icon-filter {
+	width: 16px;
+	height: 16px;
+
+	background-color: var(--color-text);
+
+	mask: url("../../assets/images/admin/icons/icon-filter.svg") center / contain no-repeat;
 }
 
 /*박스 4개 묶음*/
@@ -220,6 +233,20 @@
 /*전체 콘텐츠*/
 .icon-stat.total {
 	mask: url("../../assets/images/admin/icons/icon-stack-2.svg") center / contain no-repeat;
+}
+
+.icon-stat.private {
+	mask: url("../../assets/images/admin/icons/icon-clock.svg") center / contain no-repeat;
+}
+
+.icon-stat.draft {
+	mask: url("../../assets/images/admin/icons/icon-alert-triangle.svg") center / contain no-repeat;
+	background-color: var(--color-danger);
+}
+
+.icon-stat.public {
+	mask: url("../../assets/images/user/icons/icon-playstore.svg") center / contain no-repeat;
+	background-color: var(--color-primary);
 }
 
 /*썸네일*/
@@ -328,17 +355,33 @@
 }
 
 /*칸 너비: 다 더하면 100%*/
-.table-contents col:nth-child(1) { width: 4%; }
-.table-contents col:nth-child(2) { width: 6%; }
-.table-contents col:nth-child(3) { width: 10%; }
-.table-contents col:nth-child(4) { width: 24%; }
-.table-contents col:nth-child(5) { width: 10%; }
-.table-contents col:nth-child(6) { width: 12%; }
-.table-contents col:nth-child(7) { width: 11%; }
-.table-contents col:nth-child(8) { width: 11%; }
-.table-contents col:nth-child(9) { width: 12%; }
-
-
+.table-contents col:nth-child(1) {
+	width: 4%;
+}
+.table-contents col:nth-child(2) {
+	width: 6%;
+}
+.table-contents col:nth-child(3) {
+	width: 10%;
+}
+.table-contents col:nth-child(4) {
+	width: 24%;
+}
+.table-contents col:nth-child(5) {
+	width: 10%;
+}
+.table-contents col:nth-child(6) {
+	width: 12%;
+}
+.table-contents col:nth-child(7) {
+	width: 11%;
+}
+.table-contents col:nth-child(8) {
+	width: 11%;
+}
+.table-contents col:nth-child(9) {
+	width: 12%;
+}
 
 /*맨 아랫줄*/
 .group-bottom {
@@ -440,6 +483,16 @@
 
 	width: auto;
 	padding: 0 var(--spacing-8);
+}
+
+.icon-trash {
+	display: block;
+
+	width: 16px;
+	height: 16px;
+
+	background-color: var(--color-danger);
+	mask: url("../../assets/images/admin/icons/icon-trash.svg") center / contain no-repeat;
 }
 
 /*버튼 두 개가 아래로 떨어지지 않게*/

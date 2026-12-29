@@ -40,10 +40,10 @@
 	font-size: var(--font-size-small);
 }
 
-/*큰제목 왼쪽 아이콘  (좀 작은 느낌) */
+/*큰제목 왼쪽 아이콘  (좀 작은 느낌32 -> 48) */
 .icon-title {
-	width: 32px;
-	height: 32px;
+	width: 48px;
+	height: 48px;
 
 	background-color: var(--color-primary);
 
@@ -223,6 +223,10 @@
 
 /*선택 삭제 버튼*/
 .btn-delete {
+	display: flex;
+	gap: var(--spacing-8);
+	align-items: center;
+
 	height: 40px;
 	padding: 0 var(--spacing-16);
 
@@ -312,6 +316,16 @@
 	color: var(--color-danger);
 }
 
+.icon-trash {
+	display: block;
+
+	width: 16px;
+	height: 16px;
+
+	background-color: var(--color-danger);
+	mask: url("../../assets/images/admin/icons/icon-trash.svg") center / contain no-repeat;
+}
+
 .btn-edit .icon-edit {
 	width: 16px;
 	height: 16px;
@@ -363,4 +377,3 @@
 .badge-status:not(.active)::before {
 	opacity: 0.4;
 }
-
