@@ -111,6 +111,8 @@
     display: flex;
     align-items: center;
     gap: 8px;
+    height: 28px; /* 오른쪽 OTT 로고와 같은 높이로 세로 가운데 맞춤 */
+    line-height: 1;
 }
 
 /* 순위 숫자 스타일 */
@@ -335,6 +337,11 @@
     .ranking-list ol li:nth-child(1) .ranking-poster {
         padding-top: 0;
         aspect-ratio: 4 / 3;
+    }
+
+    /* 순위 영역 높이: 모바일 OTT 로고 크기와 동일 */
+    .ranking-info {
+        height: 24px;
     }
 
     /* 순위 숫자 크기 조정 */
