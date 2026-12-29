@@ -30,9 +30,9 @@
 				- 평점 색상: rating-none / low / mid / high 클래스를 JS가 추가 (예정작 & 신작과 같은 기준)
 			-->
 			<section class="area-hero">
-				<div class="img-backdrop"><img alt="" /></div>
+				<div class="img-backdrop"><img src="../../assets/images/common/poster/img-poster-empty.svg" alt="" /></div>
 				<div class="box-summary">
-					<h2 class="title-content"><img class="img-title" alt="" hidden /><span class="text-title"></span></h2>
+					<h2 class="title-content"><img class="img-title" src="../../assets/images/common/poster/img-poster-empty.svg" alt="" hidden /><span class="text-title">작품 제목</span></h2>
 					<ul class="list-meta">
 						<li class="text-age"></li>
 						<li class="text-year"></li>
@@ -82,8 +82,9 @@
 			<!--
 				리뷰 & 평점 (id: 상단 리뷰 건수 링크의 이동 위치)
 				- 이미지 추가 예정: 로튼토마토 아이콘, IMDb 아이콘
-				- 리뷰 작성: 별점 선택, 작성 동작은 추후 추가 예정
-				- 리뷰 목록: assets/data/reviews.json (6건까지 먼저 표시)
+				- 별점: 라디오 버튼, 고른 별까지 li에 is-active 클래스를 JS가 추가
+				- 리뷰 작성 동작은 추후 추가 예정
+				- 리뷰 목록: assets/data/reviews.json (4건 표시, 더보기 버튼은 모양만 있고 기능 없음)
 			-->
 			<section id="section-review" class="section-detail area-review">
 				<h3 class="title-section">리뷰 &amp; 평점</h3>
@@ -104,18 +105,36 @@
 
 				<div class="box-write">
 					<p class="text-question">이 작품 어떠셨나요?</p>
-					<ul class="list-star">
-						<li><button type="button" class="btn-star"><span class="icon icon-star"></span><span class="sr-only">1점</span></button></li>
-						<li><button type="button" class="btn-star"><span class="icon icon-star"></span><span class="sr-only">2점</span></button></li>
-						<li><button type="button" class="btn-star"><span class="icon icon-star"></span><span class="sr-only">3점</span></button></li>
-						<li><button type="button" class="btn-star"><span class="icon icon-star"></span><span class="sr-only">4점</span></button></li>
-						<li><button type="button" class="btn-star"><span class="icon icon-star"></span><span class="sr-only">5점</span></button></li>
-					</ul>
+					<fieldset class="group-star">
+						<legend class="sr-only">별점 선택</legend>
+						<ul class="list-star">
+							<li>
+								<input type="radio" id="score-1" name="score" value="1" class="input-star sr-only" />
+								<label for="score-1" class="label-star"><span class="icon icon-star"></span><span class="sr-only">1점</span></label>
+							</li>
+							<li>
+								<input type="radio" id="score-2" name="score" value="2" class="input-star sr-only" />
+								<label for="score-2" class="label-star"><span class="icon icon-star"></span><span class="sr-only">2점</span></label>
+							</li>
+							<li>
+								<input type="radio" id="score-3" name="score" value="3" class="input-star sr-only" />
+								<label for="score-3" class="label-star"><span class="icon icon-star"></span><span class="sr-only">3점</span></label>
+							</li>
+							<li>
+								<input type="radio" id="score-4" name="score" value="4" class="input-star sr-only" />
+								<label for="score-4" class="label-star"><span class="icon icon-star"></span><span class="sr-only">4점</span></label>
+							</li>
+							<li>
+								<input type="radio" id="score-5" name="score" value="5" class="input-star sr-only" />
+								<label for="score-5" class="label-star"><span class="icon icon-star"></span><span class="sr-only">5점</span></label>
+							</li>
+						</ul>
+					</fieldset>
 					<button type="button" class="btn-write"><span class="icon icon-edit"></span>리뷰 작성하기</button>
 				</div>
 
 				<ul class="list-review"></ul>
-				<button type="button" class="btn-more btn-more-review" hidden>더보기</button>
+				<button type="button" class="btn-more">더보기</button>
 			</section>
 
 			<!--
@@ -156,7 +175,7 @@
 				보러가기: PC에서는 왼쪽에 고정, 모바일에서는 시청 주의 가이드 다음에 표시
 				- 이용 방식 선택: 작품이 없는 이용 방식은 JS가 disabled 처리
 				- 오류제보 화면은 추후 추가 예정
-				- 앱 안내 배너: PC에서만 표시 / 이미지 추가 예정: 키노라이츠 앱 아이콘
+				- 앱 안내 배너: PC에서만 표시 / 연결할 주소가 정해지면 href="#" 변경
 			-->
 			<aside class="section-detail area-watch">
 				<h3 class="title-section">보러가기</h3>
@@ -169,26 +188,23 @@
 				<ul class="list-watch"></ul>
 				<button type="button" class="btn-more btn-report">오류제보</button>
 
-				<div class="banner-app">
-					<p class="text-app">더 똑똑한 추천은 키노라이츠 앱에서</p>
-					<a href="#footer" class="btn-app">앱 다운로드</a>
-				</div>
+				<a href="#" class="banner-app"><img src="../../assets/images/user/img-banner-app.webp" alt="더 똑똑한 추천은 키노라이츠 앱에서, 앱 다운로드" width="688" height="80" /></a>
 			</aside>
 
-			<!-- 미디어: 영상 2개, 스틸컷, 포스터 순서 (나머지 영상은 더보기로 표시) -->
-			<!-- <section class="section-detail area-media">
+			<!-- 미디어: 영상 1개, 스틸컷 순서 (포스터는 주석 처리, 더보기 버튼은 모양만 있고 기능 없음) -->
+			<section class="section-detail area-media">
 				<h3 class="title-section">미디어</h3>
 				<ul class="list-video"></ul>
 				<ul class="list-still"></ul>
-				<ul class="list-poster"></ul>
-				<button type="button" class="btn-more btn-more-media" hidden>더보기</button>
-			</section> -->
+				<!-- <ul class="list-poster"></ul> -->
+				<button type="button" class="btn-more">더보기</button>
+			</section>
 
 			<!-- 이 작품이 담긴 컬렉션: 컬렉션 데이터가 생기기 전까지 같은 장르·유형의 작품을 묶어서 표시 -->
-			<!-- <section class="section-detail area-collection">
+			<section class="section-detail area-collection">
 				<h3 class="title-section">이 작품이 담긴 컬렉션</h3>
 				<ul class="list-collection"></ul>
-			</section> -->
+			</section>
 		</div>
 
 		<!--
@@ -200,8 +216,8 @@
 			<div class="modal-dim" data-modal-close></div>
 			<div class="modal-content" tabindex="-1">
 				<h2 id="modal-info-title" class="title-modal">상세정보</h2>
-				<div class="img-poster"><img alt="" /></div>
-				<h3 class="title-info text-title"></h3>
+				<div class="img-poster"><img src="../../assets/images/common/poster/img-poster-empty.svg" alt="" /></div>
+				<h3 class="title-info text-title">작품 제목</h3>
 				<p class="text-synopsis"></p>
 				<h3 class="title-info">기본정보</h3>
 				<dl class="list-info">
@@ -249,67 +265,68 @@
 		</div>
 
 		<!-- 복제용 틀: 화면과 스크린리더에서 숨김(hidden), JS가 복사해서 JSON 값을 채움 -->
+		<!-- 틀의 기본 글자와 이미지는 웹 표준 검사용이며, JS가 실제 데이터로 바꿔서 화면에 나오지 않음 -->
 		<div class="wrap-template" hidden>
 			<ul>
 				<!-- 틀: 키워드 -->
-				<li class="item-keyword"></li>
+				<li class="item-keyword">키워드</li>
 
 				<!-- 틀: 출연진·제작진 (사진이 없으면 이름 첫 글자 표시) -->
 				<li class="card-person">
-					<span class="img-person"><img alt="" loading="lazy" /></span>
+					<span class="img-person"><img src="../../assets/images/common/poster/img-poster-empty.svg" alt="" loading="lazy" /></span>
 					<div class="group-text">
-						<strong class="text-name ellipsis"></strong>
-						<p class="text-role ellipsis"><span class="text-point"></span><span class="text-character"></span></p>
+						<strong class="text-name ellipsis">이름</strong>
+						<p class="text-role ellipsis"><span class="text-point">역할</span><span class="text-character">배역</span></p>
 					</div>
-					<button type="button" class="btn-heart"><span class="icon icon-heart"></span><span class="sr-only"></span></button>
+					<button type="button" class="btn-heart"><span class="icon icon-heart"></span><span class="sr-only">찜하기</span></button>
 				</li>
 
 				<!-- 틀: 리뷰 (프로필은 사진 없이 이름 첫 글자 표시) -->
 				<li class="card-review">
 					<div class="group-user">
-						<span class="img-person" aria-hidden="true"></span>
+						<span class="img-person" aria-hidden="true">F</span>
 						<div class="group-text">
-							<strong class="text-name ellipsis"></strong>
-							<time class="text-date"></time>
+							<strong class="text-name ellipsis">작성자</strong>
+							<time class="text-date" datetime="2026-12-22">2026.12.22</time>
 						</div>
-						<p class="text-star"><span class="icon icon-star"></span><span class="sr-only">평점</span><span class="text-score"></span></p>
+						<p class="text-star"><span class="icon icon-star"></span><span class="sr-only">평점</span><span class="text-score">-</span></p>
 					</div>
-					<strong class="title-review"></strong>
-					<p class="text-review"></p>
+					<strong class="title-review">리뷰 제목</strong>
+					<p class="text-review">리뷰 내용</p>
 					<div class="group-btn">
-						<button type="button" class="btn-review"><span class="icon icon-heart"></span><span class="sr-only">좋아요</span><span class="text-count"></span></button>
+						<button type="button" class="btn-review"><span class="icon icon-heart"></span><span class="sr-only">좋아요</span><span class="text-count">0</span></button>
 						<button type="button" class="btn-review"><span class="icon icon-share"></span><span class="sr-only">공유하기</span></button>
 					</div>
 				</li>
 
 				<!-- 틀: 보러가기 OTT (바로보기 주소는 데이터가 없어 추후 추가 예정, 공개 전이면 disabled) -->
 				<li class="card-watch">
-					<img class="img-logo" alt="" width="40" height="40" />
+					<img class="img-logo" src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="" width="40" height="40" />
 					<div class="group-text">
-						<strong class="text-name"></strong>
-						<p class="text-date"></p>
+						<strong class="text-name">OTT 이름</strong>
+						<p class="text-date">공개일</p>
 					</div>
 					<button type="button" class="btn-watch">바로보기</button>
 				</li>
 
 				<!-- 틀: 영상 -->
 				<li class="card-video">
-					<a target="_blank" rel="noopener noreferrer">
-						<img alt="" loading="lazy" />
+					<a href="#" target="_blank" rel="noopener noreferrer">
+						<img src="../../assets/images/common/poster/img-poster-empty.svg" alt="" loading="lazy" />
 						<span class="btn-play"><span class="icon icon-play"></span></span>
-						<span class="sr-only"></span>
+						<span class="sr-only">영상 재생 (새 창)</span>
 					</a>
 				</li>
 
 				<!-- 틀: 스틸컷·포스터 -->
-				<li class="card-image"><img alt="" loading="lazy" /></li>
+				<li class="card-image"><img src="../../assets/images/common/poster/img-poster-empty.svg" alt="" loading="lazy" /></li>
 
 				<!-- 틀: 컬렉션 카드 -->
 				<li class="card-collection">
-					<div class="img-cover"><img alt="" loading="lazy" /></div>
+					<div class="img-cover"><img src="../../assets/images/common/poster/img-poster-empty.svg" alt="" loading="lazy" /></div>
 					<div class="group-text">
-						<h4 class="title-collection ellipsis"></h4>
-						<p class="text-owner">키노라이츠 · 작품 <span class="text-count"></span></p>
+						<h4 class="title-collection ellipsis">컬렉션 제목</h4>
+						<p class="text-owner">키노라이츠 · 작품 <span class="text-count">0</span></p>
 					</div>
 					<ul class="list-work"></ul>
 					<a href="collection.html" class="btn-more">자세히 보기</a>
@@ -317,17 +334,17 @@
 
 				<!-- 틀: 컬렉션 안 작품 -->
 				<li class="card-work">
-					<a>
-						<img alt="" loading="lazy" />
+					<a href="detail.html">
+						<img src="../../assets/images/common/poster/img-poster-empty.svg" alt="" loading="lazy" />
 						<span class="group-text">
-							<strong class="text-name ellipsis"></strong>
-							<span class="text-rating"><span class="sr-only">작품 평점</span><span class="text-score"></span></span>
+							<strong class="text-name ellipsis">작품 제목</strong>
+							<span class="text-rating"><span class="sr-only">작품 평점</span><span class="text-score">-</span></span>
 						</span>
 					</a>
 				</li>
 
 				<!-- 틀: 안내 문구 (데이터 없음) -->
-				<li class="text-empty"></li>
+				<li class="text-empty">안내 문구</li>
 			</ul>
 		</div>
 	</main>

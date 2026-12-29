@@ -17,8 +17,7 @@ var POSTER_EMPTY = "img-poster-empty.svg"; // 포스터가 없을 때 보여주�
 var DEFAULT_ID = 76722; // 주소에 작품 번호가 없을 때 보여줄 작품 (탑건: 매버릭)
 var BASE_DATE = "2026-12-22"; // 기준 날짜 (고정): upcoming.js와 같은 값
 
-var REVIEW_LIMIT = 6; // 먼저 보여줄 리뷰 개수
-var VIDEO_LIMIT = 2; // 먼저 보여줄 영상 개수
+var REVIEW_LIMIT = 4; // 보여줄 리뷰 개수
 var COLLECTION_WORK_LIMIT = 3; // 컬렉션 카드에 보여줄 작품 개수
 
 // OTT 플랫폼 이름 (JSON의 platform 값 → 화면 표시 이름)
@@ -177,6 +176,7 @@ function fillAreas(page, content, contents) {
 		fillModal,
 		fillPeople,
 		fillScore,
+		initStar,
 		fillGuide,
 		fillWatch,
 		fillMedia,
@@ -324,15 +324,37 @@ function fillScore(page, content) {
 	find(list, ".score-imdb .text-score").textContent = overseas.imdb ? overseas.imdb.toFixed(1) : "-";
 }
 
-// 리뷰 목록
+// 별점 선택: 라디오 버튼을 고르면 첫 번째부터 고른 별까지 노랑으로 표시
+function initStar(page) {
+	var inputs = Array.from(page.querySelectorAll(".input-star"));
+
+	inputs.forEach(function (input, index) {
+		input.addEventListener("change", function () {
+			markStars(inputs, index);
+		});
+
+		// 새로고침 후 브라우저가 이전 선택을 유지한 경우에도 맞춰서 표시
+		if (input.checked) {
+			markStars(inputs, index);
+		}
+	});
+}
+
+// 고른 순서(index)까지의 li에만 is-active 클래스 추가
+function markStars(inputs, index) {
+	inputs.forEach(function (input, i) {
+		input.parentElement.classList.toggle("is-active", i <= index);
+	});
+}
+
+// 리뷰 목록: contentId가 null인 리뷰는 모든 작품에 공통으로 표시
 function loadReviews(page, content) {
 	var list = find(page, ".list-review");
-	var button = find(page, ".btn-more-review");
 
 	fetchJson(REVIEWS_DATA_URL)
 		.then(function (data) {
 			var reviews = data.reviews.filter(function (review) {
-				return review.contentId === content.id;
+				return review.contentId === null || review.contentId === content.id;
 			});
 
 			if (reviews.length === 0) {
@@ -340,11 +362,9 @@ function loadReviews(page, content) {
 				return;
 			}
 
-			reviews.forEach(function (review) {
+			reviews.slice(0, REVIEW_LIMIT).forEach(function (review) {
 				addItem(list, createReview(review));
 			});
-
-			limitList(list, REVIEW_LIMIT, button);
 		})
 		.catch(function (error) {
 			console.error("Review Error:", error);
@@ -366,26 +386,6 @@ function createReview(review) {
 	find(node, ".text-count").textContent = review.likeCount;
 
 	return node;
-}
-
-// 앞에서 limit개만 보여주고, 더보기 버튼을 누르면 나머지를 표시
-function limitList(list, limit, button) {
-	var hiddenItems = Array.from(list.children).slice(limit);
-
-	hiddenItems.forEach(function (item) {
-		item.hidden = true;
-	});
-
-	button.hidden = hiddenItems.length === 0;
-	button.addEventListener("click", function () {
-		hiddenItems.forEach(function (item) {
-			item.hidden = false;
-		});
-		button.hidden = true;
-
-		// 버튼이 사라지므로 새로 나온 첫 항목으로 포커스 이동
-		find(hiddenItems[0], "a, button").focus();
-	});
 }
 
 // 시청 주의 가이드
@@ -512,20 +512,21 @@ function createWatch(offer) {
 	return node;
 }
 
-// 미디어: 영상, 스틸컷, 포스터
+// 미디어: 영상(첫 번째 1개), 스틸컷, 포스터
 function fillMedia(page, content) {
 	var area = find(page, ".area-media");
 	var media = content.media;
 	var videoList = find(area, ".list-video");
 	var stillList = find(area, ".list-still");
 	var posterList = find(area, ".list-poster");
+	var lists = [videoList, stillList, posterList];
 
-	media.videos.forEach(function (video, index) {
+	media.videos.slice(0, 1).forEach(function (video) {
 		var node = cloneTemplate(".card-video");
 
 		find(node, "a").href = video.url;
 		find(node, "img").src = getImageUrl("video", video.thumbnail);
-		find(node, ".sr-only").textContent = (video.title || "영상 " + (index + 1)) + " 재생 (새 창)";
+		find(node, ".sr-only").textContent = (video.title || content.title + " 영상") + " 재생 (새 창)";
 		addItem(videoList, node);
 	});
 
@@ -537,12 +538,14 @@ function fillMedia(page, content) {
 		addItem(posterList, createImage("poster", image, content.title + " 포스터 " + (index + 1)));
 	});
 
-	limitList(videoList, VIDEO_LIMIT, find(area, ".btn-more-media"));
-
-	[videoList, stillList, posterList].forEach(function (list) {
+	lists.forEach(function (list) {
 		list.hidden = list.children.length === 0;
 	});
-	area.hidden = videoList.hidden && stillList.hidden && posterList.hidden;
+
+	// 보여줄 목록이 하나도 없으면 영역 숨김 (주석 처리한 목록은 제외)
+	area.hidden = lists.every(function (list) {
+		return list.hidden || list.classList.contains("is-missing");
+	});
 }
 
 function createImage(folder, image, alt) {

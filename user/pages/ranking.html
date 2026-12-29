@@ -96,32 +96,33 @@
 		</div>
 
 		<!-- 복제용 틀: 화면과 스크린리더에서 숨김(hidden), JS가 복사해서 JSON 값을 채움 -->
+		<!-- 틀의 기본 글자와 이미지는 웹 표준 검사용이며, JS가 실제 데이터로 바꿔서 화면에 나오지 않음 -->
 		<div class="wrap-template" hidden>
 			<!-- 틀: 영화 카드 -->
 			<ol>
 				<li class="ranking-item">
 					<a href="detail.html">
 						<div class="ranking-poster">
-							<img class="ranking-image" alt="" loading="lazy">
+							<img class="ranking-image" src="../../assets/images/common/poster/img-poster-empty.svg" alt="" loading="lazy">
 
 							<div class="ranking-info">
-								<span class="ranking-number"></span>
+								<span class="ranking-number">1</span>
 								<!-- 순위 변동: 상승 up, 하락 down 클래스를 JS가 추가 -->
-								<span class="ranking-change"></span>
+								<span class="ranking-change">-</span>
 							</div>
 
 							<!-- OTT 플랫폼 아이콘 (OTT 정보가 없는 작품은 JS가 삭제) -->
-							<img class="ranking-platform" alt="">
+							<img class="ranking-platform" src="../../assets/images/common/platform/icon-platform-netflix.svg" alt="">
 						</div>
 
 						<!-- 제목(왼쪽) + 평점(오른쪽): 제목이 길면 평점 앞에서 말줄임 -->
 						<!-- 평점 색상: rating-none(데이터 없음), rating-low(33.3% 미만), rating-mid(33.3% 이상), rating-high(66.6% 이상) 클래스를 JS가 추가 -->
 						<div class="ranking-text">
-							<strong class="ranking-title ellipsis"></strong>
+							<strong class="ranking-title ellipsis">작품 제목</strong>
 							<div class="ranking-rating">
 								<span class="ranking-dot"></span>
 								<span class="sr-only">평점</span>
-								<span class="text-score"></span>
+								<span class="text-score">-</span>
 							</div>
 						</div>
 					</a>

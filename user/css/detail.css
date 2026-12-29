@@ -98,7 +98,7 @@
 	display: block;
 	width: 100%;
 	height: 40px;
-	margin-top: var(--spacing-12);
+	margin-top: var(--spacing-24);
 
 	border: 1px solid var(--color-border);
 	border-radius: var(--radius-button);
@@ -109,6 +109,12 @@
 	text-align: center;
 
 	transition: background-color var(--transition-fast);
+}
+
+/* 더보기가 아닌 버튼(가이드 보기, 오류제보)은 간격 12px 유지 */
+.page-detail .btn-spoiler,
+.page-detail .btn-report {
+	margin-top: var(--spacing-12);
 }
 
 .page-detail .btn-more:hover,
@@ -533,26 +539,48 @@
 	font-weight: var(--font-weight-semibold);
 }
 
+/* 별점: 라디오 버튼은 화면에서 숨기고(.sr-only) label을 별 모양으로 표시 */
 .list-star {
 	display: flex;
 }
 
-.btn-star {
+.list-star li {
+	position: relative; /* 숨긴 라디오 버튼의 위치 기준 */
+}
+
+.label-star {
 	display: block;
 	padding: 0 var(--spacing-4);
 
 	font-size: 0;
 	color: var(--color-border);
+
+	cursor: pointer;
 }
 
-.btn-star:hover,
-.btn-star:focus-visible {
+.label-star .icon {
+	width: 36px;
+	height: 36px;
+}
+
+/* 선택: 첫 번째부터 고른 별까지 노랑 (is-active 클래스는 JS가 추가) */
+.list-star .is-active .label-star {
 	color: var(--color-star);
 }
 
-.btn-star .icon {
-	width: 36px;
-	height: 36px;
+/* hover: 선택과 상관없이 첫 번째부터 마우스를 올린 별까지 노랑, 뒤쪽 별은 회색 */
+.list-star:hover .label-star {
+	color: var(--color-star);
+}
+
+.list-star li:hover ~ li .label-star {
+	color: var(--color-border);
+}
+
+/* 키보드 포커스 표시 */
+.input-star:focus-visible + .label-star {
+	outline: 2px solid var(--color-primary);
+	border-radius: 4px;
 }
 
 .btn-write,
@@ -582,7 +610,7 @@
 	display: grid;
 	grid-template-columns: repeat(2, minmax(0, 1fr));
 	gap: var(--spacing-24) var(--spacing-40);
-	margin-top: var(--spacing-16);
+	margin-top: var(--spacing-24);
 }
 
 .list-review .text-empty {
@@ -901,24 +929,21 @@
 	color: var(--color-text-sub);
 }
 
+/* 앱 안내 배너: 이미지 원본 높이(80px)에 맞추고, 넘치는 좌우 여백은 가운데 기준으로 잘라 표시 */
 .banner-app {
+	display: block;
+	height: 80px;
 	margin-top: var(--spacing-40);
-	padding: var(--spacing-16);
+	overflow: hidden;
 
-	background-color: var(--color-surface);
 	border-radius: var(--radius-card);
-
-	text-align: center;
 }
 
-.banner-app .text-app {
-	font-size: var(--font-size-small);
-	font-weight: var(--font-weight-semibold);
-}
-
-.banner-app .btn-app {
-	font-size: var(--font-size-caption);
-	color: var(--color-primary);
+.banner-app img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
 }
 
 /* ===== 미디어 ===== */
@@ -932,7 +957,7 @@
 }
 
 .area-media .list-video {
-	grid-template-columns: repeat(2, minmax(0, 1fr));
+	grid-template-columns: minmax(0, 1fr); /* 영상 1개: 너비 100% */
 }
 
 .area-media .list-still {
@@ -1237,10 +1262,6 @@
 		padding-top: var(--spacing-24);
 
 		border-top: 1px solid var(--color-border);
-	}
-
-	.area-media .list-video {
-		grid-template-columns: minmax(0, 1fr);
 	}
 
 	.area-media .list-still,

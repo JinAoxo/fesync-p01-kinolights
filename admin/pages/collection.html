@@ -18,7 +18,185 @@
 
 		<!-- Main -->
 		<main id="main">
-			<h2>컬렉션 관리</h2>
+			<nav aria-label="현재 위치">
+				<ol class="list-breadcrumb">
+					<li><a href="../index.html">홈</a></li>
+					<li>콘텐츠 관리</li>
+					<li>컬렉션 관리</li>
+				</ol>
+			</nav>
+
+			<div class="section group-title">
+				<div class="title-page">
+					<span class="icon-title"></span>
+					<div>
+						<h2>컬렉션 관리</h2>
+						<p>영화 및 OTT 콘텐츠를 주제별 컬렉션으로 관리할 수 있습니다.</p>
+					</div>
+				</div>
+				<div class="group-action">
+					<button type="button" class="btn btn-primary">
+						<span class="icon-plus"></span>
+						컬렉션 등록
+					</button>
+				</div>
+			</div>
+			<section class="section box-contents">
+				<div class="group-filter">
+					<div class="group-action">
+						<div class="group-search">
+							<span class="icon-search"></span>
+							<input
+								type="search"
+								class="input-search"
+								placeholder="컬렉션명을 검색하세요."
+								aria-label="컬렉션명을 검색하세요."
+							/>
+						</div>
+						<select aria-label="공개 상태">
+							<option>공개 상태 전체</option>
+							<option>공개</option>
+							<option>비공개</option>
+						</select>
+					</div>
+
+					<div class="group-action">
+						<p>총 8건</p>
+						<select aria-label="페이지당 개수">
+							<option>10개씩</option>
+							<option>20개씩</option>
+							<option>30개씩</option>
+						</select>
+					</div>
+				</div>
+				<table class="table-contents">
+					<caption class="sr-only">
+						컬렉션 목록
+					</caption>
+					<colgroup>
+						<col />
+						<col />
+						<col />
+						<col />
+						<col />
+						<col />
+						<col />
+					</colgroup>
+					<thead>
+						<tr>
+							<th scope="col">
+								<input type="checkbox" aria-label="전체 선택" />
+							</th>
+							<th scope="col">컬렉션 썸네일</th>
+							<th scope="col">컬렉션명</th>
+							<th scope="col">콘텐츠 수</th>
+							<th scope="col">공개 상태</th>
+							<th scope="col">생성일</th>
+							<th scope="col">액션</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>
+								<input type="checkbox" aria-label="컬렉션 선택" />
+							</td>
+							<td>
+								<img src="../../assets/images/common/still/img-still-38343-02.webp" alt="" class="img-thumbnail" />
+							</td>
+							<td>이번 주에 꼭 봐야 할 작품</td>
+							<td>24개</td>
+							<td><span class="badge-status active">공개</span></td>
+							<td>2026-12-15 10:24</td>
+							<td>
+								<button type="button" class="btn-edit"><span class="icon-edit"></span>편집</button>
+								<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span>삭제</button>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<input type="checkbox" aria-label="컬렉션 선택" />
+							</td>
+							<td>
+								<img src="../../assets/images/common/still/img-still-150680-02.webp" alt="" class="img-thumbnail" />
+							</td>
+							<td>OTT 신작 모아보기</td>
+							<td>18개</td>
+							<td><span class="badge-status active">공개</span></td>
+							<td>2026-12-14 16:30</td>
+							<td>
+								<button type="button" class="btn-edit"><span class="icon-edit"></span>편집</button>
+								<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span>삭제</button>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<input type="checkbox" aria-label="컬렉션 선택" />
+							</td>
+							<td>
+								<img src="../../assets/images/common/still/img-still-149643-01.webp" alt="" class="img-thumbnail" />
+							</td>
+							<td>스릴 넘치는 액션 영화</td>
+							<td>32개</td>
+							<td><span class="badge-status active">공개</span></td>
+							<td>2026-12-13 11:08</td>
+							<td>
+								<button type="button" class="btn-edit"><span class="icon-edit"></span>편집</button>
+								<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span>삭제</button>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<input type="checkbox" aria-label="컬렉션 선택" />
+							</td>
+							<td>
+								<img src="../../assets/images/common/still/img-still-10772-04.jpg" alt="" class="img-thumbnail" />
+							</td>
+							<td>로맨스 베스트 컬렉션</td>
+							<td>20개</td>
+							<td><span class="badge-status">비공개</span></td>
+							<td>2026-12-12 14:10</td>
+							<td>
+								<button type="button" class="btn-edit"><span class="icon-edit"></span>편집</button>
+								<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span>삭제</button>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<input type="checkbox" aria-label="컬렉션 선택" />
+							</td>
+							<td>
+								<img src="../../assets/images/common/still/img-still-110917-05.jpg" alt="" class="img-thumbnail" />
+							</td>
+							<td>감동 실화 기반 작품</td>
+							<td>15개</td>
+							<td><span class="badge-status active">공개</span></td>
+							<td>2026-12-10 09:42</td>
+							<td>
+								<button type="button" class="btn-edit"><span class="icon-edit"></span>편집</button>
+								<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span>삭제</button>
+							</td>
+						</tr>
+					</tbody>
+				</table>
+			</section>
+			<div class="group-bottom">
+				<nav class="group-page" aria-label="페이지 이동">
+					<button type="button" class="btn-page arrow" aria-label="첫 페이지">
+						<span class="icon-first"></span>
+					</button>
+					<button type="button" class="btn-page arrow" aria-label="이전 페이지">
+						<span class="icon-left"></span>
+					</button>
+					<button type="button" class="btn-page active" aria-current="page">1</button>
+					<button type="button" class="btn-page">2</button>
+					<button type="button" class="btn-page arrow" aria-label="다음 페이지">
+						<span class="icon-right"></span>
+					</button>
+					<button type="button" class="btn-page arrow" aria-label="마지막 페이지">
+						<span class="icon-last"></span>
+					</button>
+				</nav>
+			</div>
 		</main>
 
 		<script src="../../assets/js/include.js"></script>

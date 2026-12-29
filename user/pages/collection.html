@@ -43,18 +43,19 @@
 		</div>
 
 		<!-- 복제용 틀: 화면과 스크린리더에서 숨김(hidden), JS가 복사해서 JSON 값을 채움 -->
+		<!-- 틀의 기본 글자와 이미지는 웹 표준 검사용이며, JS가 실제 데이터로 바꿔서 화면에 나오지 않음 -->
 		<div class="wrap-template" hidden>
 			<!-- 틀: 컬렉션 카드 -->
 			<ul>
 				<li class="collection-item">
 					<a href="#">
 						<div class="collection-info">
-							<h3 class="collection-title ellipsis"></h3>
-							<p class="collection-meta">키노라이츠 · 작품 <span></span></p>
+							<h3 class="collection-title ellipsis">컬렉션 제목</h3>
+							<p class="collection-meta">키노라이츠 · 작품 <span>0개</span></p>
 						</div>
-						<img class="collection-thumbnail" alt="">
+						<img class="collection-thumbnail" src="../../assets/images/common/poster/img-poster-empty.svg" alt="">
 					</a>
-					<button class="collection-bookmark" type="button"></button>
+					<button class="collection-bookmark" type="button" aria-label="북마크"></button>
 				</li>
 			</ul>
 		</div>
