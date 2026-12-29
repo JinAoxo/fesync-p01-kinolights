@@ -73,7 +73,7 @@
 }
 
 #sidebar .gnb a,
-#sidebar .menu-title {
+#sidebar .menu-ready {
 	display: flex;
 	align-items: center;
 	min-height: 44px;
@@ -129,11 +129,22 @@
 	mask-image: url("../../../images/admin/icons/icon-settings.svg");
 }
 
-/* 2차 메뉴 (콘텐츠 관리 하위): 1차 메뉴 텍스트(아이콘 + 간격 뒤) 위치에 맞춤 */
-#sidebar .sub-menu a {
-	padding-left: calc(var(--layout-padding-x) + var(--icon-size-base) + var(--spacing-8));
+/* 준비 중 메뉴: 링크가 아닌 글자라서 누를 수 없음 */
+#sidebar .menu-ready {
+	color: #767676;
+}
 
-	font-weight: var(--font-weight-regular);
+#sidebar .badge-ready {
+	flex-shrink: 0;
+	padding: 0 6px;
+
+	background-color: var(--color-bg);
+	border: 1px solid var(--color-border);
+	border-radius: 999px;
+
+	font-size: var(--font-size-caption);
+	line-height: 18px;
+	color: #666666;
 }
 
 /* 메뉴 hover, 키보드 포커스: 배경색만 변경 */
@@ -165,6 +176,20 @@
 	/* 로고 + Admin 텍스트가 200px 안에 들어가도록 축소 */
 	#sidebar .logo img {
 		height: 20px;
+	}
+
+	/* 긴 메뉴 이름과 준비 중 배지가 한 줄에 들어가도록 간격 축소 */
+	#sidebar .menu-ready {
+		gap: var(--spacing-4);
+		padding-right: var(--spacing-8);
+	}
+
+	#sidebar .menu-ready .icon-gnb {
+		margin-right: var(--spacing-4);
+	}
+
+	#sidebar .badge-ready {
+		padding: 0 var(--spacing-4);
 	}
 }
 

@@ -79,15 +79,28 @@
 	mask: url("../../assets/images/user/icons/icon-chevron-right.svg") no-repeat center / contain;
 }
 
-/* 페이지 제목 */
+/* 페이지 제목: 다른 관리자 페이지와 같은 크기, 색상, 간격 */
 .page-settings .area-title {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--spacing-12);
 	margin: var(--spacing-16) 0 var(--spacing-24);
+}
+
+.page-settings .icon-title {
+	flex-shrink: 0;
+	width: 40px;
+	height: 40px;
+
+	background-color: var(--color-text);
+
+	mask: url("../../assets/images/admin/icons/icon-settings.svg") no-repeat center / contain;
 }
 
 .page-settings .title-page {
 	font-size: var(--font-size-page-title);
 	font-weight: var(--font-weight-bold);
-	line-height: var(--line-height-title);
+	line-height: 40px; /* 아이콘 높이와 같게 맞춤 */
 }
 
 .page-settings .text-desc {
@@ -457,6 +470,28 @@
 @media (width >= 1200px) {
 	.form-settings .list-card {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+/* Responsive: MD 미만 (제목 영역: 아이콘 28px, 제목 20px, 설명 12px) */
+@media (width < 768px) {
+	.page-settings .area-title {
+		gap: var(--spacing-8);
+		margin: var(--spacing-8) 0 var(--spacing-12);
+	}
+
+	.page-settings .title-page {
+		font-size: 20px;
+		line-height: 28px;
+	}
+
+	.page-settings .area-title .text-desc {
+		font-size: var(--font-size-caption);
+	}
+
+	.page-settings .icon-title {
+		width: 28px;
+		height: 28px;
 	}
 }
 

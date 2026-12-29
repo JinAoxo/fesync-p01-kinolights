@@ -56,7 +56,7 @@
 
     background-color: #ffffff;
     border: 1px solid #e5e7eb;
-    border-radius: 12px;
+    border-radius: var(--radius-card);
 
     font-size: 14px;
 
@@ -191,7 +191,7 @@
 
     background-color: #ffffff;
     border: 1px solid #e5e7eb;
-    border-radius: 12px;
+    border-radius: var(--radius-card);
 
     font-size: 14px;
 
@@ -254,7 +254,7 @@
 }
 
 .group-bottom>.card-panel {
-    min-height: 325px;
+    min-height: 330px;
 }
 
 .group-chart>.card-panel:first-child,
@@ -435,7 +435,6 @@
     padding: 8px 12px;
 
     background-color: #f9f9f9;
-    border-bottom: 1px solid var(--color-border);
 
     font-weight: var(--font-weight-bold);
     color: var(--color-text);
@@ -443,6 +442,8 @@
 
 .table-list td {
     padding: 8px 12px;
+
+    border-bottom: 1px solid var(--color-border);
 
     white-space: nowrap;
     color: var(--color-text);
@@ -525,7 +526,7 @@
 
 .item-activity {
     position: relative;
-    padding: 9px 56px 9px 38px;
+    padding: 9px 56px 10px 38px;
 
     border-bottom: 1px solid #f1f5f9;
 
@@ -678,6 +679,22 @@
     .group-chart,
     .group-bottom {
         gap: 12px;
+    }
+
+    /* 제목 영역: 아이콘 28px, 제목 20px, 설명 12px (아래 간격 12px은 .area-dashboard의 gap) */
+    .icon-page-title {
+        width: 28px;
+        height: 28px;
+        margin-right: 8px;
+    }
+
+    .title-page {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .text-page-desc {
+        font-size: var(--font-size-caption);
     }
 
     .card-summary {

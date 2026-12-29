@@ -20,145 +20,152 @@
 		<main id="main">
 			<nav aria-label="현재 위치">
 				<ol class="list-breadcrumb">
-					<li><a href="../index.html">홈</a></li>
-					<li>관리자 계정</li>
+					<li>
+						<a href="../index.html">
+							<span class="icon-home"></span>
+							<span class="sr-only">대시보드</span>
+						</a>
+					</li>
+					<li aria-current="page">관리자 계정</li>
 				</ol>
 			</nav>
 
-			<div class="section title-page">
-				<span class="icon-title"></span>
-				<div>
-					<h2>관리자 계정</h2>
-					<p>관리자 계정을 조회하고 관리할 수 있습니다.</p>
+			<div class="section group-title">
+				<div class="title-page">
+					<span class="icon-title"></span>
+					<div>
+						<h2>관리자 계정</h2>
+						<p>관리자 계정을 조회하고 관리할 수 있습니다.</p>
+					</div>
+				</div>
+				<div class="group-action">
+					<div class="group-search">
+						<span class="icon-search"></span>
+						<input
+							type="search"
+							class="input-search"
+							placeholder="이름, 이메일로 검색"
+							aria-label="이름, 이메일로 검색"
+						/>
+					</div>
+
+					<select aria-label="권한">
+						<option>전체 권한</option>
+						<option>최고 관리자</option>
+						<option>운영 관리자</option>
+						<option>콘텐츠 관리자</option>
+						<option>일반 관리자</option>
+						<option>조회 관리자</option>
+					</select>
+
+					<select aria-label="상태">
+						<option>전체 상태</option>
+						<option>활성</option>
+						<option>비활성</option>
+					</select>
+
+					<button type="button" class="btn-primary">
+						<span class="icon-plus"></span>
+						관리자 등록
+					</button>
 				</div>
 			</div>
 
-			<section class="section box-account">
-				<div class="group-filter">
-					<p>전체 5명</p>
-
-					<div class="group-action">
-						<div class="group-search">
-							<span class="icon-search"></span>
-							<input
-								type="search"
-								class="input-search"
-								placeholder="이름, 이메일로 검색"
-								aria-label="이름, 이메일로 검색"
-							/>
-						</div>
-
-						<select aria-label="권한">
-							<option>전체 권한</option>
-							<option>최고 관리자</option>
-							<option>운영 관리자</option>
-							<option>콘텐츠 관리자</option>
-							<option>일반 관리자</option>
-							<option>조회 관리자</option>
-						</select>
-
-						<select aria-label="상태">
-							<option>전체 상태</option>
-							<option>활성</option>
-							<option>비활성</option>
-						</select>
-
-						<button type="button" class="btn-primary">
-							<span class="icon-plus"></span>
-							관리자 등록
-						</button>
-					</div>
+			<section class="section box-contents">
+				<div class="group-top">
+					<span class="text-total">전체 <strong>5명</strong></span>
 				</div>
-
-				<table class="table-account">
-					<caption class="sr-only">
-						관리자 계정 목록
-					</caption>
-					<colgroup>
-						<col />
-						<col />
-						<col />
-						<col />
-						<col />
-						<col />
-						<col />
-					</colgroup>
-					<thead>
-						<tr>
-							<th scope="col">
-								<input type="checkbox" aria-label="전체 선택" />
-							</th>
-							<th scope="col">이름</th>
-							<th scope="col">이메일</th>
-							<th scope="col">권한</th>
-							<th scope="col">상태</th>
-							<th scope="col">최근 로그인</th>
-							<th scope="col">관리</th>
-						</tr>
-					</thead>
-					<tbody>
-						<tr>
-							<td><input type="checkbox" aria-label="관리자 계정 선택" /></td>
-							<td><span class="icon-profile"></span>관리자</td>
-							<td>admin@kinolights.com</td>
-							<td><span class="badge-role super">최고 관리자</span></td>
-							<td><span class="badge-status active">활성</span></td>
-							<td>2026-12-15 10:24</td>
-							<td>
-								<button type="button" class="btn-edit" aria-label="수정"><span class="icon-edit"></span></button>
-								<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span></button>
-							</td>
-						</tr>
-						<tr>
-							<td><input type="checkbox" aria-label="관리자 계정 선택" /></td>
-							<td><span class="icon-profile"></span>운영자</td>
-							<td>oper@kinolights.com</td>
-							<td><span class="badge-role">운영 관리자</span></td>
-							<td><span class="badge-status active">활성</span></td>
-							<td>2026-12-14 18:37</td>
-							<td>
-								<button type="button" class="btn-edit" aria-label="수정"><span class="icon-edit"></span></button>
-								<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span></button>
-							</td>
-						</tr>
-						<tr>
-							<td><input type="checkbox" aria-label="관리자 계정 선택" /></td>
-							<td><span class="icon-profile"></span>콘텐츠팀</td>
-							<td>content@kinolights.com</td>
-							<td><span class="badge-role">콘텐츠 관리자</span></td>
-							<td><span class="badge-status active">활성</span></td>
-							<td>2026-12-14 09:12</td>
-							<td>
-								<button type="button" class="btn-edit" aria-label="수정"><span class="icon-edit"></span></button>
-								<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span></button>
-							</td>
-						</tr>
-						<tr>
-							<td><input type="checkbox" aria-label="관리자 계정 선택" /></td>
-							<td><span class="icon-profile"></span>편집자</td>
-							<td>editor@kinolights.com</td>
-							<td><span class="badge-role">일반 관리자</span></td>
-							<td><span class="badge-status inactive">비활성</span></td>
-							<td>2026-12-10 16:08</td>
-							<td>
-								<button type="button" class="btn-edit" aria-label="수정"><span class="icon-edit"></span></button>
-								<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span></button>
-							</td>
-						</tr>
-						<tr>
-							<td><input type="checkbox" aria-label="관리자 계정 선택" /></td>
-							<td><span class="icon-profile"></span>조회 전용</td>
-							<td>viewer@kinolights.com</td>
-							<td><span class="badge-role">조회 관리자</span></td>
-							<td><span class="badge-status active">활성</span></td>
-							<td>2026-12-13 21:45</td>
-							<td>
-								<button type="button" class="btn-edit" aria-label="수정"><span class="icon-edit"></span></button>
-								<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span></button>
-							</td>
-						</tr>
-					</tbody>
-				</table>
+				<div class="wrap-table">
+					<table class="table-contents">
+						<caption class="sr-only">
+							관리자 계정 목록
+						</caption>
+						<colgroup>
+							<col />
+							<col />
+							<col />
+							<col />
+							<col />
+							<col />
+							<col />
+						</colgroup>
+						<thead>
+							<tr>
+								<th scope="col">
+									<input type="checkbox" class="input-check" aria-label="전체 선택" />
+								</th>
+								<th scope="col">이름</th>
+								<th scope="col">이메일</th>
+								<th scope="col">권한</th>
+								<th scope="col">상태</th>
+								<th scope="col">최근 로그인</th>
+								<th scope="col">관리</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td><input type="checkbox" class="input-check" aria-label="관리자 계정 선택" /></td>
+								<td class="ellipsis"><span class="icon-profile"></span>관리자</td>
+								<td class="ellipsis">admin@kinolights.com</td>
+								<td><span class="badge-role super">최고 관리자</span></td>
+								<td><span class="badge-status active">활성</span></td>
+								<td>2026-12-15 10:24</td>
+								<td>
+									<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+									<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span>삭제</button>
+								</td>
+							</tr>
+							<tr>
+								<td><input type="checkbox" class="input-check" aria-label="관리자 계정 선택" /></td>
+								<td class="ellipsis"><span class="icon-profile"></span>운영자</td>
+								<td class="ellipsis">oper@kinolights.com</td>
+								<td><span class="badge-role">운영 관리자</span></td>
+								<td><span class="badge-status active">활성</span></td>
+								<td>2026-12-14 18:37</td>
+								<td>
+									<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+									<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span>삭제</button>
+								</td>
+							</tr>
+							<tr>
+								<td><input type="checkbox" class="input-check" aria-label="관리자 계정 선택" /></td>
+								<td class="ellipsis"><span class="icon-profile"></span>콘텐츠팀</td>
+								<td class="ellipsis">content@kinolights.com</td>
+								<td><span class="badge-role">콘텐츠 관리자</span></td>
+								<td><span class="badge-status active">활성</span></td>
+								<td>2026-12-14 09:12</td>
+								<td>
+									<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+									<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span>삭제</button>
+								</td>
+							</tr>
+							<tr>
+								<td><input type="checkbox" class="input-check" aria-label="관리자 계정 선택" /></td>
+								<td class="ellipsis"><span class="icon-profile"></span>편집자</td>
+								<td class="ellipsis">editor@kinolights.com</td>
+								<td><span class="badge-role">일반 관리자</span></td>
+								<td><span class="badge-status inactive">비활성</span></td>
+								<td>2026-12-10 16:08</td>
+								<td>
+									<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+									<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span>삭제</button>
+								</td>
+							</tr>
+							<tr>
+								<td><input type="checkbox" class="input-check" aria-label="관리자 계정 선택" /></td>
+								<td class="ellipsis"><span class="icon-profile"></span>조회 전용</td>
+								<td class="ellipsis">viewer@kinolights.com</td>
+								<td><span class="badge-role">조회 관리자</span></td>
+								<td><span class="badge-status active">활성</span></td>
+								<td>2026-12-13 21:45</td>
+								<td>
+									<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+									<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span>삭제</button>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
 
 				<div class="group-bottom">
 					<button type="button" class="btn-delete" aria-label="선택 삭제">
@@ -169,7 +176,9 @@
 							<span class="icon-left"></span>
 						</button>
 						<button type="button" class="btn-page active" aria-current="page">1</button>
-						<button type="button" class="btn-page" aria-label="다음 페이지" disabled>
+						<button type="button" class="btn-page">2</button>
+						<button type="button" class="btn-page">3</button>
+						<button type="button" class="btn-page" aria-label="다음 페이지">
 							<span class="icon-right"></span>
 						</button>
 					</nav>
