@@ -1,11 +1,39 @@
-/*
- * 관리자 대시보드 데이터 연동 및 차트 렌더링
- * 경로 기준: admin/index.html
- * 데이터: assets/data/contents.json 의 "contents" 목록
- * Live Server처럼 http로 열어야 fetch가 정상 동작합니다.
- */
-
 var DASHBOARD_DATA_URL = "../assets/data/contents.json";
+var lineChartInstance = null;
+
+// 임시 더미 데이터
+var DUMMY_SUMMARY = {
+    contentsDiff: "전일 대비 +3건",
+    members: 3782,
+    membersDiff: "전일 대비 +42명",
+    collections: 9,
+    collectionsDiff: "전일 대비 +1개",
+    views: 425317,
+    viewsDiff: "전일 대비 +12,450회"
+};
+
+var DUMMY_LINE_DATA = {
+    "7d": {
+        labels: ["12/23", "12/24", "12/25", "12/26", "12/27", "12/28", "12/29"],
+        values: [4, 7, 5, 9, 6, 12, 8]
+    },
+    "30d": {
+        labels: ["1주차", "2주차", "3주차", "4주차"],
+        values: [18, 25, 21, 34]
+    },
+    "all": {
+        labels: ["7월", "8월", "9월", "10월", "11월", "12월"],
+        values: [12, 19, 15, 24, 29, 38]
+    }
+};
+
+var DUMMY_ACTIVITIES = [
+    { icon: "+", cls: "icon-add", type: "콘텐츠 등록", desc: "신규 영화 '인터스텔라' 등록 완료", time: "10분 전" },
+    { icon: "✎", cls: "icon-edit", type: "콘텐츠 수정", desc: "'오펜하이머' OTT 플랫폼 정보 업데이트", time: "1시간 전" },
+    { icon: "★", cls: "icon-col", type: "컬렉션 추가", desc: "'연말에 보기 좋은 영화' 컬렉션 생성", time: "3시간 전" },
+    { icon: "→", cls: "icon-login", type: "관리자 접속", desc: "admin 계정 로그인", time: "5시간 전" },
+    { icon: "×", cls: "icon-del", type: "콘텐츠 숨김", desc: "만료된 예정작 1건 비공개 전환", time: "어제" }
+];
 
 document.addEventListener("DOMContentLoaded", function () {
     loadDashboardData();
@@ -24,8 +52,10 @@ function loadDashboardData() {
             var contents = Array.isArray(data.contents) ? data.contents : [];
 
             renderSummary(contents);
+            renderLineChart("7d");
             renderDonutChart(contents);
             renderRecentContents(contents);
+            renderRecentActivities();
             bindPeriodTabs();
         })
         .catch(function (error) {
@@ -33,12 +63,69 @@ function loadDashboardData() {
         });
 }
 
-// 1. 요약 카드 (contents.json에 있는 전체 콘텐츠 수만 연결, 나머지는 비워둠)
 function renderSummary(contents) {
     setText("total-contents", contents.length.toLocaleString());
+    setText("diff-contents", DUMMY_SUMMARY.contentsDiff);
+
+    setText("total-members", DUMMY_SUMMARY.members.toLocaleString());
+    setText("diff-members", DUMMY_SUMMARY.membersDiff);
+
+    setText("total-collections", DUMMY_SUMMARY.collections.toLocaleString());
+    setText("diff-collections", DUMMY_SUMMARY.collectionsDiff);
+
+    setText("total-views", DUMMY_SUMMARY.views.toLocaleString());
+    setText("diff-views", DUMMY_SUMMARY.viewsDiff);
 }
 
-// 2. 도넛 차트 (공개 vs 비공개/예정)
+// 기간별 선 그래프 (더미 데이터)
+function renderLineChart(period) {
+    var canvas = document.getElementById("content-line-chart");
+
+    if (!canvas || typeof Chart === "undefined") {
+        return;
+    }
+
+    var chartData = DUMMY_LINE_DATA[period] || DUMMY_LINE_DATA["7d"];
+    var ctx = canvas.getContext("2d");
+
+    if (lineChartInstance) {
+        lineChartInstance.destroy();
+    }
+
+    lineChartInstance = new Chart(ctx, {
+        type: "line",
+        data: {
+            labels: chartData.labels,
+            datasets: [
+                {
+                    label: "등록 수",
+                    data: chartData.values,
+                    borderColor: "#10b981",
+                    backgroundColor: "rgba(16, 185, 129, 0.1)",
+                    borderWidth: 2,
+                    fill: true,
+                    tension: 0.35,
+                    pointRadius: 3,
+                    pointBackgroundColor: "#10b981"
+                }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: { display: false }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: { precision: 0 }
+                }
+            }
+        }
+    });
+}
+
 function renderDonutChart(contents) {
     var canvas = document.getElementById("content-donut-chart");
 
@@ -85,7 +172,7 @@ function renderDonutChart(contents) {
     });
 }
 
-// 3. 기간 탭 전환 (7일 / 30일 / 전체)
+
 function bindPeriodTabs() {
     var tabBtns = document.querySelectorAll(".btn-period");
 
@@ -95,11 +182,12 @@ function bindPeriodTabs() {
                 b.classList.remove("active");
             });
             btn.classList.add("active");
+            renderLineChart(btn.dataset.period);
         });
     });
 }
 
-// 4. 최근 등록된 콘텐츠 5건 (cloneNode 사용)
+// 최근 등록된 콘텐츠 5건 
 function renderRecentContents(contents) {
     var tbody = document.getElementById("recent-contents-body");
 
@@ -136,7 +224,30 @@ function renderRecentContents(contents) {
     });
 }
 
-// 공통 유틸
+// 최근 활동 내역 5건 (더미 데이터)
+function renderRecentActivities() {
+    var list = document.getElementById("recent-activity-list");
+
+    if (!list) {
+        return;
+    }
+
+    list.textContent = "";
+
+    DUMMY_ACTIVITIES.forEach(function (item) {
+        var li = cloneTemplate(".item-activity");
+        var iconEl = li.querySelector(".icon-activity");
+
+        iconEl.className = "icon-activity " + item.cls;
+        iconEl.textContent = item.icon;
+        li.querySelector(".text-activity-type").textContent = item.type;
+        li.querySelector(".text-activity-desc").textContent = item.desc;
+        li.querySelector(".text-activity-time").textContent = item.time;
+
+        list.appendChild(li);
+    });
+}
+
 function cloneTemplate(selector) {
     return document.querySelector(".wrap-template " + selector).cloneNode(true);
 }
