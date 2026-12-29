@@ -12,12 +12,14 @@
     font-size: 0;
 }
 
-.icon-title {
+.area-page-title>img {
     display: inline-block;
     vertical-align: middle;
+    width: 36px;
+    height: 36px;
     margin-right: 12px;
 
-    color: #1e293b;
+    object-fit: contain;
 }
 
 .group-page-title {
@@ -56,6 +58,7 @@
     vertical-align: top;
     box-sizing: border-box;
     width: calc(25% - 16px);
+    min-height: 112px;
     margin: 0 8px;
     padding: 20px 22px;
 
@@ -81,10 +84,14 @@
     color: #475569;
 }
 
-.text-summary-label>svg {
+.text-summary-label>img {
     display: inline-block;
     vertical-align: middle;
+    width: 32px;
+    height: 32px;
     margin-right: 4px;
+
+    object-fit: contain;
 }
 
 .text-summary-value {
@@ -115,6 +122,14 @@
     right: 22px;
 
     margin-top: -18px;
+}
+
+.icon-summary-deco>img {
+    display: block;
+    width: 36px;
+    height: 36px;
+
+    object-fit: contain;
 }
 
 /* Panel Common */
@@ -221,6 +236,7 @@
     color: #64748b;
 
     cursor: pointer;
+
     transition: all 0.15s;
 }
 
@@ -262,6 +278,7 @@
     text-align: center;
 
     pointer-events: none;
+
     transform: translate(-50%, -50%);
 }
 
@@ -447,8 +464,8 @@
 
 .item-activity {
     position: relative;
-    padding: 0 56px 0 38px;
     margin-bottom: 14px;
+    padding: 0 56px 0 38px;
 
     font-size: 13px;
     line-height: 28px;
@@ -540,6 +557,7 @@
     border: 0;
 
     white-space: nowrap;
+
     clip-path: inset(50%);
 }
 
