@@ -8,7 +8,12 @@
 	<title>관리자 스타일 가이드 | 키노라이츠</title>
 	<!-- 실제 관리자 화면과 같은 스타일(변수, 배경)을 불러옵니다 -->
 	<link rel="stylesheet" href="assets/css/admin/style.css" />
-	<!-- 스타일 가이드 페이지 전용 레이아웃 -->
+	<!-- 예시에 쓰는 실제 화면의 CSS (순서를 바꾸면 겹치는 클래스 모양이 달라집니다) -->
+	<link rel="stylesheet" href="admin/css/dashboard.css" />
+	<link rel="stylesheet" href="admin/css/contents-form.css" />
+	<link rel="stylesheet" href="admin/css/contents.css" />
+	<link rel="stylesheet" href="admin/css/settings.css" />
+	<!-- 스타일 가이드 페이지 전용 레이아웃 (위 CSS보다 뒤에 불러와야 합니다) -->
 	<link rel="stylesheet" href="assets/css/style-guide.css" />
 </head>
 
@@ -42,9 +47,11 @@
 			</ul>
 			<p class="sg-nav-group">Components</p>
 			<ul class="sg-nav">
+					<li><a href="#breadcrumb">Breadcrumb</a></li>
+					<li><a href="#page-title">Page Title</a></li>
 					<li><a href="#button">Button</a></li>
 					<li><a href="#input">Input / Textarea</a></li>
-					<li><a href="#select">Select / Checkbox / Radio</a></li>
+					<li><a href="#select">Select / Check / Switch</a></li>
 					<li><a href="#form">Form Layout</a></li>
 					<li><a href="#table">Table</a></li>
 					<li><a href="#card">Card / Stat</a></li>
@@ -61,7 +68,7 @@
 	<main class="sg-main">
 		<div class="sg-inner">
 			<h1 class="sg-page-title">관리자 스타일 가이드 <span class="sg-status sg-status-todo">초안</span></h1>
-			<p class="sg-desc">팀이 관리자 페이지를 작업할 때 참고하는 기준 페이지입니다. 이 페이지의 배경과 색은 <code><built-in function vars></code>를 그대로 불러와 실제 화면과 같게 보입니다.</p>
+			<p class="sg-desc">팀이 관리자 페이지를 작업할 때 참고하는 기준 페이지입니다. 이 페이지의 배경과 색은 <code>assets/css/admin/variables.css</code>를 그대로 불러와 실제 화면과 같게 보입니다.</p>
 
 			<!-- 관련 문서 -->
 			<nav class="sg-docs" aria-label="관련 문서">
@@ -86,13 +93,15 @@
 					<li>공통 UI는 <code>assets/css/admin/components.css</code>에 작성하고, 완성되면 이 페이지의 해당 섹션에 예시를 추가합니다.</li>
 					<li>클래스명은 <code>docs/CONVENTION.md</code>의 접두어 규칙(<code>btn-</code>, <code>card-</code>, <code>input-</code> 등)을 따릅니다.</li>
 					<li>아이콘·이미지가 아직 없는 곳에는 <code>&lt;!-- 이미지 추가 예정 --&gt;</code> 주석을 남깁니다.</li>
-					<li><span class="sg-status sg-status-todo">작업 예정</span> 표시는 아직 정의되지 않은 항목입니다. 담당자가 작업 후 표시를 <span class="sg-status sg-status-done">완료</span>로 바꿉니다.</li>
+					<li>컴포넌트 예시는 실제 화면의 CSS를 불러와 보여줍니다. 실제 CSS가 바뀌면 예시 모양도 함께 바뀌니, 설명에 적힌 수치만 같이 고칩니다.</li>
+					<li>아이콘은 SVG를 <code>mask</code>로 표시하므로 파일을 더블클릭하지 말고 Live Server로 엽니다.</li>
+					<li>표시 구분: <span class="sg-status sg-status-done">완료</span> 실제 화면에 같은 값으로 적용됨 / <span class="sg-status sg-status-todo">🟡 미확정</span> 화면마다 값이 다르거나 변수로 정하지 않음 / <span class="sg-status sg-status-todo">작업 예정</span> 아직 만들지 않음</li>
 				</ul>
 			</section>
 
 			<!-- Color -->
 			<section id="color" class="sg-section">
-				<h2 class="sg-title">Color <span class="sg-status sg-status-todo">🟡 미확정</span></h2>
+				<h2 class="sg-title">Color <span class="sg-status sg-status-done">완료</span></h2>
 				<p class="sg-desc">색 칩은 변수 값을 그대로 보여줍니다. 값을 바꾸면 <code>variables.css</code>와 이 표의 HEX 텍스트를 함께 수정합니다.</p>
 				<ul class="sg-swatches">
 						<li class="sg-swatch">
@@ -111,7 +120,7 @@
 							<span class="sg-swatch-chip sg-color-bg"></span>
 							<strong><code>--color-bg</code></strong>
 							<span>#f5f5f5</span>
-							<span class="sg-desc">페이지 배경</span>
+							<span class="sg-desc">페이지 배경, 메뉴 hover·활성 배경</span>
 						</li>
 						<li class="sg-swatch">
 							<span class="sg-swatch-chip sg-color-surface"></span>
@@ -132,12 +141,58 @@
 							<span class="sg-desc">테두리, 구분선</span>
 						</li>
 				</ul>
+				<h3 class="sg-sub">변수 없이 값을 직접 쓰는 색 <span class="sg-status sg-status-todo">🟡 미확정</span></h3>
+				<p class="sg-desc">실제 화면에 쓰이지만 <code>variables.css</code>에 없는 색입니다. 여러 화면에서 쓰는 #666666부터 변수로 추가할지 팀에서 정합니다.</p>
+				<ul class="sg-swatches">
+					<li class="sg-swatch">
+						<span class="sg-swatch-chip sg-raw-sub"></span>
+						<strong>변수 없음</strong>
+						<span>#666666</span>
+						<span class="sg-desc">보조 텍스트 (페이지 설명, 총 건수, 시간)</span>
+					</li>
+					<li class="sg-swatch">
+						<span class="sg-swatch-chip sg-raw-thead"></span>
+						<strong>변수 없음</strong>
+						<span>#f9f9f9</span>
+						<span class="sg-desc">표 머리글 배경</span>
+					</li>
+					<li class="sg-swatch">
+						<span class="sg-swatch-chip sg-raw-tint"></span>
+						<strong>변수 없음</strong>
+						<span>primary 10%</span>
+						<span class="sg-desc">활성 카드·배지·페이지 번호 배경 <code>color-mix()</code>. 비슷한 #e6f7f1도 함께 쓰는 중</span>
+					</li>
+					<li class="sg-swatch">
+						<span class="sg-swatch-chip sg-raw-danger"></span>
+						<strong>변수 없음</strong>
+						<span>#fff5f5</span>
+						<span class="sg-desc">표 안 삭제 버튼 배경</span>
+					</li>
+					<li class="sg-swatch">
+						<span class="sg-swatch-chip sg-raw-check"></span>
+						<strong>변수 없음</strong>
+						<span>#868e96</span>
+						<span class="sg-desc">체크박스 테두리, 꺼진 스위치</span>
+					</li>
+					<li class="sg-swatch">
+						<span class="sg-swatch-chip sg-raw-purple"></span>
+						<strong>변수 없음</strong>
+						<span>#5f3dc4</span>
+						<span class="sg-desc">시리즈·드라마 배지</span>
+					</li>
+					<li class="sg-swatch">
+						<span class="sg-swatch-chip sg-raw-line"></span>
+						<strong>변수 없음</strong>
+						<span>#e5e7eb</span>
+						<span class="sg-desc">대시보드 카드 테두리. 다른 카드는 <code>--color-border</code>라서 통일 필요</span>
+					</li>
+				</ul>
 			</section>
 
 			<!-- Typography -->
 			<section id="typography" class="sg-section">
-				<h2 class="sg-title">Typography <span class="sg-status sg-status-todo">🟡 미확정</span></h2>
-				<p class="sg-desc">기본 폰트: <code>--font-family-base</code> (Pretendard) · 굵기 <code>--font-weight-regular</code> 400 / <code>--font-weight-semibold</code> 600 / <code>--font-weight-bold</code> 700 · 행간 <code>--line-height-title</code> 1.4 / <code>--line-height-base</code> 1.5</p>
+				<h2 class="sg-title">Typography <span class="sg-status sg-status-done">완료</span></h2>
+				<p class="sg-desc">기본 폰트: <code>--font-family-base</code> (Pretendard) · 굵기 <code>--font-weight-regular</code> 400 / <code>--font-weight-semibold</code> 600 / <code>--font-weight-bold</code> 700 · 행간 <code>--line-height-title</code> 1.4 / <code>--line-height-base</code> 1.5 / <code>--line-height-caption</code> 1.4</p>
 				<table class="sg-table">
 					<thead>
 						<tr>
@@ -161,44 +216,46 @@
 							<td>22px</td>
 							<td>700</td>
 							<td class="sg-fs-section-title">키노라이츠 Kinolights 123</td>
-							<td>섹션 제목</td>
+							<td>🟡 현재 미사용</td>
 						</tr>
 						<tr>
 							<td><code>--font-size-sub-title</code></td>
 							<td>18px</td>
-							<td>600</td>
-							<td class="sg-fs-sub-title">키노라이츠 Kinolights 123</td>
-							<td>소제목</td>
+							<td>700</td>
+							<td class="sg-fs-sub-title sg-fw-bold">키노라이츠 Kinolights 123</td>
+							<td>카드·패널 제목 (설정 카드는 600)</td>
 						</tr>
 						<tr>
 							<td><code>--font-size-base</code></td>
 							<td>16px</td>
 							<td>400</td>
 							<td class="sg-fs-base">키노라이츠 Kinolights 123</td>
-							<td>본문, GNB 메뉴</td>
+							<td>본문, 입력 항목 이름</td>
 						</tr>
 						<tr>
 							<td><code>--font-size-small</code></td>
 							<td>14px</td>
 							<td>400</td>
 							<td class="sg-fs-small">키노라이츠 Kinolights 123</td>
-							<td>보조 텍스트, 푸터</td>
+							<td>메뉴, 버튼, 입력칸, 표, 배지, 페이지 설명</td>
 						</tr>
 						<tr>
 							<td><code>--font-size-caption</code></td>
 							<td>12px</td>
 							<td>400</td>
 							<td class="sg-fs-caption">키노라이츠 Kinolights 123</td>
-							<td>캡션, 모바일 푸터</td>
+							<td>준비 중 배지, 시간, 모바일 페이지 설명</td>
 						</tr>
 					</tbody>
 				</table>
+				<h3 class="sg-sub">변수에 없는 글자 크기 <span class="sg-status sg-status-todo">🟡 미확정</span></h3>
+				<p class="sg-desc">26px 굵기 800(통계 숫자), 20px(모바일 페이지 제목), 13px·11px(차트 범례와 이름)</p>
 			</section>
 
 			<!-- Spacing -->
 			<section id="spacing" class="sg-section">
 				<h2 class="sg-title">Spacing</h2>
-				<p class="sg-desc">margin, padding, gap은 아래 값만 사용합니다.</p>
+				<p class="sg-desc">margin, padding, gap은 아래 값만 사용합니다. 32px, 48px은 아직 쓰는 곳이 없고, 통계 카드 여백만 20px 22px로 예외입니다.</p>
 				<ul class="sg-spaces">
 						<li><code>--spacing-4</code><span class="sg-space-bar sg-space-4"></span>4px</li>
 						<li><code>--spacing-8</code><span class="sg-space-bar sg-space-8"></span>8px</li>
@@ -213,13 +270,14 @@
 
 			<!-- Radius -->
 			<section id="radius" class="sg-section">
-				<h2 class="sg-title">Radius <span class="sg-status sg-status-todo">🟡 미확정</span></h2>
-				<p class="sg-desc">DESIGN.md 제안값(버튼·입력 6px)과 variables.css(4px)가 다릅니다. 팀 확정이 필요합니다.</p>
+				<h2 class="sg-title">Radius <span class="sg-status sg-status-done">완료</span></h2>
+				<p class="sg-desc">버튼·입력·배지 4px, 카드 8px입니다. 알약 모양과 원형은 변수 없이 값을 직접 씁니다.</p>
 				<ul class="sg-boxes">
 					<li><span class="sg-box sg-radius-button"></span><code>--radius-button</code> 4px</li>
 					<li><span class="sg-box sg-radius-input"></span><code>--radius-input</code> 4px</li>
 					<li><span class="sg-box sg-radius-card"></span><code>--radius-card</code> 8px</li>
-					<li><span class="sg-box sg-radius-pill"></span>pill 999px (GNB, 헤더 버튼)<br>🟡 변수 추가 검토</li>
+					<li><span class="sg-box sg-radius-pill"></span>999px (상태 배지, 스위치)</li>
+					<li><span class="sg-box sg-radius-circle"></span>50% (배지 점, No Data 아이콘 배경)</li>
 				</ul>
 			</section>
 
@@ -267,12 +325,13 @@
 						</tr>
 						<tr>
 							<td><code>--layout-min-width</code></td>
-							<td>768px</td>
+							<td>768px (모바일 320px)</td>
 							<td>최소 너비</td>
 						</tr>
 					</tbody>
 				</table>
 				<h3 class="sg-sub">반응형 기준 <span class="sg-status sg-status-todo">🟡 미확정</span></h3>
+				<p class="sg-desc">768px과 992px은 공통입니다. 검색·버튼이 제목 아래로 내려가는 기준(992px / 1280px)과 폼·패널이 1열이 되는 기준(1024px / 1200px)은 화면마다 다릅니다.</p>
 				<table class="sg-table">
 					<thead>
 						<tr>
@@ -285,12 +344,17 @@
 						<tr>
 							<td>MD 미만 (모바일)</td>
 							<td><code>width &lt; 768px</code></td>
-							<td>최소 너비 320px, 사이드바는 헤더 메뉴 버튼으로 여는 패널(280px), 헤더에 로고 표시</td>
+							<td>최소 너비 320px, 사이드바는 헤더 메뉴 버튼으로 여는 패널(280px), 헤더에 로고 표시, 카드 간격 12px, 통계 카드 1열</td>
 						</tr>
 						<tr>
 							<td>LG 미만</td>
 							<td><code>width &lt; 992px</code></td>
 							<td>사이드바 200px, 여백 16px, 사이드바 로고 높이 20px</td>
+						</tr>
+						<tr>
+							<td>통계 카드</td>
+							<td><code>width &lt; 1280px</code></td>
+							<td>4열에서 2열로 변경</td>
 						</tr>
 						<tr>
 							<td>LG 이상</td>
@@ -315,17 +379,22 @@
 
 			<!-- Icon -->
 			<section id="icon" class="sg-section">
-				<h2 class="sg-title">Icon <span class="sg-status sg-status-todo">작업 예정</span></h2>
-				<p class="sg-desc">아이콘은 아래 3가지 크기 중에서 사용합니다. 사이드바·헤더 아이콘은 SVG 파일을 <code>mask-image</code>로 씌우고 <code>background-color: currentColor</code>로 채워 글자색을 따라가게 합니다.</p>
-				<p class="sg-desc">파일명 <code>icon-이름.svg</code>, 저장 위치 <code>assets/images/admin/icons/</code></p>
+				<h2 class="sg-title">Icon <span class="sg-status sg-status-todo">🟡 미확정</span></h2>
+				<p class="sg-desc">SVG 파일을 <code>mask-image</code>로 씌우고 <code>background-color: currentColor</code>로 채워 글자색을 따라가게 합니다.</p>
+				<p class="sg-desc">파일명 <code>icon-이름.svg</code>, 저장 위치 <code>assets/images/admin/icons/</code>. check, chevron, plus, search, edit은 <code>assets/images/user/icons/</code> 파일을 함께 씁니다.</p>
 				<ul class="sg-boxes">
-					<li><span class="sg-icon sg-icon-large"><!-- 이미지 추가 예정 --></span><code>--icon-size-large</code> 32px</li>
-					<li><span class="sg-icon sg-icon-base"><!-- 이미지 추가 예정 --></span><code>--icon-size-base</code> 24px</li>
-					<li><span class="sg-icon sg-icon-small"><!-- 이미지 추가 예정 --></span><code>--icon-size-small</code> 16px</li>
+					<li><span class="sg-icon sg-icon-title"></span>40px (페이지 제목)<br />🟡 변수 없음, 모바일 28px</li>
+					<li><span class="sg-icon sg-icon-large"></span><code>--icon-size-large</code> 32px<br />🟡 현재 미사용</li>
+					<li><span class="sg-icon sg-icon-base"></span><code>--icon-size-base</code> 24px (메뉴, 통계 카드)</li>
+					<li><span class="sg-icon sg-icon-small"></span><code>--icon-size-small</code> 16px (버튼, 입력칸)</li>
 				</ul>
-				<p class="sg-desc">용도: large 32px 대시보드 통계 카드, 빈 화면 안내 / base 24px 헤더·버튼 아이콘 / small 16px 텍스트 옆 보조 아이콘</p>
-				<p class="sg-desc">적용한 아이콘: home, movie, stack-2, users, message-cog, layout-collage, user-shield, settings(사이드바), bell, user-circle(헤더)</p>
-				<p class="sg-desc">필요한 아이콘: menu, close, delete</p>
+				<h3 class="sg-sub">적용한 아이콘</h3>
+				<ul class="sg-list">
+					<li>메뉴·헤더: home, movie, stack-2, users, message-cog, layout-collage, user-shield, settings, bell, user-circle</li>
+					<li>버튼·입력: filter, trash, device-floppy, calendar, clock, photo</li>
+					<li>통계·활동: list, alert-triangle, square-plus, pencil, bookmark, world</li>
+				</ul>
+				<p class="sg-desc sg-note">아직 없는 아이콘: menu, close (지금은 CSS로 표시)</p>
 			</section>
 
 			<!-- Transition -->
@@ -340,20 +409,20 @@
 
 			<!-- Header -->
 			<section id="guide-header" class="sg-section">
-				<h2 class="sg-title">Header <span class="sg-status sg-status-todo">작업 예정</span></h2>
+				<h2 class="sg-title">Header <span class="sg-status sg-status-done">완료</span></h2>
 				<p class="sg-desc">원본: <code>admin/_include/header.html</code> / 스타일: <code>assets/css/admin/layout/header.css</code> · 실제 화면: <a href="admin/index.html">관리자 대시보드</a></p>
 				<ul class="sg-list">
 					<li>PC: 알림, 관리자 버튼 (로고는 사이드바에 표시)</li>
 					<li>모바일(768px 미만): [메뉴 버튼][로고 + Admin] ... [알림][관리자], 메뉴 버튼은 <code>&lt;button type="button"&gt;</code>, 사이드바 여닫기 동작은 추후 JS로 추가 예정 (열림 상태 <code>.is-open</code>)</li>
 					<li>알림(<code>icon-bell</code>), 관리자(<code>icon-user-circle</code>): 아이콘만 있는 원형 버튼(PC 36px, 모바일 32px), 버튼 이름은 <code>.sr-only</code> 텍스트</li>
 					<li>이미지 추가 예정: 메뉴 아이콘</li>
-					<li>정의할 항목: 페이지 제목 표시 여부, 버튼 상태</li>
+					<li>🟡 알림·관리자 버튼의 hover 모양은 아직 없습니다.</li>
 				</ul>
 			</section>
 
 			<!-- Sidebar -->
 			<section id="guide-sidebar" class="sg-section">
-				<h2 class="sg-title">Sidebar <span class="sg-status sg-status-todo">작업 예정</span></h2>
+				<h2 class="sg-title">Sidebar <span class="sg-status sg-status-done">완료</span></h2>
 				<p class="sg-desc">원본: <code>admin/_include/sidebar.html</code> / 스타일: <code>assets/css/admin/layout/sidebar.css</code></p>
 				<ul class="sg-list">
 					<li>너비 <code>--layout-sidebar-width</code>, 메뉴 높이 44px</li>
@@ -364,7 +433,6 @@
 					<li>메뉴 아이콘: 24px(<code>.icon-gnb</code>)</li>
 					<li>hover·키보드 포커스: 배경 <code>--color-bg</code></li>
 					<li>현재 페이지(<code>.is-active</code>, <code>include.js</code>가 추가): 배경 <code>--color-bg</code> + 글자 <code>--color-primary</code>, 아이콘도 글자색을 따라감</li>
-					<li>정의할 항목: PC 접힘 상태</li>
 				</ul>
 				<h3 class="sg-sub">메뉴 상태 예시</h3>
 				<div class="sg-preview">
@@ -375,77 +443,355 @@
 				</div>
 			</section>
 
+			<!-- Breadcrumb -->
+			<section id="breadcrumb" class="sg-section">
+				<h2 class="sg-title">Breadcrumb <span class="sg-status sg-status-done">완료</span></h2>
+				<ul class="sg-list">
+					<li>글자 14px, 홈 아이콘 20px(이름은 <code>.sr-only</code> 대시보드), 화살표 16px 좌우 4px, 색 #666666</li>
+					<li><code>&lt;nav&gt;</code> 안에 <code>&lt;ol&gt;</code>로 만들고 현재 페이지에 <code>aria-current="page"</code></li>
+				</ul>
+				<div class="sg-preview page-settings">
+					<ol class="list-breadcrumb">
+						<li><a href="#breadcrumb"><span class="icon-home"></span><span class="sr-only">대시보드</span></a></li>
+						<li><a href="#breadcrumb">상위 메뉴</a></li>
+						<li aria-current="page">현재 페이지</li>
+					</ol>
+				</div>
+			</section>
+
+			<!-- Page Title -->
+			<section id="page-title" class="sg-section">
+				<h2 class="sg-title">Page Title <span class="sg-status sg-status-done">완료</span></h2>
+				<ul class="sg-list">
+					<li>아이콘 40px + 간격 12px + 제목 28px 굵기 700(줄 높이 40px) + 설명 14px #666666</li>
+					<li>영역 여백 위 16px, 아래 24px. 검색과 등록 버튼은 제목 오른쪽에 놓고, 좁아지면 아래로 내립니다.</li>
+					<li>모바일: 아이콘 28px, 제목 20px, 설명 12px, 간격 8px, 여백 위 8px / 아래 12px</li>
+				</ul>
+				<div class="sg-preview">
+					<div class="title-page">
+						<span class="icon-title"></span>
+						<div>
+							<h2>페이지 제목</h2>
+							<p>페이지 설명이 들어가는 자리입니다.</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
 			<!-- Button -->
 			<section id="button" class="sg-section">
-				<h2 class="sg-title">Button <span class="sg-status sg-status-todo">작업 예정</span></h2>
-				<p class="sg-desc">작성 위치: <code>assets/css/admin/components.css</code></p>
-				<h3 class="sg-sub">정의할 항목</h3>
-				<ul class="sg-list"><li>유형: primary, line, danger(삭제), text</li><li>크기: 높이 32 / 40px 중 확정</li><li>상태: 기본, hover, focus, disabled</li><li>radius: <code>--radius-button</code></li></ul>
-				<div class="sg-preview sg-empty">예시 영역 (컴포넌트 완성 후 추가)</div>
+				<h2 class="sg-title">Button</h2>
+				<h3 class="sg-sub">기본 버튼 36px <span class="sg-status sg-status-done">완료</span></h3>
+				<ul class="sg-list">
+					<li>글자 14px 굵기 600, 좌우 여백 16px, 아이콘 16px 간격 8px, radius <code>--radius-button</code></li>
+					<li>등록·저장은 primary, 필터·취소는 테두리 버튼</li>
+				</ul>
+				<div class="sg-preview sg-row">
+					<button type="button" class="btn-primary"><span class="icon-plus"></span>콘텐츠 등록</button>
+					<button type="button" class="btn-filter"><span class="icon-filter"></span>필터</button>
+					<span class="btn-upload sg-reset-margin"><span class="icon-upload"></span>파일 선택</span>
+				</div>
+				<h3 class="sg-sub">표 안 버튼 32px <span class="sg-status sg-status-done">완료</span></h3>
+				<div class="sg-preview sg-row">
+					<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+					<button type="button" class="btn-remove"><span class="icon-trash"></span>삭제</button>
+				</div>
+				<h3 class="sg-sub">삭제 버튼, hover <span class="sg-status sg-status-todo">🟡 미확정</span></h3>
+				<ul class="sg-list">
+					<li>삭제: 글자와 테두리는 <code>--color-danger</code>로 같고, 배경이 #fff5f5인 것과 흰색인 것이 섞여 있습니다.</li>
+					<li>hover, 비활성: 설정 화면에만 hover가 있어 공통 기준이 필요합니다.</li>
+				</ul>
 			</section>
 			<!-- Input / Textarea -->
 			<section id="input" class="sg-section">
-				<h2 class="sg-title">Input / Textarea <span class="sg-status sg-status-todo">작업 예정</span></h2>
-				<p class="sg-desc">작성 위치: <code>assets/css/admin/components.css</code></p>
-				<h3 class="sg-sub">정의할 항목</h3>
-				<ul class="sg-list"><li>높이, 테두리, 내부 여백, placeholder 색</li><li>focus 시 테두리 <code>--color-primary</code></li><li>오류 상태 + 안내 문구 <code>.text-error</code></li></ul>
-				<div class="sg-preview sg-empty">예시 영역 (컴포넌트 완성 후 추가)</div>
+				<h2 class="sg-title">Input / Textarea <span class="sg-status sg-status-todo">🟡 미확정</span></h2>
+				<ul class="sg-list">
+					<li>글자 14px, 배경 <code>--color-surface</code>, 테두리 <code>--color-border</code>, radius 4px</li>
+					<li>🟡 높이와 여백: 검색·설정은 36px에 좌우 12px, 등록 폼은 40px에 좌우 16px</li>
+					<li>🟡 focus: 설정 화면만 <code>--color-primary</code> 테두리를 씁니다. 오류 상태는 아직 없습니다.</li>
+				</ul>
+				<h3 class="sg-sub">검색창 36px</h3>
+				<div class="sg-preview">
+					<div class="group-search">
+						<span class="icon-search"></span>
+						<input type="search" class="input-search" placeholder="제목, 장르로 검색" aria-label="제목, 장르로 검색" />
+					</div>
+				</div>
+				<h3 class="sg-sub">등록 폼 40px</h3>
+				<div class="sg-preview group-input">
+					<div class="box-input">
+						<label for="sg-title">제목 <span class="text-required">*</span></label>
+						<input type="text" id="sg-title" placeholder="콘텐츠 제목을 입력하세요." />
+					</div>
+					<div class="box-input">
+						<label for="sg-date">개봉일 <span class="text-required">*</span></label>
+						<div class="group-icon"><span class="icon-calendar"></span><input type="text" id="sg-date" placeholder="YYYY-MM-DD" /></div>
+					</div>
+					<div class="box-input">
+						<label for="sg-story">줄거리</label>
+						<textarea id="sg-story" maxlength="500" placeholder="콘텐츠의 줄거리를 입력하세요. (최대 500자)"></textarea>
+						<p class="text-count">0 / 500</p>
+					</div>
+				</div>
 			</section>
 			<!-- Select / Checkbox / Radio -->
 			<section id="select" class="sg-section">
-				<h2 class="sg-title">Select / Checkbox / Radio <span class="sg-status sg-status-todo">작업 예정</span></h2>
-				<p class="sg-desc">작성 위치: <code>assets/css/admin/components.css</code></p>
-				<h3 class="sg-sub">정의할 항목</h3>
-				<ul class="sg-list"><li>콘텐츠 등록 폼의 장르, 공개 여부 등</li><li>선택 상태</li></ul>
-				<div class="sg-preview sg-empty">예시 영역 (컴포넌트 완성 후 추가)</div>
+				<h2 class="sg-title">Select / Check / Switch</h2>
+				<h3 class="sg-sub">셀렉트 <span class="sg-status sg-status-done">완료</span></h3>
+				<p class="sg-desc">높이 36px, 기본 화살표 대신 <code>icon-chevron-down.svg</code> 16px을 오른쪽 12px에 표시합니다.</p>
+				<div class="sg-preview">
+					<div class="group-top sg-reset-margin">
+						<select aria-label="페이지당 개수">
+							<option>10개씩 보기</option>
+							<option>20개씩 보기</option>
+						</select>
+					</div>
+				</div>
+				<h3 class="sg-sub">체크박스 <span class="sg-status sg-status-todo">🟡 미확정</span></h3>
+				<p class="sg-desc">표는 직접 꾸민 18px 체크박스, 설정은 브라우저 기본 모양에 <code>accent-color</code>만 넣은 체크박스입니다. 왼쪽이 표, 오른쪽이 설정입니다.</p>
+				<div class="sg-preview sg-row">
+					<input type="checkbox" class="input-check" aria-label="표 체크박스 선택" checked />
+					<input type="checkbox" class="input-check" aria-label="표 체크박스 기본" />
+					<div class="page-settings"><div class="card sg-plain"><label class="label-option"><input type="checkbox" checked /> 이메일</label></div></div>
+				</div>
+				<h3 class="sg-sub">라디오 <span class="sg-status sg-status-done">완료</span></h3>
+				<p class="sg-desc">두 가지 모두 18px, <code>accent-color: var(--color-primary)</code>, 글자와 간격 8px입니다.</p>
+				<p class="sg-desc">기본: 배경 없음, 글자 14px (<code>.label-option</code>)</p>
+				<div class="sg-preview page-settings">
+					<div class="card sg-plain">
+						<div class="group-option">
+							<label class="label-option"><input type="radio" name="sg-radio" checked /> 즉시 등록</label>
+							<label class="label-option"><input type="radio" name="sg-radio" /> 승인 후 등록</label>
+						</div>
+					</div>
+				</div>
+				<p class="sg-desc sg-note">배경 있음: 선택한 쪽에 primary 10% 배경, 높이 36px, 글자 16px (<code>.input-radio</code>)</p>
+				<div class="sg-preview sg-row">
+					<label class="input-radio"><input type="radio" name="sg-status" checked /> 공개</label>
+					<label class="input-radio"><input type="radio" name="sg-status" /> 비공개</label>
+				</div>
+				<h3 class="sg-sub">스위치 <span class="sg-status sg-status-done">완료</span></h3>
+				<p class="sg-desc">44 × 24px, 꺼짐 #868e96, 켜짐 <code>--color-primary</code>. 실제 <code>checkbox</code>에 <code>role="switch"</code>를 씁니다.</p>
+				<div class="sg-preview page-settings">
+					<div class="card sg-plain sg-row">
+						<input type="checkbox" role="switch" class="input-switch" aria-label="켜짐 예시" checked />
+						<input type="checkbox" role="switch" class="input-switch" aria-label="꺼짐 예시" />
+					</div>
+				</div>
 			</section>
 			<!-- Form Layout -->
 			<section id="form" class="sg-section">
-				<h2 class="sg-title">Form Layout <span class="sg-status sg-status-todo">작업 예정</span></h2>
-				<p class="sg-desc">작성 위치: <code>assets/css/admin/components.css</code></p>
-				<h3 class="sg-sub">정의할 항목</h3>
-				<ul class="sg-list"><li>라벨 + 입력 필드 배치 (가로 / 세로)</li><li>필수 항목 표시</li><li>콘텐츠 등록·수정 페이지 기준</li></ul>
-				<div class="sg-preview sg-empty">예시 영역 (컴포넌트 완성 후 추가)</div>
+				<h2 class="sg-title">Form Layout <span class="sg-status sg-status-todo">🟡 미확정</span></h2>
+				<ul class="sg-list">
+					<li>필수 항목은 이름 뒤에 <code>--color-danger</code> * 표시(<code>.text-required</code>)</li>
+					<li>하단 버튼: 취소와 저장은 오른쪽, 삭제는 왼쪽</li>
+					<li>🟡 이름 위치: 등록 폼은 입력칸 위(간격 8px), 설정은 왼쪽 120px 칸. 설정도 576px 미만에서는 위로 올라갑니다.</li>
+				</ul>
+				<h3 class="sg-sub">이름이 왼쪽인 배치</h3>
+				<div class="sg-preview page-settings">
+					<div class="card">
+						<div class="card-head">
+							<span class="box-icon"><span class="icon-setting icon-world"></span></span>
+							<div>
+								<h3 class="title-card">카드 제목</h3>
+								<p class="text-desc">카드 설명이 들어가는 자리입니다.</p>
+							</div>
+						</div>
+						<div class="row-setting">
+							<label for="sg-site" class="label-text">사이트명 <span class="text-required">*</span></label>
+							<input type="text" id="sg-site" class="input-text" value="KinoLights" />
+						</div>
+						<div class="row-setting">
+							<label for="sg-admin" class="label-text">읽기 전용</label>
+							<input type="text" id="sg-admin" class="input-text" value="admin" readonly />
+						</div>
+					</div>
+				</div>
+				<h3 class="sg-sub">하단 버튼</h3>
+				<div class="sg-preview">
+					<div class="group-bottom sg-form-bottom">
+						<button type="button" class="btn-remove"><span class="icon-trash"></span>삭제</button>
+						<div class="group-action">
+							<button type="button" class="btn-cancel">취소</button>
+							<button type="button" class="btn-primary"><span class="icon-device-floppy"></span>저장</button>
+						</div>
+					</div>
+				</div>
 			</section>
 			<!-- Table -->
 			<section id="table" class="sg-section">
-				<h2 class="sg-title">Table <span class="sg-status sg-status-todo">작업 예정</span></h2>
-				<p class="sg-desc">작성 위치: <code>assets/css/admin/components.css</code></p>
-				<h3 class="sg-sub">정의할 항목</h3>
-				<ul class="sg-list"><li>셀 여백, 테두리, 헤더 배경</li><li>행 hover, 체크박스 열, 관리 버튼 열</li><li><code>scope</code> 등 접근성 속성</li></ul>
-				<div class="sg-preview sg-empty">예시 영역 (컴포넌트 완성 후 추가)</div>
+				<h2 class="sg-title">Table <span class="sg-status sg-status-done">완료</span></h2>
+				<ul class="sg-list">
+					<li>글자 14px, 칸 여백 8px 12px, 머리글 배경 #f9f9f9 굵기 700, 줄마다 아래 <code>--color-border</code> 선</li>
+					<li>제목은 한 줄 말줄임(<code>.ellipsis</code>), 칸 너비는 <code>&lt;col&gt;</code>에 지정(<code>table-layout: fixed</code>)</li>
+					<li>표 최소 너비 1000px(대시보드 600px). 좁아지면 <code>.wrap-table</code> 안에서만 가로 스크롤</li>
+					<li>표 위: 왼쪽 총 건수, 오른쪽 개수 선택. 표 아래: 오른쪽 페이지 번호</li>
+					<li>접근성: <code>&lt;caption class="sr-only"&gt;</code>, <code>&lt;th scope="col"&gt;</code>, 체크박스 <code>aria-label</code></li>
+				</ul>
+				<div class="sg-preview">
+					<div class="box-contents">
+					<div class="group-top">
+						<span class="text-total">총 <strong>128건</strong></span>
+					</div>
+					<div class="wrap-table">
+						<table class="table-contents">
+							<caption class="sr-only">표 예시</caption>
+							<colgroup><col /><col /><col /><col /><col /><col /><col /><col /><col /></colgroup>
+							<thead>
+								<tr>
+									<th scope="col"><input type="checkbox" class="input-check" aria-label="전체 선택" /></th>
+									<th scope="col">No.</th>
+									<th scope="col">썸네일</th>
+									<th scope="col">제목</th>
+									<th scope="col">유형</th>
+									<th scope="col">상태</th>
+									<th scope="col">등록일</th>
+									<th scope="col">수정일</th>
+									<th scope="col">관리</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td><input type="checkbox" class="input-check" aria-label="듄: 파트2 선택" checked /></td>
+									<td>128</td>
+									<td><img src="assets/images/common/still/img-still-150680-02.webp" alt="" class="img-thumbnail" /></td>
+									<td class="ellipsis">듄: 파트2</td>
+									<td><span class="badge-type movie">영화</span></td>
+									<td><span class="badge-status active">공개</span></td>
+									<td>2026-01-10</td>
+									<td>2026-01-12</td>
+									<td>
+										<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+										<button type="button" class="btn-remove"><span class="icon-trash"></span>삭제</button>
+									</td>
+								</tr>
+								<tr>
+									<td><input type="checkbox" class="input-check" aria-label="정년이 선택" /></td>
+									<td>127</td>
+									<td><img src="assets/images/common/still/img-still-38343-05.webp" alt="" class="img-thumbnail" /></td>
+									<td class="ellipsis">정년이</td>
+									<td><span class="badge-type series">시리즈</span></td>
+									<td><span class="badge-status inactive">비공개</span></td>
+									<td>2026-01-10</td>
+									<td>2026-01-12</td>
+									<td>
+										<button type="button" class="btn-edit"><span class="icon-edit"></span>수정</button>
+										<button type="button" class="btn-remove"><span class="icon-trash"></span>삭제</button>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+					</div>
+				</div>
 			</section>
 			<!-- Card / Stat -->
 			<section id="card" class="sg-section">
-				<h2 class="sg-title">Card / Stat <span class="sg-status sg-status-todo">작업 예정</span></h2>
-				<p class="sg-desc">작성 위치: <code>assets/css/admin/components.css</code></p>
-				<h3 class="sg-sub">정의할 항목</h3>
-				<ul class="sg-list"><li>대시보드 통계 카드: 제목, 숫자, 증감</li><li>radius <code>--radius-card</code>, 배경 <code>--color-surface</code></li></ul>
-				<div class="sg-preview sg-empty">예시 영역 (컴포넌트 완성 후 추가)</div>
+				<h2 class="sg-title">Card / Stat</h2>
+				<ul class="sg-list">
+					<li>배경 <code>--color-surface</code>, radius <code>--radius-card</code>, 카드 간격 위아래 24px / 좌우 16px(모바일 12px)</li>
+					<li>통계 카드: 여백 20px 22px, 이름 18px 굵기 700, 숫자 26px 굵기 800, 아이콘 24px</li>
+					<li>배치: 4열, 1280px 미만 2열, 768px 미만 1열</li>
+				</ul>
+				<h3 class="sg-sub">통계 카드 <span class="sg-status sg-status-done">완료</span></h3>
+				<div class="sg-preview">
+					<div class="group-stat">
+						<div class="card-stat">
+							<span class="icon-stat total"></span>
+							<strong>전체 콘텐츠</strong>
+							<p>128</p>
+						</div>
+						<div class="card-stat active">
+							<span class="icon-stat public"></span>
+							<strong>공개</strong>
+							<p>112</p>
+						</div>
+						<div class="card-stat">
+							<span class="icon-stat private"></span>
+							<strong>비공개</strong>
+							<p>12</p>
+						</div>
+						<div class="card-stat">
+							<span class="icon-stat draft"></span>
+							<strong>임시저장</strong>
+							<p>4</p>
+						</div>
+					</div>
+				</div>
+				<h3 class="sg-sub">통계 카드 + 전일 대비 <span class="sg-status sg-status-todo">🟡 미확정</span></h3>
+				<p class="sg-desc">증가 표시만 있고 감소, 변동 없음 모양은 아직 없습니다. 테두리도 다른 카드와 달리 #e5e7eb에 옅은 그림자를 씁니다.</p>
+				<div class="sg-preview">
+					<div class="group-summary">
+						<div class="card-summary sg-card-half deco-users">
+							<strong class="text-summary-label"><i class="icon-summary icon-summary-users" aria-hidden="true"></i>전체 회원</strong>
+							<strong class="text-summary-value">12,845</strong>
+							<p class="text-summary-diff"><span class="text-diff-up">+24</span> (전일 대비)</p>
+						</div>
+					</div>
+				</div>
+				<h3 class="sg-sub">패널 <span class="sg-status sg-status-done">완료</span></h3>
+				<p class="sg-desc">여백 20px 22px, 제목 18px 굵기 700, 오른쪽에 전체 보기 링크(12px #666666)나 탭을 놓습니다.</p>
+				<div class="sg-preview">
+					<div class="card-panel">
+						<div class="wrap-panel-header"><h3 class="title-panel">패널 제목</h3><a href="#card" class="btn-more">전체 보기</a></div>
+						<p>내용이 들어가는 자리입니다.</p>
+					</div>
+				</div>
 			</section>
 			<!-- Badge -->
 			<section id="badge" class="sg-section">
-				<h2 class="sg-title">Badge <span class="sg-status sg-status-todo">작업 예정</span></h2>
-				<p class="sg-desc">작성 위치: <code>assets/css/admin/components.css</code></p>
-				<h3 class="sg-sub">정의할 항목</h3>
-				<ul class="sg-list"><li>공개 / 비공개 / 예정 등 상태 표시</li><li>색상, 크기</li></ul>
-				<div class="sg-preview sg-empty">예시 영역 (컴포넌트 완성 후 추가)</div>
+				<h2 class="sg-title">Badge <span class="sg-status sg-status-done">완료</span></h2>
+				<ul class="sg-list">
+					<li>글자 14px, 여백 2px 8px, 배경은 글자색의 10%</li>
+					<li>상태(<code>.badge-status</code>): radius 999px + 앞에 8px 점. 공개·활성 초록, 비공개 회색, 임시저장 빨강</li>
+					<li>유형·장르·권한(<code>.badge-type</code>, <code>.badge-role</code>): radius 4px. 색을 정하지 않으면 회색</li>
+					<li>준비 중(<code>.badge-ready</code>): 사이드바 메뉴용, 12px 회색 테두리</li>
+				</ul>
+				<h3 class="sg-sub">상태</h3>
+				<div class="sg-preview sg-row">
+					<span class="badge-status active">공개</span>
+					<span class="badge-status inactive">비공개</span>
+					<span class="badge-status draft">임시저장</span>
+				</div>
+				<h3 class="sg-sub">유형, 장르</h3>
+				<div class="sg-preview sg-row">
+					<span class="badge-type movie">영화</span>
+					<span class="badge-type series">시리즈</span>
+					<span class="badge-type drama">드라마</span>
+					<span class="badge-type crime">범죄</span>
+					<span class="badge-type documentary">다큐멘터리</span>
+					<span class="badge-type">기본</span>
+				</div>
 			</section>
 			<!-- Tab -->
 			<section id="tab" class="sg-section">
-				<h2 class="sg-title">Tab <span class="sg-status sg-status-todo">작업 예정</span></h2>
-				<p class="sg-desc">작성 위치: <code>assets/css/admin/components.css</code></p>
-				<h3 class="sg-sub">정의할 항목</h3>
-				<ul class="sg-list"><li>기본 / 활성 상태</li></ul>
-				<div class="sg-preview sg-empty">예시 영역 (컴포넌트 완성 후 추가)</div>
+				<h2 class="sg-title">Tab <span class="sg-status sg-status-todo">🟡 미확정</span></h2>
+				<p class="sg-desc">차트 기간 선택에만 쓰는 작은 탭입니다. 활성은 <code>--color-primary</code> 배경에 흰 글자. radius(6px, 5px)와 배경 #f1f5f9가 변수에 없는 값이라, 다른 곳에도 쓰려면 정리가 필요합니다.</p>
+				<div class="sg-preview sg-row">
+					<div class="tab-period">
+						<button type="button" class="btn-period active">7일</button>
+						<button type="button" class="btn-period">30일</button>
+						<button type="button" class="btn-period">전체</button>
+					</div>
+				</div>
 			</section>
 			<!-- Pagination -->
 			<section id="pagination" class="sg-section">
-				<h2 class="sg-title">Pagination <span class="sg-status sg-status-todo">작업 예정</span></h2>
-				<p class="sg-desc">작성 위치: <code>assets/css/admin/components.css</code></p>
-				<h3 class="sg-sub">정의할 항목</h3>
-				<ul class="sg-list"><li>버튼 크기, 간격, 활성 상태</li></ul>
-				<div class="sg-preview sg-empty">예시 영역 (컴포넌트 완성 후 추가)</div>
+				<h2 class="sg-title">Pagination <span class="sg-status sg-status-done">완료</span></h2>
+				<ul class="sg-list">
+					<li>버튼 32 × 32px, 간격 4px, 글자 14px, radius 4px, 화살표 16px</li>
+					<li>현재 페이지: 배경 primary 10% + 글자 <code>--color-primary</code></li>
+					<li>표 아래 16px, 오른쪽 정렬. 이전, 번호, 다음만 두고 처음·끝 버튼은 쓰지 않습니다.</li>
+				</ul>
+				<div class="sg-preview">
+					<div class="group-page sg-reset-margin">
+						<button type="button" class="btn-page" aria-label="이전 페이지"><span class="icon-left"></span></button>
+						<button type="button" class="btn-page active" aria-current="page">1</button>
+						<button type="button" class="btn-page">2</button>
+						<button type="button" class="btn-page">3</button>
+						<button type="button" class="btn-page" aria-label="다음 페이지"><span class="icon-right"></span></button>
+					</div>
+				</div>
 			</section>
 			<!-- Modal -->
 			<section id="modal" class="sg-section">
@@ -458,7 +804,7 @@
 
 			<!-- No Data -->
 			<section id="no-data" class="sg-section">
-				<h2 class="sg-title">No Data</h2>
+				<h2 class="sg-title">No Data <span class="sg-status sg-status-done">완료</span></h2>
 				<p class="sg-desc">작성 위치: <code>assets/css/admin/components.css</code> · 아이콘: <code>assets/images/common/icon-no-data.svg</code> · 사용 페이지: 회원 관리, 리뷰 관리, 혜택·이벤트 관리</p>
 				<ul class="sg-list"><li>구성: 원형 아이콘(88px, 아이콘 40px) + 제목 + 설명</li><li>데이터가 없을 때, 기능 구현 전(서비스 준비 중) 페이지에 같은 구조로 사용합니다.</li></ul>
 				<div class="sg-preview">

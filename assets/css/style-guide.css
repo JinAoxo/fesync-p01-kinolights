@@ -530,6 +530,252 @@
 	color: var(--color-primary);
 }
 
+/* 변수 없이 값을 직접 쓰는 색: 실제 화면에 쓰인 값 그대로 표시 */
+.sg-raw-white {
+	background-color: #ffffff;
+}
+
+.sg-raw-star {
+	background-color: #fab005;
+}
+
+.sg-raw-orange {
+	background-color: #fd7e14;
+}
+
+.sg-raw-up {
+	background-color: #e53935;
+}
+
+.sg-raw-down {
+	background-color: #405de6;
+}
+
+.sg-raw-gold {
+	background-color: #ffd700;
+}
+
+.sg-raw-sub {
+	background-color: #666666;
+}
+
+.sg-raw-thead {
+	background-color: #f9f9f9;
+}
+
+.sg-raw-tint {
+	background-color: color-mix(in srgb, var(--color-primary) 10%, transparent);
+}
+
+.sg-raw-danger {
+	background-color: #fff5f5;
+}
+
+.sg-raw-check {
+	background-color: #868e96;
+}
+
+.sg-raw-purple {
+	background-color: #5f3dc4;
+}
+
+.sg-raw-line {
+	background-color: #e5e7eb;
+}
+
+/* Foundation 추가 예시 */
+.sg-fw-bold {
+	font-weight: var(--font-weight-bold);
+}
+
+.sg-radius-circle {
+	width: 64px;
+
+	border-radius: 50%;
+}
+
+.sg-height-base {
+	height: var(--form-height);
+
+	border-radius: var(--radius-button);
+}
+
+.sg-height-large {
+	height: var(--form-height-large);
+
+	border-radius: var(--radius-button);
+}
+
+.sg-icon-title {
+	width: 40px;
+	height: 40px;
+}
+
+.sg-icons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--spacing-16) var(--spacing-24);
+
+	font-size: var(--font-size-caption);
+}
+
+.sg-icons li {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--spacing-4);
+}
+
+/* 사용자 헤더 아이콘 버튼 상태 예시 (header.css와 같은 모양) */
+.sg-btn-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+
+	border: 1px solid var(--color-border);
+	border-radius: 50%;
+
+	transition: background-color var(--transition-fast);
+}
+
+.sg-btn-icon:hover,
+.sg-btn-icon.is-active {
+	background-color: var(--color-gray);
+}
+
+.sg-btn-icon.is-active {
+	border-color: transparent;
+
+	color: var(--color-primary);
+}
+
+.sg-icon-search {
+	width: 18px;
+	height: 18px;
+
+	background-color: currentColor;
+
+	mask: url("../images/user/icons/icon-search.svg") no-repeat center / contain;
+}
+
+/* 컴포넌트 예시 배치 */
+.sg-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--spacing-12);
+}
+
+.sg-row .sg-desc {
+	margin-bottom: 0;
+}
+
+.sg-relative {
+	position: relative; /* 숨긴 입력칸(.sr-only)의 위치 기준 */
+}
+
+/*
+ * 실제 화면의 CSS를 가이드 안에서 보여주기 위한 정리
+ * 페이지 배치용 너비·여백을 없애고, 여러 페이지 CSS를 함께 불러와 겹치는 클래스만 되돌립니다.
+ */
+.sg-preview .sg-sample,
+.sg-preview.sg-sample {
+	width: auto;
+	max-width: none;
+	margin-right: 0;
+	margin-bottom: 0;
+	margin-left: 0;
+}
+
+.sg-preview .sg-reset-margin {
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+.sg-preview .sg-reset-line {
+	margin-bottom: 0;
+	padding-bottom: 0;
+
+	border-bottom: 0;
+}
+
+/* 카드 안에서만 적용되는 입력 요소를 카드 모양 없이 표시 */
+.sg-preview .sg-plain {
+	width: auto;
+	padding: 0;
+
+	border: 0;
+	background-color: transparent;
+}
+
+.sg-preview .sg-plain.sg-row {
+	flex-direction: row;
+}
+
+.sg-preview .sg-card-half {
+	width: 100%;
+	max-width: 320px;
+}
+
+/* 사용자: signup.css의 .group-title이 작품 카드 제목 줄에 겹치는 것 정리 */
+.sg-preview .card-movie .group-title {
+	flex-direction: row;
+	margin-bottom: 0;
+}
+
+/* 사용자: 팝업을 화면 고정 대신 예시 상자 안에 표시 */
+.sg-modal {
+	padding: 0;
+	overflow: hidden;
+}
+
+.sg-modal .modal {
+	position: relative;
+	z-index: 0;
+	padding: var(--spacing-40) var(--spacing-16);
+}
+
+/* 관리자: dashboard.css, contents-form.css의 같은 이름 클래스가 겹치는 것 정리 */
+.sg-preview .title-page {
+	margin: 0;
+}
+
+.sg-preview .title-page p {
+	font-weight: var(--font-weight-regular);
+	line-height: var(--line-height-base);
+}
+
+.sg-preview .btn-edit .icon-edit {
+	border-radius: 0;
+}
+
+.sg-preview .btn-edit .icon-edit::before {
+	content: none;
+}
+
+.sg-preview .sg-form-bottom {
+	margin-top: 0;
+	padding-top: 0;
+
+	border-top: 0;
+}
+
+.sg-preview .sg-form-bottom .group-action {
+	gap: var(--spacing-12);
+}
+
+/* 모바일: 실제 화면의 한 줄 채우기, 세로 배치 대신 버튼을 나란히 표시 */
+.sg-preview.sg-row {
+	flex-direction: row;
+}
+
+.sg-preview.sg-row > .btn-primary,
+.sg-preview.sg-row > .btn-filter {
+	flex: none;
+}
+
 /* Responsive: 좁은 화면에서는 사이드바를 위로 */
 @media (width < 768px) {
 	.sg-sidebar {
@@ -543,5 +789,20 @@
 
 	.sg-inner {
 		padding: var(--spacing-24) var(--spacing-16);
+	}
+
+	.sg-preview {
+		padding: var(--spacing-16);
+	}
+
+	/* 표: 좁은 화면에서는 표 안에서만 가로 스크롤 */
+	.sg-table {
+		display: block;
+		overflow-x: auto;
+	}
+
+	.sg-table th,
+	.sg-table td {
+		white-space: nowrap;
 	}
 }
