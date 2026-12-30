@@ -99,8 +99,8 @@ HTML/CSS 기반의 정적 화면 및 페이지 이동을 구현합니다. 실제
 
 ## 10. 배포
 
-- 배포 방식: 추후 확정
-- 배포 URL: 최종 배포 이후 작성 예정임.
+- 배포 방식: Netlify (main 브랜치 자동 배포)
+- 배포 URL: [fesync-p01-kinolights](https://fesync-p01-kinolights.netlify.app/)
 
 ## 11. 프로젝트 회고
 

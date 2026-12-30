@@ -1,0 +1,242 @@
+@charset "utf-8";
+
+/* 첫 화면 (index.html) */
+.page-intro {
+	position: relative;
+	overflow-x: hidden;
+}
+
+/* 배경 포스터: 모바일·태블릿은 화면 위쪽, PC는 오른쪽 */
+.wrap-poster {
+	position: absolute;
+	top: 0;
+	left: 0;
+	display: flex;
+	gap: var(--spacing-12);
+	width: 100%;
+	height: 320px;
+	overflow: hidden;
+}
+
+/* 포스터가 배경색으로 자연스럽게 이어지도록 덮는 그라데이션 */
+.wrap-poster::after {
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(to bottom, rgb(16 16 16 / 30%), var(--color-bg) 85%);
+	content: "";
+}
+
+.col-poster {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: var(--spacing-12);
+}
+
+/* 짝수 줄은 위로 올려 엇갈리게 배치 */
+.col-poster:nth-child(even) {
+	margin-top: -64px;
+}
+
+.col-poster img {
+	width: 100%;
+	aspect-ratio: var(--ratio-poster);
+	object-fit: cover;
+	border-radius: var(--radius-card);
+}
+
+/* 소개 문구 */
+.intro {
+	position: relative;
+	display: flex;
+	flex: 1 0 auto;
+	flex-direction: column;
+	width: 100%;
+	max-width: calc(var(--layout-max-width) + var(--layout-padding-x) * 2);
+	margin: 0 auto;
+	padding: 232px var(--layout-padding-x) var(--spacing-40);
+}
+
+.text-project {
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-semibold);
+}
+
+.title-intro {
+	margin-top: var(--spacing-16);
+	line-height: 1;
+}
+
+.title-intro img {
+	width: 260px;
+}
+
+.text-work {
+	margin-top: var(--spacing-16);
+
+	font-size: var(--font-size-sub-title);
+	font-weight: var(--font-weight-semibold);
+}
+
+.text-name-ko {
+	margin-top: var(--spacing-32);
+
+	font-weight: var(--font-weight-bold);
+}
+
+.text-desc {
+	margin-top: var(--spacing-4);
+
+	color: #b5b5b5;
+}
+
+/* 화면 바로가기 */
+.list-intro {
+	display: grid;
+	gap: var(--spacing-12);
+	margin-top: var(--spacing-32);
+}
+
+.link-intro {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-12);
+	min-height: 56px;
+	padding: var(--spacing-12) var(--spacing-16);
+
+	background-color: var(--color-surface);
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-button);
+
+	font-weight: var(--font-weight-semibold);
+
+	transition: background-color var(--transition-fast);
+}
+
+.link-intro:hover,
+.link-intro:focus-visible {
+	background-color: var(--color-gray);
+}
+
+.link-intro:focus-visible {
+	outline: 2px solid var(--color-text);
+	outline-offset: 2px;
+}
+
+.link-primary {
+	background-color: var(--color-primary);
+	border-color: var(--color-primary);
+
+	color: #ffffff;
+}
+
+.link-primary:hover,
+.link-primary:focus-visible {
+	background-color: #099268;
+}
+
+/* 아이콘: 글자색을 따라가도록 mask로 표시 */
+.icon-intro {
+	flex-shrink: 0;
+	width: var(--icon-size-base);
+	height: var(--icon-size-base);
+
+	background-color: currentColor;
+	mask-position: center;
+	mask-size: contain;
+	mask-repeat: no-repeat;
+}
+
+.icon-movie {
+	mask-image: url("../images/admin/icons/icon-movie.svg");
+}
+
+.icon-user-shield {
+	mask-image: url("../images/admin/icons/icon-user-shield.svg");
+}
+
+.icon-color-swatch {
+	mask-image: url("../images/admin/icons/icon-color-swatch.svg");
+}
+
+/* 팀 정보 */
+.footer-intro {
+	position: relative;
+	width: 100%;
+	max-width: calc(var(--layout-max-width) + var(--layout-padding-x) * 2);
+	margin: 0 auto;
+	padding: 0 var(--layout-padding-x) var(--spacing-32);
+
+	font-size: var(--font-size-small);
+	color: #b5b5b5;
+}
+
+/* MD: Medium */
+@media (min-width: 768px) {
+	.wrap-poster {
+		gap: var(--spacing-16);
+		height: 480px;
+	}
+
+	.col-poster {
+		gap: var(--spacing-16);
+	}
+
+	.col-poster:nth-child(even) {
+		margin-top: -120px;
+	}
+
+	.intro {
+		padding-top: 360px;
+	}
+
+	.title-intro {
+		margin-top: var(--spacing-24);
+	}
+
+	.title-intro img {
+		width: 440px;
+	}
+
+	.text-work {
+		margin-top: var(--spacing-24);
+
+		font-size: var(--font-size-page-title);
+	}
+
+	.text-name-ko {
+		margin-top: var(--spacing-40);
+
+		font-size: var(--font-size-sub-title);
+	}
+
+	.list-intro {
+		grid-template-columns: repeat(2, 1fr);
+		max-width: 520px;
+		margin-top: var(--spacing-40);
+	}
+
+	.link-intro {
+		min-height: 64px;
+	}
+}
+
+/* PC: 1024px 초과 (태블릿 배치는 1024px 이하) */
+@media (width > 1024px) {
+	.wrap-poster {
+		right: 0;
+		left: auto;
+		width: 56%;
+		height: 100%;
+	}
+
+	.wrap-poster::after {
+		background: linear-gradient(to right, var(--color-bg), rgb(16 16 16 / 30%) 60%);
+	}
+
+	.intro {
+		justify-content: center;
+		padding-top: var(--spacing-48);
+		padding-bottom: var(--spacing-48);
+	}
+}

@@ -6,20 +6,84 @@
 	<meta charset="UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 	<title>FE::SYNC 키노라이츠</title>
+	<meta property="og:image" content="https://fesync-p01-kinolights.netlify.app/assets/images/common/img-og-logo.png" />
+	<link rel="icon" type="image/png" href="assets/images/common/favicon.png" />
+	<link rel="stylesheet" href="assets/css/user/style.css" />
+	<!-- 첫 화면 전용 스타일 -->
+	<link rel="stylesheet" href="assets/css/index.css" />
 </head>
 
-<body>
-	<main>
-		<h1>FE::SYNC 키노라이츠</h1>
-		<nav>
-			<ul>
-				<li><a href="user/index.html">사용자 화면</a></li>
-				<li><a href="admin/index.html">관리자 화면</a></li>
-				<li><a href="style-guide-user.html">사용자 스타일 가이드</a></li>
-				<li><a href="style-guide-admin.html">관리자 스타일 가이드</a></li>
+<body class="page-intro">
+	<!-- 배경 장식: 작품 포스터 (내용 전달용이 아니므로 alt를 비워 둠) -->
+	<div class="wrap-poster">
+		<div class="col-poster">
+			<img src="assets/images/common/poster/img-poster-110917.webp" alt="" />
+			<img src="assets/images/common/poster/img-poster-78911.webp" alt="" />
+			<img src="assets/images/common/poster/img-poster-10141.webp" alt="" />
+			<img src="assets/images/common/poster/img-poster-142750.webp" alt="" />
+		</div>
+		<div class="col-poster">
+			<img src="assets/images/common/poster/img-poster-76722.webp" alt="" />
+			<img src="assets/images/common/poster/img-poster-116620.webp" alt="" />
+			<img src="assets/images/common/poster/img-poster-2050.webp" alt="" />
+			<img src="assets/images/common/poster/img-poster-156348.webp" alt="" />
+		</div>
+		<div class="col-poster">
+			<img src="assets/images/common/poster/img-poster-121780.webp" alt="" />
+			<img src="assets/images/common/poster/img-poster-41009.webp" alt="" />
+			<img src="assets/images/common/poster/img-poster-144883.webp" alt="" />
+			<img src="assets/images/common/poster/img-poster-80017.webp" alt="" />
+		</div>
+		<div class="col-poster">
+			<img src="assets/images/common/poster/img-poster-45025.jpg" alt="" />
+			<img src="assets/images/common/poster/img-poster-150680.webp" alt="" />
+			<img src="assets/images/common/poster/img-poster-15890.webp" alt="" />
+			<img src="assets/images/common/poster/img-poster-11455.webp" alt="" />
+		</div>
+	</div>
+
+	<main class="intro">
+		<p class="text-project">FRONTEND · PROJECT 01</p>
+		<h1 class="title-intro">
+			<img src="assets/images/common/logo-white.svg" alt="Kinolights" width="119" height="24" />
+		</h1>
+		<p class="text-work">Clone Coding &amp; UI Redesign</p>
+		<p class="text-name-ko">키노라이츠</p>
+		<p class="text-desc">영화 및 OTT 콘텐츠 추천 사이트</p>
+
+		<nav aria-label="화면 바로가기">
+			<ul class="list-intro">
+				<li>
+					<a href="user/index.html" class="link-intro link-primary">
+						<span class="icon-intro icon-movie" aria-hidden="true"></span>
+						사용자 화면
+					</a>
+				</li>
+				<li>
+					<a href="admin/index.html" class="link-intro">
+						<span class="icon-intro icon-user-shield" aria-hidden="true"></span>
+						관리자 화면
+					</a>
+				</li>
+				<li>
+					<a href="style-guide-user.html" class="link-intro">
+						<span class="icon-intro icon-color-swatch" aria-hidden="true"></span>
+						사용자 스타일 가이드
+					</a>
+				</li>
+				<li>
+					<a href="style-guide-admin.html" class="link-intro">
+						<span class="icon-intro icon-color-swatch" aria-hidden="true"></span>
+						관리자 스타일 가이드
+					</a>
+				</li>
 			</ul>
 		</nav>
 	</main>
+
+	<footer class="footer-intro">
+		<p>FE 18th · FE::SYNC · 조아진, 이채운, 심현준, 최준우, 한지훈</p>
+	</footer>
 </body>
 
 </html>
