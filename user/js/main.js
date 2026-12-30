@@ -73,7 +73,12 @@ document.addEventListener("DOMContentLoaded", function () {
 				showSlide(".slide-ranking", getRankingCards(rankingData.rankings.all, contents), "랭킹을 준비 중입니다.");
 
 				return fetchJson(COLLECTIONS_DATA_URL).then(function (collectionData) {
-					showSlide(".slide-collection", getCollectionCards(collectionData.collections, contents), "컬렉션을 준비 중입니다.", 4);
+					showSlide(
+						".slide-collection",
+						getCollectionCards(collectionData.collections, contents),
+						"컬렉션을 준비 중입니다.",
+						4
+					);
 				});
 			});
 		})
@@ -248,7 +253,9 @@ function createContentCard(content, setting) {
 	setRating(node.querySelector(".card-score"), content.rating);
 
 	// 연도 · 유형 · 장르 (값이 없는 항목은 제외)
-	node.querySelector(".card-meta").textContent = [content.releaseYear, type, content.genre.join(", ")].filter(Boolean).join(" · ");
+	node.querySelector(".card-meta").textContent = [content.releaseYear, type, content.genre.join(", ")]
+		.filter(Boolean)
+		.join(" · ");
 
 	if (setting) {
 		node.classList.add("has-date");
@@ -429,7 +436,9 @@ function setSlideFocus($slide) {
 		$slide.find(".slick-slide").each(function () {
 			var isActive = $(this).hasClass("slick-active");
 
-			$(this).find("a, button").attr("tabindex", isActive ? 0 : -1);
+			$(this)
+				.find("a, button")
+				.attr("tabindex", isActive ? 0 : -1);
 		});
 	});
 }

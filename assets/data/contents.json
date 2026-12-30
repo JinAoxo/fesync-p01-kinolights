@@ -2,30 +2,17 @@
 	"contents": [
 		{
 			"id": 110917,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "어벤져스: 둠스데이",
 			"originalTitle": "Avengers: Doomsday",
 			"englishTitle": "Avengers: Doomsday",
 			"poster": "img-poster-110917.webp",
 			"backdrop": "img-still-110917-01.jpg",
 			"titleLogo": "img-title-logo-110917.png",
-			"genre": [
-				"SF",
-				"액션"
-			],
+			"genre": ["SF", "액션"],
 			"platform": [],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"슈퍼히어로",
-				"인류멸망위기",
-				"악당",
-				"히어로연합",
-				"초능력자"
-			],
+			"country": ["미국"],
+			"keyword": ["슈퍼히어로", "인류멸망위기", "악당", "히어로연합", "초능력자"],
 			"ageRating": "12",
 			"releaseYear": 2026,
 			"releaseDate": "2026-12-16",
@@ -97,9 +84,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-110917.webp"
-				],
+				"posters": ["img-poster-110917.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -134,33 +119,17 @@
 		},
 		{
 			"id": 47169,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "테이킹 라이브즈",
 			"originalTitle": "Taking Lives",
 			"englishTitle": "Taking Lives",
 			"poster": "img-poster-47169.jpg",
 			"backdrop": "img-still-47169-01.jpg",
 			"titleLogo": "img-title-logo-47169.png",
-			"genre": [
-				"스릴러"
-			],
-			"platform": [
-				"netflix",
-				"wavve",
-				"apple-tv",
-				"coupang-play"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"프로파일러",
-				"연쇄살인",
-				"신분도용",
-				"연쇄살인범"
-			],
+			"genre": ["스릴러"],
+			"platform": ["netflix", "wavve", "apple-tv", "coupang-play"],
+			"country": ["미국"],
+			"keyword": ["프로파일러", "연쇄살인", "신분도용", "연쇄살인범"],
 			"ageRating": "19",
 			"releaseYear": 2004,
 			"releaseDate": "2004-04-15",
@@ -226,13 +195,9 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-47169.jpg"
-				],
+				"posters": ["img-poster-47169.jpg"],
 				"videos": [],
-				"images": [
-					"img-still-47169-01.jpg"
-				]
+				"images": ["img-still-47169-01.jpg"]
 			},
 			"offers": [
 				{
@@ -275,37 +240,17 @@
 		},
 		{
 			"id": 10772,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "극적인 하룻밤",
 			"originalTitle": "극적인 하룻밤",
 			"englishTitle": "LOVE GUIDE FOR DUMPEES",
 			"poster": "img-poster-10772.webp",
 			"backdrop": "img-still-10772-01.jpg",
 			"titleLogo": "img-title-logo-10772.png",
-			"genre": [
-				"멜로/로맨스",
-				"코미디"
-			],
-			"platform": [
-				"netflix",
-				"watcha",
-				"coupang-play"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"하룻밤의인연",
-				"원나잇",
-				"실연",
-				"삼각관계",
-				"연극원작",
-				"설레는",
-				"아기자기한",
-				"잔잔한"
-			],
+			"genre": ["멜로/로맨스", "코미디"],
+			"platform": ["netflix", "watcha", "coupang-play"],
+			"country": ["한국"],
+			"keyword": ["하룻밤의인연", "원나잇", "실연", "삼각관계", "연극원작", "설레는", "아기자기한", "잔잔한"],
 			"ageRating": "19",
 			"releaseYear": 2015,
 			"releaseDate": "2015-12-03",
@@ -380,9 +325,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-10772.webp"
-				],
+				"posters": ["img-poster-10772.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -439,30 +382,17 @@
 		},
 		{
 			"id": 140815,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "천천히 강렬하게",
 			"originalTitle": "천천히 강렬하게",
 			"englishTitle": "Tantara",
 			"poster": "img-poster-140815.webp",
 			"backdrop": "img-still-140815-01.webp",
 			"titleLogo": "img-title-logo-140815.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"연예계",
-				"무명연예인",
-				"꿈을향한도전",
-				"동료애"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["netflix"],
+			"country": ["한국"],
+			"keyword": ["연예계", "무명연예인", "꿈을향한도전", "동료애"],
 			"ageRating": "19",
 			"releaseYear": 2026,
 			"releaseDate": "2026-12-11",
@@ -575,42 +505,17 @@
 		},
 		{
 			"id": 116620,
-			"type": [
-				"애니메이션",
-				"영화"
-			],
+			"type": ["애니메이션", "영화"],
 			"title": "더 퍼스트 슬램덩크",
 			"originalTitle": "ザ・ファーストスラムダンク",
 			"englishTitle": "The First Slam Dunk",
 			"poster": "img-poster-116620.webp",
 			"backdrop": "img-still-116620-01.jpg",
 			"titleLogo": "img-title-logo-116620.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"wavve",
-				"watcha",
-				"tving",
-				"coupang-play",
-				"netflix",
-				"laftel",
-				"disney-plus"
-			],
-			"country": [
-				"일본"
-			],
-			"keyword": [
-				"스포츠경기",
-				"농구선수",
-				"성장",
-				"죽은형제",
-				"만화원작",
-				"짜릿한",
-				"감동적인",
-				"숨막히는",
-				"뜨거운"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["wavve", "watcha", "tving", "coupang-play", "netflix", "laftel", "disney-plus"],
+			"country": ["일본"],
+			"keyword": ["스포츠경기", "농구선수", "성장", "죽은형제", "만화원작", "짜릿한", "감동적인", "숨막히는", "뜨거운"],
 			"ageRating": "12",
 			"releaseYear": 2022,
 			"releaseDate": "2023-01-04",
@@ -685,9 +590,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-116620.webp"
-				],
+				"posters": ["img-poster-116620.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -806,30 +709,17 @@
 		},
 		{
 			"id": 149643,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "신뢰",
 			"originalTitle": "Trust",
 			"englishTitle": "Trust",
 			"poster": "img-poster-149643.webp",
 			"backdrop": "img-still-149643-01.webp",
 			"titleLogo": "img-title-logo-149643.png",
-			"genre": [
-				"스릴러"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"생존",
-				"배우",
-				"스캔들",
-				"외딴산장"
-			],
+			"genre": ["스릴러"],
+			"platform": ["netflix"],
+			"country": ["미국"],
+			"keyword": ["생존", "배우", "스캔들", "외딴산장"],
 			"ageRating": "19",
 			"releaseYear": 2025,
 			"releaseDate": "2025-08-22",
@@ -895,13 +785,9 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-149643.webp"
-				],
+				"posters": ["img-poster-149643.webp"],
 				"videos": [],
-				"images": [
-					"img-still-149643-01.webp"
-				]
+				"images": ["img-still-149643-01.webp"]
 			},
 			"offers": [
 				{
@@ -914,36 +800,17 @@
 		},
 		{
 			"id": 45628,
-			"type": [
-				"애니메이션",
-				"영화"
-			],
+			"type": ["애니메이션", "영화"],
 			"title": "신밧드 : 7대양의 전설",
 			"originalTitle": "Sinbad: Legend Of The Seven Seas",
 			"englishTitle": "Sinbad: Legend Of The Seven Seas",
 			"poster": "img-poster-45628.jpg",
 			"backdrop": "img-still-45628-01.jpg",
 			"titleLogo": "img-title-logo-45628.png",
-			"genre": [
-				"어드벤처",
-				"판타지"
-			],
-			"platform": [
-				"coupang-play",
-				"wavve",
-				"apple-tv",
-				"watcha"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"해적",
-				"항해모험",
-				"누명",
-				"우정",
-				"반영웅"
-			],
+			"genre": ["어드벤처", "판타지"],
+			"platform": ["coupang-play", "wavve", "apple-tv", "watcha"],
+			"country": ["미국"],
+			"keyword": ["해적", "항해모험", "누명", "우정", "반영웅"],
 			"ageRating": "all",
 			"releaseYear": 2003,
 			"releaseDate": "2003-07-11",
@@ -1015,9 +882,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-45628.jpg"
-				],
+				"posters": ["img-poster-45628.jpg"],
 				"videos": [
 					{
 						"title": null,
@@ -1025,9 +890,7 @@
 						"thumbnail": "img-video-45628-01.jpg"
 					}
 				],
-				"images": [
-					"img-still-45628-01.jpg"
-				]
+				"images": ["img-still-45628-01.jpg"]
 			},
 			"offers": [
 				{
@@ -1076,36 +939,17 @@
 		},
 		{
 			"id": 35923,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "버티칼 리미트",
 			"originalTitle": "Vertical Limit",
 			"englishTitle": "Vertical Limit",
 			"poster": "img-poster-35923.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202312/15/60473557-03c6-4eed-88a6-1fb75fbf81df.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/aff04b23-b22c-458a-94da-6e2583784007.png",
-			"genre": [
-				"서사/드라마",
-				"스릴러",
-				"액션",
-				"어드벤처"
-			],
-			"platform": [
-				"coupang-play",
-				"wavve",
-				"apple-tv"
-			],
-			"country": [
-				"미국",
-				"독일"
-			],
-			"keyword": [
-				"조난구조",
-				"모험가",
-				"재난",
-				"형제자매"
-			],
+			"genre": ["서사/드라마", "스릴러", "액션", "어드벤처"],
+			"platform": ["coupang-play", "wavve", "apple-tv"],
+			"country": ["미국", "독일"],
+			"keyword": ["조난구조", "모험가", "재난", "형제자매"],
 			"ageRating": "12",
 			"releaseYear": 2000,
 			"releaseDate": "2001-01-13",
@@ -1177,9 +1021,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-35923.webp"
-				],
+				"posters": ["img-poster-35923.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202312/15/60473557-03c6-4eed-88a6-1fb75fbf81df.jpeg",
@@ -1224,33 +1066,17 @@
 		},
 		{
 			"id": 41010,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "태양의 눈물",
 			"originalTitle": "Tears Of The Sun",
 			"englishTitle": "Tears Of The Sun",
 			"poster": "img-poster-41010.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/c4500216-2afd-4e5b-a6e7-5ac267003915.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/749f55e7-3677-4c7d-b251-3c870a367aaa.png",
-			"genre": [
-				"서사/드라마",
-				"스릴러",
-				"액션"
-			],
-			"platform": [
-				"coupang-play",
-				"wavve",
-				"apple-tv"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"구조작전",
-				"특수부대원",
-				"내전"
-			],
+			"genre": ["서사/드라마", "스릴러", "액션"],
+			"platform": ["coupang-play", "wavve", "apple-tv"],
+			"country": ["미국"],
+			"keyword": ["구조작전", "특수부대원", "내전"],
 			"ageRating": "12",
 			"releaseYear": 2003,
 			"releaseDate": "2003-04-04",
@@ -1322,9 +1148,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-41010.jpg"
-				],
+				"posters": ["img-poster-41010.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/c4500216-2afd-4e5b-a6e7-5ac267003915.jpg",
@@ -1369,30 +1193,17 @@
 		},
 		{
 			"id": 149647,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "비셔스",
 			"originalTitle": "Vicious",
 			"englishTitle": "Vicious",
 			"poster": "img-poster-149647.webp",
 			"backdrop": "img-still-149647-01.webp",
 			"titleLogo": "img-title-logo-149647.png",
-			"genre": [
-				"공포(호러)"
-			],
-			"platform": [
-				"coupang-play"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"초자연현상",
-				"저주받은물건",
-				"생존자",
-				"생존"
-			],
+			"genre": ["공포(호러)"],
+			"platform": ["coupang-play"],
+			"country": ["미국"],
+			"keyword": ["초자연현상", "저주받은물건", "생존자", "생존"],
 			"ageRating": "19",
 			"releaseYear": 2025,
 			"releaseDate": "2025-10-10",
@@ -1452,13 +1263,9 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-149647.webp"
-				],
+				"posters": ["img-poster-149647.webp"],
 				"videos": [],
-				"images": [
-					"img-still-149647-01.webp"
-				]
+				"images": ["img-still-149647-01.webp"]
 			},
 			"offers": [
 				{
@@ -1471,41 +1278,17 @@
 		},
 		{
 			"id": 78911,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "듄",
 			"originalTitle": "Dune",
 			"englishTitle": "Dune",
 			"poster": "img-poster-78911.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/1f83f61b-ee4c-430a-b407-2fcd554b9814.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/ba6ce336-54c9-4873-891a-d418c6787080.png",
-			"genre": [
-				"SF",
-				"서사/드라마",
-				"어드벤처"
-			],
-			"platform": [
-				"wavve",
-				"apple-tv",
-				"coupang-play"
-			],
-			"country": [
-				"영국",
-				"캐나다",
-				"헝가리",
-				"미국"
-			],
-			"keyword": [
-				"사막행성",
-				"선택받은자",
-				"자원쟁탈전",
-				"소설원작",
-				"모자관계",
-				"웅장한",
-				"압도적인",
-				"음산한"
-			],
+			"genre": ["SF", "서사/드라마", "어드벤처"],
+			"platform": ["wavve", "apple-tv", "coupang-play"],
+			"country": ["영국", "캐나다", "헝가리", "미국"],
+			"keyword": ["사막행성", "선택받은자", "자원쟁탈전", "소설원작", "모자관계", "웅장한", "압도적인", "음산한"],
 			"ageRating": "12",
 			"releaseYear": 2021,
 			"releaseDate": "2021-10-20",
@@ -1586,9 +1369,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-78911.webp"
-				],
+				"posters": ["img-poster-78911.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -1637,33 +1418,17 @@
 		},
 		{
 			"id": 2195,
-			"type": [
-				"애니메이션",
-				"영화"
-			],
+			"type": ["애니메이션", "영화"],
 			"title": "나의 붉은 고래",
 			"originalTitle": "大魚海棠",
 			"englishTitle": "Big Fish & Begonia",
 			"poster": "img-poster-2195.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202510/14/ff1b5230-ca12-4706-b610-d02429574a5d.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/47ed9a7b-e871-45c5-aa00-43e43053f11f.png",
-			"genre": [
-				"멜로/로맨스",
-				"어드벤처",
-				"판타지"
-			],
-			"platform": [
-				"apple-tv"
-			],
-			"country": [
-				"중국"
-			],
-			"keyword": [
-				"금기",
-				"환생",
-				"변신능력자",
-				"구원자"
-			],
+			"genre": ["멜로/로맨스", "어드벤처", "판타지"],
+			"platform": ["apple-tv"],
+			"country": ["중국"],
+			"keyword": ["금기", "환생", "변신능력자", "구원자"],
 			"ageRating": "all",
 			"releaseYear": 2017,
 			"releaseDate": "2017-06-15",
@@ -1726,9 +1491,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-2195.jpg"
-				],
+				"posters": ["img-poster-2195.jpg"],
 				"videos": [
 					{
 						"title": null,
@@ -1757,40 +1520,17 @@
 		},
 		{
 			"id": 100219,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "듄: 파트2",
 			"originalTitle": "Dune: Part Two",
 			"englishTitle": "Dune: Part Two",
 			"poster": "img-poster-100219.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202402/02/7a3161db-5b4a-4776-86ff-f091c3189393.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202602/13/b6d4436a-8643-475d-8da5-eb4b98249e33.webp",
-			"genre": [
-				"SF",
-				"서사/드라마",
-				"액션",
-				"어드벤처"
-			],
-			"platform": [
-				"apple-tv",
-				"wavve",
-				"coupang-play"
-			],
-			"country": [
-				"미국",
-				"캐나다"
-			],
-			"keyword": [
-				"우주",
-				"복수극",
-				"선택받은자",
-				"우주전쟁",
-				"소설원작",
-				"웅장한",
-				"짜릿한",
-				"진중한"
-			],
+			"genre": ["SF", "서사/드라마", "액션", "어드벤처"],
+			"platform": ["apple-tv", "wavve", "coupang-play"],
+			"country": ["미국", "캐나다"],
+			"keyword": ["우주", "복수극", "선택받은자", "우주전쟁", "소설원작", "웅장한", "짜릿한", "진중한"],
 			"ageRating": "12",
 			"releaseYear": 2024,
 			"releaseDate": "2024-02-28",
@@ -1865,9 +1605,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-100219.webp"
-				],
+				"posters": ["img-poster-100219.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -1916,28 +1654,16 @@
 		},
 		{
 			"id": 41918,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "기프트",
 			"originalTitle": "Echelon Conspiracy",
 			"englishTitle": "Echelon Conspiracy",
 			"poster": "img-poster-41918.webp",
 			"backdrop": "img-still-41918-01.webp",
 			"titleLogo": "img-title-logo-41918.png",
-			"genre": [
-				"미스터리",
-				"스릴러",
-				"액션"
-			],
-			"platform": [
-				"watcha",
-				"wavve",
-				"coupang-play"
-			],
-			"country": [
-				"미국"
-			],
+			"genre": ["미스터리", "스릴러", "액션"],
+			"platform": ["watcha", "wavve", "coupang-play"],
+			"country": ["미국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2009,
@@ -2013,13 +1739,9 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-41918.webp"
-				],
+				"posters": ["img-poster-41918.webp"],
 				"videos": [],
-				"images": [
-					"img-still-41918-01.webp"
-				]
+				"images": ["img-still-41918-01.webp"]
 			},
 			"offers": [
 				{
@@ -2068,31 +1790,17 @@
 		},
 		{
 			"id": 150680,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "듄: 파트 3",
 			"originalTitle": "Dune: Part Three",
 			"englishTitle": "Dune: Part Three",
 			"poster": "img-poster-150680.webp",
 			"backdrop": "img-still-150680-01.webp",
 			"titleLogo": "img-title-logo-150680.png",
-			"genre": [
-				"SF",
-				"액션",
-				"어드벤처"
-			],
+			"genre": ["SF", "액션", "어드벤처"],
 			"platform": [],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"우주",
-				"왕",
-				"정치적음모",
-				"예지능력자",
-				"전쟁"
-			],
+			"country": ["미국"],
+			"keyword": ["우주", "왕", "정치적음모", "예지능력자", "전쟁"],
 			"ageRating": "12",
 			"releaseYear": 2026,
 			"releaseDate": "2026-12-16",
@@ -2203,36 +1911,17 @@
 		},
 		{
 			"id": 44038,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "아이언 마스크",
 			"originalTitle": "The Man In The Iron Mask",
 			"englishTitle": "The Man In The Iron Mask",
 			"poster": "img-poster-44038.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202308/28/62e091c5-d7b6-463e-9871-ebeb62afdf29.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/b426e55f-e9af-4d81-bda4-07577a48e099.png",
-			"genre": [
-				"서사/드라마",
-				"액션",
-				"어드벤처"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"미국",
-				"영국"
-			],
-			"keyword": [
-				"후계자다툼",
-				"신분바꿔치기",
-				"폭군",
-				"쌍둥이",
-				"복수극",
-				"동화적인",
-				"설레는"
-			],
+			"genre": ["서사/드라마", "액션", "어드벤처"],
+			"platform": ["netflix"],
+			"country": ["미국", "영국"],
+			"keyword": ["후계자다툼", "신분바꿔치기", "폭군", "쌍둥이", "복수극", "동화적인", "설레는"],
 			"ageRating": "15",
 			"releaseYear": 1998,
 			"releaseDate": "1998-04-04",
@@ -2298,9 +1987,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-44038.jpg"
-				],
+				"posters": ["img-poster-44038.jpg"],
 				"videos": [
 					{
 						"title": null,
@@ -2327,31 +2014,17 @@
 		},
 		{
 			"id": 139235,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "신의 구슬",
 			"originalTitle": "신의 구슬",
 			"englishTitle": null,
 			"poster": "img-poster-139235.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202612/07/552a5e71-112c-4628-bb0c-3d5e3a56d295.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/07/1eb2ca71-e174-444f-8731-b7d3f65f2f2c.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"coupang-play"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"몽골항쟁",
-				"호송작전",
-				"전사",
-				"고려시대",
-				"공주"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["coupang-play"],
+			"country": ["한국"],
+			"keyword": ["몽골항쟁", "호송작전", "전사", "고려시대", "공주"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-12-05",
@@ -2423,9 +2096,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-139235.jpg"
-				],
+				"posters": ["img-poster-139235.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202612/07/552a5e71-112c-4628-bb0c-3d5e3a56d295.jpg",
@@ -2452,25 +2123,16 @@
 		},
 		{
 			"id": 152100,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "가족계획 시즌 2",
 			"originalTitle": "가족계획 시즌 2",
 			"englishTitle": "Family Matters Season 2",
 			"poster": "img-poster-152100.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202611/19/f245f0ac-e0c2-4688-a7cd-26008fac3bce.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202604/17/37dd89a3-e3d4-47ff-8103-8db0dedaf69c.png",
-			"genre": [
-				"서사/드라마",
-				"스릴러"
-			],
-			"platform": [
-				"coupang-play"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["서사/드라마", "스릴러"],
+			"platform": ["coupang-play"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "19",
 			"releaseYear": 2026,
@@ -2574,32 +2236,17 @@
 		},
 		{
 			"id": 155216,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "기프트",
 			"originalTitle": "기프트",
 			"englishTitle": "GIFT",
 			"poster": "img-poster-155216.webp",
 			"backdrop": "img-still-155216-01.jpg",
 			"titleLogo": "img-title-logo-155216.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"tving",
-				"netflix"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"야구감독",
-				"스포츠",
-				"재능간파능력",
-				"언더독의반란",
-				"사제관계"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["tving", "netflix"],
+			"country": ["한국"],
+			"keyword": ["야구감독", "스포츠", "재능간파능력", "언더독의반란", "사제관계"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-12-05",
@@ -2671,9 +2318,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-155216.webp"
-				],
+				"posters": ["img-poster-155216.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -2681,11 +2326,7 @@
 						"thumbnail": "img-video-155216-01.jpg"
 					}
 				],
-				"images": [
-					"img-still-155216-01.jpg",
-					"img-still-155216-02.webp",
-					"img-still-155216-03.webp"
-				]
+				"images": ["img-still-155216-01.jpg", "img-still-155216-02.webp", "img-still-155216-03.webp"]
 			},
 			"offers": [
 				{
@@ -2704,34 +2345,17 @@
 		},
 		{
 			"id": 154517,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "문무",
 			"originalTitle": "문무",
 			"englishTitle": null,
 			"poster": "img-poster-154517.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202611/16/208573d4-4d95-4f44-96b0-79f8355c9fcf.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202609/10/937cbab3-5a52-44d0-9712-332375afdbc7.webp",
-			"genre": [
-				"서사/드라마",
-				"액션"
-			],
-			"platform": [
-				"tving",
-				"wavve",
-				"netflix"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"전쟁",
-				"삼국통일",
-				"왕",
-				"명장",
-				"실화기반"
-			],
+			"genre": ["서사/드라마", "액션"],
+			"platform": ["tving", "wavve", "netflix"],
+			"country": ["한국"],
+			"keyword": ["전쟁", "삼국통일", "왕", "명장", "실화기반"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-11-14",
@@ -2803,9 +2427,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-154517.webp"
-				],
+				"posters": ["img-poster-154517.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -2844,38 +2466,17 @@
 		},
 		{
 			"id": 44901,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "미녀 삼총사",
 			"originalTitle": "Charlie`S Angels",
 			"englishTitle": "Charlie`S Angels",
 			"poster": "img-poster-44901.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202310/19/19f93241-1e25-4366-bc6b-17f6cf7b7a19.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/bf9bf750-7145-4a79-85b7-bee9e4c7be36.png",
-			"genre": [
-				"스릴러",
-				"액션",
-				"어드벤처",
-				"코미디"
-			],
-			"platform": [
-				"coupang-play",
-				"wavve",
-				"apple-tv"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"비밀요원",
-				"잠입",
-				"여자들의우정",
-				"납치",
-				"유쾌한",
-				"짜릿한",
-				"경쾌한"
-			],
+			"genre": ["스릴러", "액션", "어드벤처", "코미디"],
+			"platform": ["coupang-play", "wavve", "apple-tv"],
+			"country": ["미국"],
+			"keyword": ["비밀요원", "잠입", "여자들의우정", "납치", "유쾌한", "짜릿한", "경쾌한"],
 			"ageRating": "15",
 			"releaseYear": 2000,
 			"releaseDate": "2000-11-25",
@@ -2947,9 +2548,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-44901.jpg"
-				],
+				"posters": ["img-poster-44901.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202310/19/19f93241-1e25-4366-bc6b-17f6cf7b7a19.jpeg",
@@ -2992,24 +2591,16 @@
 		},
 		{
 			"id": 141294,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "두 번째 시그널",
 			"originalTitle": "두 번째 시그널",
 			"englishTitle": "The Second Signal",
 			"poster": "img-poster-141294.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202612/15/5b88ac3c-7228-4ab6-8afa-071efa68e44d.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202611/24/ff221a6d-5a04-4823-b409-e7e4bfe647f5.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"tving"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["tving"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2026,
@@ -3076,9 +2667,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-141294.webp"
-				],
+				"posters": ["img-poster-141294.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -3105,24 +2694,16 @@
 		},
 		{
 			"id": 156348,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "굿파트너 2",
 			"originalTitle": "굿파트너 2",
 			"englishTitle": "Good Partner 2",
 			"poster": "img-poster-156348.webp",
 			"backdrop": "img-still-156348-01.jpg",
 			"titleLogo": "img-title-logo-156348.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["netflix"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2026,
@@ -3195,9 +2776,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-156348.webp"
-				],
+				"posters": ["img-poster-156348.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -3205,11 +2784,7 @@
 						"thumbnail": "img-video-156348-01.jpg"
 					}
 				],
-				"images": [
-					"img-still-156348-01.jpg",
-					"img-still-156348-02.jpg",
-					"img-still-156348-03.jpg"
-				]
+				"images": ["img-still-156348-01.jpg", "img-still-156348-02.jpg", "img-still-156348-03.jpg"]
 			},
 			"offers": [
 				{
@@ -3222,32 +2797,17 @@
 		},
 		{
 			"id": 146741,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "슬픈 열대",
 			"originalTitle": "슬픈 열대",
 			"englishTitle": "Tristes Tropiques",
 			"poster": "img-poster-146741.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202610/22/7bfa878c-9dd4-4e83-8b0c-8b8fe5ae3edc.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202610/15/5bdf3e80-5718-4bb8-9ede-c15ece9c0a12.png",
-			"genre": [
-				"액션"
-			],
-			"platform": [
-				"wavve",
-				"watcha",
-				"coupang-play"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"킬러",
-				"복수",
-				"유사가족",
-				"후계자다툼"
-			],
+			"genre": ["액션"],
+			"platform": ["wavve", "watcha", "coupang-play"],
+			"country": ["한국"],
+			"keyword": ["킬러", "복수", "유사가족", "후계자다툼"],
 			"ageRating": "19",
 			"releaseYear": 2026,
 			"releaseDate": "2026-11-25",
@@ -3393,31 +2953,17 @@
 		},
 		{
 			"id": 148169,
-			"type": [
-				"애니메이션",
-				"영화"
-			],
+			"type": ["애니메이션", "영화"],
 			"title": "극장판 치이카와 : 인어 섬의 비밀",
 			"originalTitle": "映画ちいかわ 人魚の島のひみつ",
 			"englishTitle": "Chiikawa The Movie: The Secret of the Mermaid Island",
 			"poster": "img-poster-148169.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202608/26/475c83c4-207b-41de-9497-7226eb80fc35.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202608/13/480f764b-c87f-4adf-b02b-1f40accc409d.png",
-			"genre": [
-				"판타지"
-			],
+			"genre": ["판타지"],
 			"platform": [],
-			"country": [
-				"일본"
-			],
-			"keyword": [
-				"숨겨진비밀",
-				"만화원작",
-				"기괴한",
-				"불편한",
-				"귀여운",
-				"잔잔한"
-			],
+			"country": ["일본"],
+			"keyword": ["숨겨진비밀", "만화원작", "기괴한", "불편한", "귀여운", "잔잔한"],
 			"ageRating": "all",
 			"releaseYear": 2026,
 			"releaseDate": "2026-09-30",
@@ -3474,9 +3020,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-148169.jpg"
-				],
+				"posters": ["img-poster-148169.jpg"],
 				"videos": [
 					{
 						"title": null,
@@ -3501,41 +3045,17 @@
 		},
 		{
 			"id": 539,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "아메리칸 메이드",
 			"originalTitle": "American Made",
 			"englishTitle": "American Made",
 			"poster": "img-poster-539.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/804f6795-916b-406a-a6a1-ca2a3711b69e.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/28/9a4062fb-defc-4a2b-8df4-a63e27e6f8df.png",
-			"genre": [
-				"서사/드라마",
-				"액션",
-				"코미디"
-			],
-			"platform": [
-				"netflix",
-				"wavve",
-				"apple-tv",
-				"watcha",
-				"coupang-play"
-			],
-			"country": [
-				"미국",
-				"일본",
-				"콜롬비아"
-			],
-			"keyword": [
-				"무기밀매",
-				"파일럿",
-				"사기꾼",
-				"마약밀매",
-				"실화기반",
-				"유쾌한",
-				"짜릿한"
-			],
+			"genre": ["서사/드라마", "액션", "코미디"],
+			"platform": ["netflix", "wavve", "apple-tv", "watcha", "coupang-play"],
+			"country": ["미국", "일본", "콜롬비아"],
+			"keyword": ["무기밀매", "파일럿", "사기꾼", "마약밀매", "실화기반", "유쾌한", "짜릿한"],
 			"ageRating": "15",
 			"releaseYear": 2017,
 			"releaseDate": "2017-09-14",
@@ -3616,9 +3136,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-539.jpg"
-				],
+				"posters": ["img-poster-539.jpg"],
 				"videos": [
 					{
 						"title": null,
@@ -3693,39 +3211,17 @@
 		},
 		{
 			"id": 121780,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "호프",
 			"originalTitle": "호프",
 			"englishTitle": "Hope",
 			"poster": "img-poster-121780.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202604/30/6e75f047-1261-4bd8-9d8b-2d45f471b63b.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202605/18/f6c365c7-7ec5-4306-8d8f-53031b65edd9.png",
-			"genre": [
-				"SF",
-				"스릴러",
-				"액션"
-			],
-			"platform": [
-				"coupang-play",
-				"apple-tv",
-				"wavve",
-				"watcha",
-				"netflix"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"생존",
-				"외계생명체",
-				"경찰",
-				"항구마을",
-				"고립된마을",
-				"공허한",
-				"혼란스러운"
-			],
+			"genre": ["SF", "스릴러", "액션"],
+			"platform": ["coupang-play", "apple-tv", "wavve", "watcha", "netflix"],
+			"country": ["한국"],
+			"keyword": ["생존", "외계생명체", "경찰", "항구마을", "고립된마을", "공허한", "혼란스러운"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-07-15",
@@ -3800,9 +3296,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-121780.webp"
-				],
+				"posters": ["img-poster-121780.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -3891,28 +3385,17 @@
 		},
 		{
 			"id": 94702,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "둠스데이",
 			"originalTitle": "Doomsday",
 			"englishTitle": "Doomsday",
 			"poster": "img-poster-94702.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202612/17/99a96b4a-81ff-4a68-8a60-4307dd4998e1.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/17/0ed34e2d-5f3a-4da0-8af5-b604b91f1934.png",
-			"genre": [
-				"다큐멘터리"
-			],
+			"genre": ["다큐멘터리"],
 			"platform": [],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"지구멸망",
-				"종말시나리오",
-				"재난",
-				"외계인침공"
-			],
+			"country": ["미국"],
+			"keyword": ["지구멸망", "종말시나리오", "재난", "외계인침공"],
 			"ageRating": "15",
 			"releaseYear": 2017,
 			"releaseDate": null,
@@ -3935,9 +3418,7 @@
 			"contentGuide": null,
 			"people": [],
 			"media": {
-				"posters": [
-					"img-poster-94702.webp"
-				],
+				"posters": ["img-poster-94702.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202612/17/99a96b4a-81ff-4a68-8a60-4307dd4998e1.jpg",
@@ -3951,24 +3432,16 @@
 		},
 		{
 			"id": 156021,
-			"type": [
-				"예능"
-			],
+			"type": ["예능"],
 			"title": "대탈출 : 도시괴담",
 			"originalTitle": "대탈출 : 도시괴담",
 			"englishTitle": null,
 			"poster": "img-poster-156021.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202611/20/5c574f15-7af9-4f92-8a43-785fed1262d9.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202611/03/bf126e59-e962-4ba5-8329-1dc00dd4014e.png",
-			"genre": [
-				"버라이어티"
-			],
-			"platform": [
-				"tving"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["버라이어티"],
+			"platform": ["tving"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2026,
@@ -4041,9 +3514,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-156021.jpg"
-				],
+				"posters": ["img-poster-156021.jpg"],
 				"videos": [
 					{
 						"title": null,
@@ -4066,32 +3537,17 @@
 		},
 		{
 			"id": 154556,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "레이 건",
 			"originalTitle": "Ray Gunn",
 			"englishTitle": "Ray Gunn",
 			"poster": "img-poster-154556.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202609/02/4b400c93-1717-4dc3-8f9f-98a4505bff51.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202611/18/c355e658-6e02-418b-905e-36b966fa6a60.png",
-			"genre": [
-				"SF",
-				"애니메이션"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"탐정",
-				"살인사건",
-				"레트로미래",
-				"외계인",
-				"버디"
-			],
+			"genre": ["SF", "애니메이션"],
+			"platform": ["netflix"],
+			"country": ["미국"],
+			"keyword": ["탐정", "살인사건", "레트로미래", "외계인", "버디"],
 			"ageRating": "12",
 			"releaseYear": 2026,
 			"releaseDate": "2026-12-02",
@@ -4179,24 +3635,16 @@
 		},
 		{
 			"id": 81732,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "보이스",
 			"originalTitle": null,
 			"englishTitle": "Voice",
 			"poster": "img-poster-81732.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/b8af76fe-4cd9-4a64-a5bd-3d9c3843b64d.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/22/fa6fe3ce-f69c-4513-8966-9dede53038b4.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"태국"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["netflix"],
+			"country": ["태국"],
 			"keyword": [],
 			"ageRating": "19",
 			"releaseYear": 2019,
@@ -4239,9 +3687,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-81732.jpg"
-				],
+				"posters": ["img-poster-81732.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/b8af76fe-4cd9-4a64-a5bd-3d9c3843b64d.jpg"
@@ -4258,30 +3704,17 @@
 		},
 		{
 			"id": 156325,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "타인의 이름으로",
 			"originalTitle": "En nombre de otro",
 			"englishTitle": "Proxies",
 			"poster": "img-poster-156325.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202612/17/1d8e7027-1c0b-4814-b6a0-aea5139e3983.webp",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202611/12/e5dd482f-c419-4665-bd1c-69227f1e1a61.png",
-			"genre": [
-				"스릴러"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"스페인"
-			],
-			"keyword": [
-				"자백",
-				"심리게임",
-				"음모",
-				"살인사건"
-			],
+			"genre": ["스릴러"],
+			"platform": ["netflix"],
+			"country": ["스페인"],
+			"keyword": ["자백", "심리게임", "음모", "살인사건"],
 			"ageRating": "19",
 			"releaseYear": 2026,
 			"releaseDate": null,
@@ -4341,9 +3774,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-156325.webp"
-				],
+				"posters": ["img-poster-156325.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202612/17/1d8e7027-1c0b-4814-b6a0-aea5139e3983.webp",
@@ -4361,32 +3792,17 @@
 		},
 		{
 			"id": 152028,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "폭설",
 			"originalTitle": "폭설",
 			"englishTitle": "White Blast",
 			"poster": "img-poster-152028.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202611/06/8b41f1bf-2361-4a34-af92-5ac6c2e51fd3.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202610/01/31edbddd-717c-41cf-be58-0b70837358b8.png",
-			"genre": [
-				"미스터리",
-				"서사/드라마"
-			],
+			"genre": ["미스터리", "서사/드라마"],
 			"platform": [],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"살인사건",
-				"역장",
-				"고립",
-				"간이역",
-				"긴박한",
-				"짜릿한",
-				"유쾌한"
-			],
+			"country": ["한국"],
+			"keyword": ["살인사건", "역장", "고립", "간이역", "긴박한", "짜릿한", "유쾌한"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-11-18",
@@ -4483,36 +3899,17 @@
 		},
 		{
 			"id": 130432,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "가족계획",
 			"originalTitle": "가족계획",
 			"englishTitle": "Family Matters",
 			"poster": "img-poster-130432.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202411/29/6bae9083-ba4e-4792-ae01-f17e0c471684.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202605/10/184687fb-9018-4492-b903-980e3e7f2d69.png",
-			"genre": [
-				"서사/드라마",
-				"스릴러",
-				"코미디",
-				"판타지"
-			],
-			"platform": [
-				"coupang-play"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"유사가족",
-				"초능력자",
-				"블랙코미디",
-				"정체은폐",
-				"유머러스한",
-				"경쾌한",
-				"기괴한"
-			],
+			"genre": ["서사/드라마", "스릴러", "코미디", "판타지"],
+			"platform": ["coupang-play"],
+			"country": ["한국"],
+			"keyword": ["유사가족", "초능력자", "블랙코미디", "정체은폐", "유머러스한", "경쾌한", "기괴한"],
 			"ageRating": "19",
 			"releaseYear": 2024,
 			"releaseDate": "2024-11-29",
@@ -4584,9 +3981,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-130432.jpg"
-				],
+				"posters": ["img-poster-130432.jpg"],
 				"videos": [
 					{
 						"title": null,
@@ -4629,39 +4024,17 @@
 		},
 		{
 			"id": 15890,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "물랑 루즈",
 			"originalTitle": "Moulin Rouge",
 			"englishTitle": "Moulin Rouge!",
 			"poster": "img-poster-15890.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/bc9f0b5c-fa11-4042-bd5c-abb414dd5fc0.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202602/01/e9689110-09de-4caf-bb8f-a4bda174d047.png",
-			"genre": [
-				"멜로/로맨스",
-				"뮤지컬"
-			],
-			"platform": [
-				"netflix",
-				"wavve",
-				"apple-tv",
-				"coupang-play",
-				"disney-plus"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"비극적사랑",
-				"금지된사랑",
-				"시인",
-				"창부",
-				"삼각관계",
-				"화려한",
-				"가슴아픈",
-				"감미로운"
-			],
+			"genre": ["멜로/로맨스", "뮤지컬"],
+			"platform": ["netflix", "wavve", "apple-tv", "coupang-play", "disney-plus"],
+			"country": ["미국"],
+			"keyword": ["비극적사랑", "금지된사랑", "시인", "창부", "삼각관계", "화려한", "가슴아픈", "감미로운"],
 			"ageRating": "15",
 			"releaseYear": 2001,
 			"releaseDate": "2001-10-26",
@@ -4727,9 +4100,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-15890.webp"
-				],
+				"posters": ["img-poster-15890.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -4780,32 +4151,17 @@
 		},
 		{
 			"id": 137843,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "100일의 거짓말",
 			"originalTitle": "100일의 거짓말",
 			"englishTitle": "100 Days of Deception",
 			"poster": "img-poster-137843.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202611/02/4826be18-bbfb-44bd-8f3f-17b8f41fa1fd.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202609/08/3efc65c1-fa53-4554-a858-578de759ad9b.webp",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"tving",
-				"netflix"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"첩보전",
-				"도둑",
-				"스파이",
-				"금지된사랑",
-				"통역관"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["tving", "netflix"],
+			"country": ["한국"],
+			"keyword": ["첩보전", "도둑", "스파이", "금지된사랑", "통역관"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-10-10",
@@ -4877,9 +4233,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-137843.webp"
-				],
+				"posters": ["img-poster-137843.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -4912,40 +4266,17 @@
 		},
 		{
 			"id": 144883,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "오디세이",
 			"originalTitle": "The Odyssey",
 			"englishTitle": "The Odyssey",
 			"poster": "img-poster-144883.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202607/20/640454e8-30cc-4aba-9619-61704c54fc70.webp",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202608/07/a35dd76b-4c80-4020-884d-fcd9ef395a7e.png",
-			"genre": [
-				"서사/드라마",
-				"액션",
-				"어드벤처",
-				"판타지"
-			],
-			"platform": [
-				"coupang-play",
-				"apple-tv",
-				"watcha",
-				"wavve"
-			],
-			"country": [
-				"미국",
-				"영국"
-			],
-			"keyword": [
-				"귀환여정",
-				"영웅",
-				"운명의시련",
-				"귀향을기다리는가족",
-				"숨막히는",
-				"가슴아픈",
-				"우울한"
-			],
+			"genre": ["서사/드라마", "액션", "어드벤처", "판타지"],
+			"platform": ["coupang-play", "apple-tv", "watcha", "wavve"],
+			"country": ["미국", "영국"],
+			"keyword": ["귀환여정", "영웅", "운명의시련", "귀향을기다리는가족", "숨막히는", "가슴아픈", "우울한"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-08-05",
@@ -5020,9 +4351,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-144883.webp"
-				],
+				"posters": ["img-poster-144883.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -5087,32 +4416,17 @@
 		},
 		{
 			"id": 155207,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "유 캔 씨 에브리씽",
 			"originalTitle": "You Can See Everything",
 			"englishTitle": "You Can See Everything",
 			"poster": "img-poster-155207.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202611/20/e9d2ce22-ebc9-4da2-b302-2905ed5ce140.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202611/06/f73317b7-d49f-429f-9420-5a482f5c9d99.png",
-			"genre": [
-				"다큐멘터리"
-			],
+			"genre": ["다큐멘터리"],
 			"platform": [],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"사기꾼",
-				"사기극",
-				"사업가",
-				"몰락",
-				"실화기반",
-				"불안한",
-				"기괴한",
-				"숨막히는"
-			],
+			"country": ["미국"],
+			"keyword": ["사기꾼", "사기극", "사업가", "몰락", "실화기반", "불안한", "기괴한", "숨막히는"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-12-09",
@@ -5197,40 +4511,17 @@
 		},
 		{
 			"id": 143492,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "더 드라마",
 			"originalTitle": "The Drama",
 			"englishTitle": "The Drama",
 			"poster": "img-poster-143492.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202607/24/c95545af-1b8c-4040-ac54-0f57c0836c70.webp",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202607/24/bd08147d-1202-421d-a290-b57620cc8693.png",
-			"genre": [
-				"멜로/로맨스",
-				"서사/드라마"
-			],
-			"platform": [
-				"coupang-play",
-				"watcha",
-				"wavve",
-				"apple-tv",
-				"netflix"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"숨겨진비밀",
-				"연인",
-				"부부갈등",
-				"결혼식",
-				"관계파탄",
-				"불편한",
-				"유머러스한",
-				"섬뜩한",
-				"설레는"
-			],
+			"genre": ["멜로/로맨스", "서사/드라마"],
+			"platform": ["coupang-play", "watcha", "wavve", "apple-tv", "netflix"],
+			"country": ["미국"],
+			"keyword": ["숨겨진비밀", "연인", "부부갈등", "결혼식", "관계파탄", "불편한", "유머러스한", "섬뜩한", "설레는"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-09-09",
@@ -5305,9 +4596,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-143492.webp"
-				],
+				"posters": ["img-poster-143492.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -5396,34 +4685,17 @@
 		},
 		{
 			"id": 133323,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "둠스데이: 최후의 날",
 			"originalTitle": "Heimatland",
 			"englishTitle": "Doomsday",
 			"poster": "img-poster-133323.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202404/19/d796cd72-d464-44d6-9be8-50420d737768.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/19/96b2dbed-3028-493e-94b5-022d27644318.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"tving",
-				"wavve",
-				"coupang-play",
-				"watcha"
-			],
-			"country": [
-				"스위스",
-				"독일"
-			],
-			"keyword": [
-				"종말",
-				"재난",
-				"사회풍자",
-				"옴니버스"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["tving", "wavve", "coupang-play", "watcha"],
+			"country": ["스위스", "독일"],
+			"keyword": ["종말", "재난", "사회풍자", "옴니버스"],
 			"ageRating": "19",
 			"releaseYear": 2016,
 			"releaseDate": "2016-07-28",
@@ -5483,9 +4755,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-133323.webp"
-				],
+				"posters": ["img-poster-133323.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -5542,26 +4812,16 @@
 		},
 		{
 			"id": 4468,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "퍼펙트 웨폰",
 			"originalTitle": "The Perfect Weapon",
 			"englishTitle": "The Perfect Weapon",
 			"poster": "img-poster-4468.webp",
 			"backdrop": "https://image.tmdb.org/t/p/w1280/1UzXnhRqhN4QZeJtzOlYQbC48Vp.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/960051e6-773e-485a-8cf0-bbd8f2cc03e4.png",
-			"genre": [
-				"SF",
-				"액션"
-			],
-			"platform": [
-				"watcha",
-				"cinefox"
-			],
-			"country": [
-				"미국"
-			],
+			"genre": ["SF", "액션"],
+			"platform": ["watcha", "cinefox"],
+			"country": ["미국"],
 			"keyword": [],
 			"ageRating": "19",
 			"releaseYear": 2017,
@@ -5601,9 +4861,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-4468.webp"
-				],
+				"posters": ["img-poster-4468.webp"],
 				"videos": [],
 				"images": []
 			},
@@ -5630,25 +4888,16 @@
 		},
 		{
 			"id": 9627,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "비디오를 보는 남자",
 			"originalTitle": "비디오를 보는 남자",
 			"englishTitle": "Rewind",
 			"poster": "img-poster-9627.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/ef727192-88dd-409c-9ae8-d17bd8adfc0b.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/befaaa53-5cdd-4691-82a3-8341f3a48948.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"watcha",
-				"cinefox"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["watcha", "cinefox"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2003,
@@ -5679,9 +4928,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-9627.jpg"
-				],
+				"posters": ["img-poster-9627.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/ef727192-88dd-409c-9ae8-d17bd8adfc0b.jpeg",
@@ -5712,24 +4959,16 @@
 		},
 		{
 			"id": 31730,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "고수",
 			"originalTitle": "고수",
 			"englishTitle": "High-grade Player",
 			"poster": "img-poster-31730.jpg",
 			"backdrop": "https://kobis.or.kr/upload/up_img/cleansing/60/thumb_x132/thn_mov_19970060_5.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202602/04/2a5ec378-2b45-4bcf-9b60-7b7db791c19f.png",
-			"genre": [
-				"액션"
-			],
-			"platform": [
-				"watcha"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["액션"],
+			"platform": ["watcha"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "19",
 			"releaseYear": 1998,
@@ -5760,9 +4999,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-31730.jpg"
-				],
+				"posters": ["img-poster-31730.jpg"],
 				"videos": [],
 				"images": []
 			},
@@ -5777,25 +5014,16 @@
 		},
 		{
 			"id": 45084,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "유아독존",
 			"originalTitle": "유아독존",
 			"englishTitle": "Baby Alone",
 			"poster": "img-poster-45084.jpg",
 			"backdrop": "https://kobis.or.kr/upload/up_img/cleansing/76/thumb_x132/thn_mov_20020276_1.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/c60d95d7-dd33-4dc1-930a-b87bcc18cfdd.png",
-			"genre": [
-				"코미디"
-			],
-			"platform": [
-				"watcha",
-				"cinefox"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["코미디"],
+			"platform": ["watcha", "cinefox"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2022,
@@ -5826,9 +5054,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-45084.jpg"
-				],
+				"posters": ["img-poster-45084.jpg"],
 				"videos": [],
 				"images": []
 			},
@@ -5855,24 +5081,16 @@
 		},
 		{
 			"id": 46166,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "물위의 하룻밤",
 			"originalTitle": "물위의 하룻밤",
 			"englishTitle": "A Night On The Water",
 			"poster": "img-poster-46166.jpg",
 			"backdrop": "https://image.tmdb.org/t/p/w1280/fpmuns9GhtYTwy7GOmKeW66ZfOB.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/b6c62a8f-a1b9-470d-988d-08a3c7ec68c0.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"watcha"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["watcha"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "19",
 			"releaseYear": 1998,
@@ -5903,9 +5121,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-46166.jpg"
-				],
+				"posters": ["img-poster-46166.jpg"],
 				"videos": [],
 				"images": []
 			},
@@ -5920,25 +5136,16 @@
 		},
 		{
 			"id": 47592,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "대명",
 			"originalTitle": "대명",
 			"englishTitle": "The Supreme Order",
 			"poster": "img-poster-47592.jpg",
 			"backdrop": null,
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202602/04/da1bb700-1989-42eb-b359-73142eea91ea.png",
-			"genre": [
-				"액션"
-			],
-			"platform": [
-				"watcha",
-				"cinefox"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["액션"],
+			"platform": ["watcha", "cinefox"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 1993,
@@ -5969,9 +5176,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-47592.jpg"
-				],
+				"posters": ["img-poster-47592.jpg"],
 				"videos": [],
 				"images": []
 			},
@@ -5998,28 +5203,16 @@
 		},
 		{
 			"id": 79119,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "카운티 라인",
 			"originalTitle": "County Line",
 			"englishTitle": "County Line",
 			"poster": "img-poster-79119.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202311/21/4fee4f36-d74c-4ac5-8c57-c8703f2bcea0.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/73a1d573-b0f0-44ce-ac18-cbfd280fbf12.png",
-			"genre": [
-				"서사/드라마",
-				"액션"
-			],
-			"platform": [
-				"wavve",
-				"cinefox",
-				"tving",
-				"coupang-play"
-			],
-			"country": [
-				"미국"
-			],
+			"genre": ["서사/드라마", "액션"],
+			"platform": ["wavve", "cinefox", "tving", "coupang-play"],
+			"country": ["미국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2017,
@@ -6068,9 +5261,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-79119.webp"
-				],
+				"posters": ["img-poster-79119.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202311/21/4fee4f36-d74c-4ac5-8c57-c8703f2bcea0.jpeg",
@@ -6133,27 +5324,16 @@
 		},
 		{
 			"id": 86012,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "게이트 크래시",
 			"originalTitle": null,
 			"englishTitle": "Gatecrash",
 			"poster": "img-poster-86012.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/54ac3e62-0b61-407f-9079-8090e9b12f24.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/96aeb38e-87ee-4e90-9a57-f8a71cc883d6.png",
-			"genre": [
-				"서사/드라마",
-				"스릴러"
-			],
-			"platform": [
-				"tving",
-				"cinefox",
-				"wavve"
-			],
-			"country": [
-				"영국"
-			],
+			"genre": ["서사/드라마", "스릴러"],
+			"platform": ["tving", "cinefox", "wavve"],
+			"country": ["영국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2020,
@@ -6205,9 +5385,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-86012.webp"
-				],
+				"posters": ["img-poster-86012.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -6257,26 +5435,16 @@
 		},
 		{
 			"id": 87447,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "하우스 오브 데몬",
 			"originalTitle": "My Soul to Keep",
 			"englishTitle": "My Soul to Keep",
 			"poster": "img-poster-87447.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/628334f4-c298-432c-84ae-5acc62a457f0.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/3318f1da-226c-4e08-bdf1-0b75ab120ea6.png",
-			"genre": [
-				"공포(호러)",
-				"스릴러"
-			],
-			"platform": [
-				"wavve",
-				"coupang-play"
-			],
-			"country": [
-				"미국"
-			],
+			"genre": ["공포(호러)", "스릴러"],
+			"platform": ["wavve", "coupang-play"],
+			"country": ["미국"],
 			"keyword": [],
 			"ageRating": "12",
 			"releaseYear": 2019,
@@ -6337,9 +5505,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-87447.webp"
-				],
+				"posters": ["img-poster-87447.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/628334f4-c298-432c-84ae-5acc62a457f0.jpg"
@@ -6374,26 +5540,16 @@
 		},
 		{
 			"id": 101927,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "애쉬 래드 2: 황금성을 찾아서",
 			"originalTitle": "Askeladden - I Soria Moria slott",
 			"englishTitle": "The Ash Lad: In Search of the Golden Castle",
 			"poster": "img-poster-101927.webp",
 			"backdrop": "https://image.tmdb.org/t/p/w1280/jG6bfsahRPUQhXJcBrJrnWnK2BQ.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/19/180b9fd3-07d3-4183-8fde-3b8fc673efca.png",
-			"genre": [
-				"어드벤처",
-				"판타지"
-			],
-			"platform": [
-				"wavve",
-				"watcha"
-			],
-			"country": [
-				"노르웨이"
-			],
+			"genre": ["어드벤처", "판타지"],
+			"platform": ["wavve", "watcha"],
+			"country": ["노르웨이"],
 			"keyword": [],
 			"ageRating": "12",
 			"releaseYear": 2019,
@@ -6448,9 +5604,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-101927.webp"
-				],
+				"posters": ["img-poster-101927.webp"],
 				"videos": [],
 				"images": []
 			},
@@ -6489,25 +5643,16 @@
 		},
 		{
 			"id": 103198,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "윌 유 매리",
 			"originalTitle": null,
 			"englishTitle": "Will You Marry",
 			"poster": "img-poster-103198.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202612/18/c7141391-c7e1-47c6-bb71-4f0fe4cf8a96.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202602/19/b9dc7a5c-b578-4c6e-aca2-acbb7895003f.webp",
-			"genre": [
-				"서사/드라마",
-				"코미디"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"필리핀"
-			],
+			"genre": ["서사/드라마", "코미디"],
+			"platform": ["netflix"],
+			"country": ["필리핀"],
 			"keyword": [],
 			"ageRating": "12",
 			"releaseYear": 2021,
@@ -6538,9 +5683,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-103198.webp"
-				],
+				"posters": ["img-poster-103198.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202612/18/c7141391-c7e1-47c6-bb71-4f0fe4cf8a96.jpg"
@@ -6557,24 +5700,16 @@
 		},
 		{
 			"id": 139809,
-			"type": [
-				"애니메이션"
-			],
+			"type": ["애니메이션"],
 			"title": "포켓몬 Kids TV",
 			"originalTitle": null,
 			"englishTitle": "Pokemon Kids TV",
 			"poster": "img-poster-139809.jpg",
 			"backdrop": null,
 			"titleLogo": null,
-			"genre": [
-				"키즈"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"일본"
-			],
+			"genre": ["키즈"],
+			"platform": ["netflix"],
+			"country": ["일본"],
 			"keyword": [],
 			"ageRating": "all",
 			"releaseYear": 2024,
@@ -6598,9 +5733,7 @@
 			"contentGuide": null,
 			"people": [],
 			"media": {
-				"posters": [
-					"img-poster-139809.jpg"
-				],
+				"posters": ["img-poster-139809.jpg"],
 				"videos": [],
 				"images": []
 			},
@@ -6615,34 +5748,17 @@
 		},
 		{
 			"id": 44907,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "러브 인 맨하탄",
 			"originalTitle": "Maid In Manhattan",
 			"englishTitle": "Maid In Manhattan",
 			"poster": "img-poster-44907.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202312/15/fc2756c7-7af9-4ee7-93f1-469f3a13825c.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202602/04/89f7054a-df85-42c4-a72e-9fd3a949ceec.png",
-			"genre": [
-				"멜로/로맨스",
-				"서사/드라마",
-				"코미디"
-			],
-			"platform": [
-				"coupang-play",
-				"wavve",
-				"apple-tv"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"신분을넘은사랑",
-				"싱글맘",
-				"호텔직원",
-				"정체은폐"
-			],
+			"genre": ["멜로/로맨스", "서사/드라마", "코미디"],
+			"platform": ["coupang-play", "wavve", "apple-tv"],
+			"country": ["미국"],
+			"keyword": ["신분을넘은사랑", "싱글맘", "호텔직원", "정체은폐"],
 			"ageRating": "12",
 			"releaseYear": 2002,
 			"releaseDate": "2003-03-21",
@@ -6714,9 +5830,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-44907.jpg"
-				],
+				"posters": ["img-poster-44907.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202312/15/fc2756c7-7af9-4ee7-93f1-469f3a13825c.jpeg",
@@ -6755,35 +5869,17 @@
 		},
 		{
 			"id": 44984,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "트리플 엑스",
 			"originalTitle": "xXx",
 			"englishTitle": "xXx",
 			"poster": "img-poster-44984.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202312/17/7ebcd6e9-1279-4ad4-9b69-72b55a43fc15.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/0e6ab9fe-90c5-4c7c-8156-1316cc5f83d7.png",
-			"genre": [
-				"스릴러",
-				"액션",
-				"어드벤처"
-			],
-			"platform": [
-				"coupang-play",
-				"wavve",
-				"apple-tv"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"운동선수",
-				"비밀요원",
-				"잠입",
-				"반영웅",
-				"첩보전"
-			],
+			"genre": ["스릴러", "액션", "어드벤처"],
+			"platform": ["coupang-play", "wavve", "apple-tv"],
+			"country": ["미국"],
+			"keyword": ["운동선수", "비밀요원", "잠입", "반영웅", "첩보전"],
 			"ageRating": "12",
 			"releaseYear": 2002,
 			"releaseDate": "2002-10-01",
@@ -6855,9 +5951,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-44984.jpg"
-				],
+				"posters": ["img-poster-44984.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202312/17/7ebcd6e9-1279-4ad4-9b69-72b55a43fc15.jpeg",
@@ -6902,36 +5996,17 @@
 		},
 		{
 			"id": 45056,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "블랙 호크 다운",
 			"originalTitle": "Black Hawk Down",
 			"englishTitle": "Black Hawk Down",
 			"poster": "img-poster-45056.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/c31b9a8c-be31-42ac-83e8-a92eca79694b.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/021509f3-7e5c-4023-9aef-fc92e31157fa.png",
-			"genre": [
-				"서사/드라마",
-				"액션"
-			],
-			"platform": [
-				"coupang-play",
-				"wavve",
-				"apple-tv"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"시가전",
-				"군인",
-				"실화기반",
-				"생존",
-				"전우애",
-				"숨막히는",
-				"잔혹한"
-			],
+			"genre": ["서사/드라마", "액션"],
+			"platform": ["coupang-play", "wavve", "apple-tv"],
+			"country": ["미국"],
+			"keyword": ["시가전", "군인", "실화기반", "생존", "전우애", "숨막히는", "잔혹한"],
 			"ageRating": "15",
 			"releaseYear": 2002,
 			"releaseDate": "2002-02-01",
@@ -7003,9 +6078,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-45056.jpg"
-				],
+				"posters": ["img-poster-45056.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/c31b9a8c-be31-42ac-83e8-a92eca79694b.jpg",
@@ -7050,36 +6123,17 @@
 		},
 		{
 			"id": 46775,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "화이트 칙스",
 			"originalTitle": "White Chicks",
 			"englishTitle": "White Chicks",
 			"poster": "img-poster-46775.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/f203a117-72ea-4bb4-b66a-19bda103e48c.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/2cba69e9-bae6-46ca-a7a5-edaae04d8f98.png",
-			"genre": [
-				"코미디"
-			],
-			"platform": [
-				"coupang-play",
-				"netflix",
-				"wavve",
-				"apple-tv"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"잠입",
-				"FBI요원",
-				"정체은폐",
-				"경호",
-				"형제자매",
-				"유머러스한",
-				"경쾌한"
-			],
+			"genre": ["코미디"],
+			"platform": ["coupang-play", "netflix", "wavve", "apple-tv"],
+			"country": ["미국"],
+			"keyword": ["잠입", "FBI요원", "정체은폐", "경호", "형제자매", "유머러스한", "경쾌한"],
 			"ageRating": "15",
 			"releaseYear": 2004,
 			"releaseDate": "2004-11-17",
@@ -7145,9 +6199,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-46775.jpg"
-				],
+				"posters": ["img-poster-46775.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/f203a117-72ea-4bb4-b66a-19bda103e48c.jpg",
@@ -7198,37 +6250,17 @@
 		},
 		{
 			"id": 77518,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "럭키 몬스터",
 			"originalTitle": "럭키 몬스터",
 			"englishTitle": "Lucky Monster",
 			"poster": "img-poster-77518.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/58cea362-e7f0-4fba-a0d0-b9a1490c716b.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/9ee79f0e-ebac-43c0-802b-1b5e063861f3.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"wavve",
-				"tving",
-				"watcha"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"빚쟁이",
-				"복권당첨",
-				"환청",
-				"세일즈맨",
-				"부부",
-				"불안한",
-				"기괴한",
-				"잔혹한",
-				"유머러스한"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["wavve", "tving", "watcha"],
+			"country": ["한국"],
+			"keyword": ["빚쟁이", "복권당첨", "환청", "세일즈맨", "부부", "불안한", "기괴한", "잔혹한", "유머러스한"],
 			"ageRating": "19",
 			"releaseYear": 2020,
 			"releaseDate": "2020-12-03",
@@ -7303,9 +6335,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-77518.webp"
-				],
+				"posters": ["img-poster-77518.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -7350,26 +6380,16 @@
 		},
 		{
 			"id": 87797,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "토미리스: 전쟁의 여신",
 			"originalTitle": "Томирис",
 			"englishTitle": "The Legend of Tomiris",
 			"poster": "img-poster-87797.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/4e88b10f-0512-431c-a7da-aef05a61876b.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/664ba367-9d6e-4962-ab7e-19b84b752363.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"wavve",
-				"tving",
-				"watcha"
-			],
-			"country": [
-				"카자흐스탄"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["wavve", "tving", "watcha"],
+			"country": ["카자흐스탄"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2019,
@@ -7400,9 +6420,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-87797.webp"
-				],
+				"posters": ["img-poster-87797.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/4e88b10f-0512-431c-a7da-aef05a61876b.jpg"
@@ -7437,24 +6455,16 @@
 		},
 		{
 			"id": 92379,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "굿바이 엠마뉴엘",
 			"originalTitle": null,
 			"englishTitle": "Goodbye Emmanuelle",
 			"poster": "img-poster-92379.jpg",
 			"backdrop": null,
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/bda747dc-4f01-4b4c-a84f-3114a62981a0.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"watcha"
-			],
-			"country": [
-				"프랑스"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["watcha"],
+			"country": ["프랑스"],
 			"keyword": [],
 			"ageRating": "19",
 			"releaseYear": 1977,
@@ -7485,9 +6495,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-92379.jpg"
-				],
+				"posters": ["img-poster-92379.jpg"],
 				"videos": [],
 				"images": []
 			},
@@ -7502,33 +6510,16 @@
 		},
 		{
 			"id": 116146,
-			"type": [
-				"애니메이션",
-				"영화"
-			],
+			"type": ["애니메이션", "영화"],
 			"title": "극장판 뽀로로와 친구들: 바이러스를 없애줘!",
 			"originalTitle": "극장판 뽀로로와 친구들: 바이러스를 없애줘!",
 			"englishTitle": "Pororo and Friends: Virus Busters",
 			"poster": "img-poster-116146.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/dac11f61-2411-44df-bcc3-7a60b77ae5e6.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/19/69312c96-d89a-4f04-9420-04f2c542673c.png",
-			"genre": [
-				"애니메이션",
-				"어드벤처",
-				"코미디",
-				"키즈"
-			],
-			"platform": [
-				"netflix",
-				"watcha",
-				"laftel",
-				"tving",
-				"coupang-play",
-				"wavve"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["애니메이션", "어드벤처", "코미디", "키즈"],
+			"platform": ["netflix", "watcha", "laftel", "tving", "coupang-play", "wavve"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "all",
 			"releaseYear": 2022,
@@ -7604,9 +6595,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-116146.webp"
-				],
+				"posters": ["img-poster-116146.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -7693,28 +6682,16 @@
 		},
 		{
 			"id": 122869,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "토미리스: 전쟁의 여신 리덕스",
 			"originalTitle": "Tomiris",
 			"englishTitle": "The Legend of Tomiris Redux",
 			"poster": "img-poster-122869.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202612/09/6a54c874-d5a3-47a9-bb86-e526da81f650.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/09/9293c289-07a7-454c-92e9-6f9630b931f0.png",
-			"genre": [
-				"서사/드라마",
-				"액션"
-			],
-			"platform": [
-				"tving",
-				"coupang-play",
-				"wavve",
-				"watcha"
-			],
-			"country": [
-				"카자흐스탄"
-			],
+			"genre": ["서사/드라마", "액션"],
+			"platform": ["tving", "coupang-play", "wavve", "watcha"],
+			"country": ["카자흐스탄"],
 			"keyword": [],
 			"ageRating": "12",
 			"releaseYear": 2019,
@@ -7787,9 +6764,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-122869.jpg"
-				],
+				"posters": ["img-poster-122869.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202612/09/6a54c874-d5a3-47a9-bb86-e526da81f650.jpg",
@@ -7846,40 +6821,17 @@
 		},
 		{
 			"id": 126291,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "보이 킬스 월드",
 			"originalTitle": "Boy Kills World",
 			"englishTitle": "Boy Kills World",
 			"poster": "img-poster-126291.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202510/14/8d2d3adc-ea31-4c73-a906-5589d6fda269.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/19/0a4dfc17-2adf-4695-b607-9050f284a54f.png",
-			"genre": [
-				"SF",
-				"액션",
-				"어드벤처",
-				"코미디",
-				"판타지"
-			],
-			"platform": [
-				"wavve",
-				"coupang-play",
-				"watcha",
-				"apple-tv"
-			],
-			"country": [
-				"독일",
-				"미국",
-				"남아프리카공화국"
-			],
-			"keyword": [
-				"살인병기",
-				"복수",
-				"디스토피아",
-				"청각장애",
-				"사제관계"
-			],
+			"genre": ["SF", "액션", "어드벤처", "코미디", "판타지"],
+			"platform": ["wavve", "coupang-play", "watcha", "apple-tv"],
+			"country": ["독일", "미국", "남아프리카공화국"],
+			"keyword": ["살인병기", "복수", "디스토피아", "청각장애", "사제관계"],
 			"ageRating": "19",
 			"releaseYear": 2024,
 			"releaseDate": "2025-10-16",
@@ -7960,9 +6912,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-126291.webp"
-				],
+				"posters": ["img-poster-126291.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202510/14/8d2d3adc-ea31-4c73-a906-5589d6fda269.jpeg",
@@ -8019,29 +6969,16 @@
 		},
 		{
 			"id": 147567,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "잠입: 클라라와 도둑들",
 			"originalTitle": "缉盗",
 			"englishTitle": "Never a Thief",
 			"poster": "img-poster-147567.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202511/20/9d5e8c0a-3059-4566-82f9-b4caf4711eaf.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/22/cc26d225-b3f6-441f-9437-90b5a262501b.png",
-			"genre": [
-				"범죄",
-				"액션"
-			],
-			"platform": [
-				"watcha",
-				"coupang-play",
-				"wavve",
-				"tving"
-			],
-			"country": [
-				"중국",
-				"홍콩"
-			],
+			"genre": ["범죄", "액션"],
+			"platform": ["watcha", "coupang-play", "wavve", "tving"],
+			"country": ["중국", "홍콩"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2025,
@@ -8102,9 +7039,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-147567.webp"
-				],
+				"posters": ["img-poster-147567.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -8173,27 +7108,16 @@
 		},
 		{
 			"id": 147799,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "젊은 날의 초상",
 			"originalTitle": "Kindling",
 			"englishTitle": "Kindling",
 			"poster": "img-poster-147799.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202511/12/d98344f7-fea1-48ec-952e-9af872676e93.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/19/e9419cfc-bbbd-490b-bb42-1e171ede5b66.png",
-			"genre": [
-				"멜로/로맨스",
-				"서사/드라마"
-			],
-			"platform": [
-				"wavve",
-				"coupang-play",
-				"watcha"
-			],
-			"country": [
-				"영국"
-			],
+			"genre": ["멜로/로맨스", "서사/드라마"],
+			"platform": ["wavve", "coupang-play", "watcha"],
+			"country": ["영국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2023,
@@ -8254,9 +7178,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-147799.jpg"
-				],
+				"posters": ["img-poster-147799.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202511/12/d98344f7-fea1-48ec-952e-9af872676e93.jpeg"
@@ -8303,33 +7225,17 @@
 		},
 		{
 			"id": 73838,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "낸시 드류 앤드 더 히든 스테어케이스",
 			"originalTitle": "Nancy Drew and the Hidden Staircase",
 			"englishTitle": "Nancy Drew and the Hidden Staircase",
 			"poster": "img-poster-73838.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/66b5cb83-fdf8-4d83-9a59-26284af8ab41.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/22/407172c0-ffd5-4fa3-beae-00e598c9dfb0.png",
-			"genre": [
-				"미스터리",
-				"서사/드라마"
-			],
-			"platform": [
-				"netflix",
-				"coupang-play"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"소녀탐정",
-				"미스터리",
-				"소설원작",
-				"귀신",
-				"아빠와딸"
-			],
+			"genre": ["미스터리", "서사/드라마"],
+			"platform": ["netflix", "coupang-play"],
+			"country": ["미국"],
+			"keyword": ["소녀탐정", "미스터리", "소설원작", "귀신", "아빠와딸"],
 			"ageRating": "12",
 			"releaseYear": 2019,
 			"releaseDate": null,
@@ -8383,9 +7289,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-73838.jpg"
-				],
+				"posters": ["img-poster-73838.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/66b5cb83-fdf8-4d83-9a59-26284af8ab41.jpeg",
@@ -8415,26 +7319,16 @@
 		},
 		{
 			"id": 128042,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "록시",
 			"originalTitle": "Welcome Home, Roxy Carmichael",
 			"englishTitle": "Welcome Home, Roxy Carmichael",
 			"poster": "img-poster-128042.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202310/10/e5c08dff-f179-48f5-ac7d-14b48840e24e.jpeg",
 			"titleLogo": null,
-			"genre": [
-				"서사/드라마",
-				"코미디"
-			],
-			"platform": [
-				"watcha"
-			],
-			"country": [
-				"영국",
-				"미국"
-			],
+			"genre": ["서사/드라마", "코미디"],
+			"platform": ["watcha"],
+			"country": ["영국", "미국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 1990,
@@ -8501,9 +7395,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-128042.jpg"
-				],
+				"posters": ["img-poster-128042.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202310/10/e5c08dff-f179-48f5-ac7d-14b48840e24e.jpeg",
@@ -8521,28 +7413,16 @@
 		},
 		{
 			"id": 130151,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "러브 데스티니 시즌2",
 			"originalTitle": null,
 			"englishTitle": "Love Destiny Season 2",
 			"poster": "img-poster-130151.webp",
 			"backdrop": null,
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/19/735fe784-250d-4ce1-aa45-1bbdf1eecaa6.png",
-			"genre": [
-				"멜로/로맨스",
-				"서사/드라마",
-				"코미디"
-			],
-			"platform": [
-				"wavve",
-				"watcha",
-				"tving"
-			],
-			"country": [
-				"태국"
-			],
+			"genre": ["멜로/로맨스", "서사/드라마", "코미디"],
+			"platform": ["wavve", "watcha", "tving"],
+			"country": ["태국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2023,
@@ -8603,9 +7483,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-130151.webp"
-				],
+				"posters": ["img-poster-130151.webp"],
 				"videos": [],
 				"images": []
 			},
@@ -8632,25 +7510,16 @@
 		},
 		{
 			"id": 148928,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "청년 김대건",
 			"originalTitle": "청년 김대건",
 			"englishTitle": null,
 			"poster": "img-poster-148928.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202512/18/29ab742a-784b-4c02-a483-1737af618643.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/19/12b07312-b9a0-4a3e-95dd-e960c7535003.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"tving",
-				"wavve"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["tving", "wavve"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2025,
@@ -8711,9 +7580,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-148928.webp"
-				],
+				"posters": ["img-poster-148928.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202512/18/29ab742a-784b-4c02-a483-1737af618643.jpeg",
@@ -8740,30 +7607,17 @@
 		},
 		{
 			"id": 157023,
-			"type": [
-				"애니메이션"
-			],
+			"type": ["애니메이션"],
 			"title": "디즈니 트위스티드 원더랜드: 애니메이션 - 에피소드 오브 사바나클로",
 			"originalTitle": "ディズニー ツイステッドワンダーランド ザ アニメーション",
 			"englishTitle": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
 			"poster": "img-poster-157023.webp",
 			"backdrop": "img-still-157023-01.webp",
 			"titleLogo": "img-title-logo-157023.png",
-			"genre": [
-				"액션",
-				"판타지"
-			],
-			"platform": [
-				"disney-plus"
-			],
-			"country": [
-				"일본"
-			],
-			"keyword": [
-				"게임원작",
-				"미스터리사고",
-				"마법사"
-			],
+			"genre": ["액션", "판타지"],
+			"platform": ["disney-plus"],
+			"country": ["일본"],
+			"keyword": ["게임원작", "미스터리사고", "마법사"],
 			"ageRating": "12",
 			"releaseYear": 2026,
 			"releaseDate": null,
@@ -8817,14 +7671,9 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-157023.webp"
-				],
+				"posters": ["img-poster-157023.webp"],
 				"videos": [],
-				"images": [
-					"img-still-157023-01.webp",
-					"img-still-157023-02.webp"
-				]
+				"images": ["img-still-157023-01.webp", "img-still-157023-02.webp"]
 			},
 			"offers": [
 				{
@@ -8837,24 +7686,16 @@
 		},
 		{
 			"id": 157133,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "이상해서 특별한 동물들",
 			"originalTitle": "Animal Oddballs",
 			"englishTitle": "Animal Oddballs",
 			"poster": "img-poster-157133.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202612/17/0172e7f2-8f63-4aca-9f7a-1d484828a953.png",
 			"titleLogo": null,
-			"genre": [
-				"다큐멘터리"
-			],
-			"platform": [
-				"disney-plus"
-			],
-			"country": [
-				"미국"
-			],
+			"genre": ["다큐멘터리"],
+			"platform": ["disney-plus"],
+			"country": ["미국"],
 			"keyword": [],
 			"ageRating": "12",
 			"releaseYear": 2026,
@@ -8885,9 +7726,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-157133.webp"
-				],
+				"posters": ["img-poster-157133.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202612/17/0172e7f2-8f63-4aca-9f7a-1d484828a953.png",
@@ -8905,25 +7744,16 @@
 		},
 		{
 			"id": 156464,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "트래커 시즌 4",
 			"originalTitle": "Tracker",
 			"englishTitle": "Tracker",
 			"poster": "img-poster-156464.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202611/19/aa91d34b-ce58-490f-9aad-edc2135f5a68.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202611/19/b652b12d-d6ad-406d-bf34-9a0adf97e707.png",
-			"genre": [
-				"범죄",
-				"서사/드라마"
-			],
-			"platform": [
-				"disney-plus"
-			],
-			"country": [
-				"미국"
-			],
+			"genre": ["범죄", "서사/드라마"],
+			"platform": ["disney-plus"],
+			"country": ["미국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2026,
@@ -8960,9 +7790,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-156464.webp"
-				],
+				"posters": ["img-poster-156464.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202611/19/aa91d34b-ce58-490f-9aad-edc2135f5a68.jpg"
@@ -8979,24 +7807,16 @@
 		},
 		{
 			"id": 157166,
-			"type": [
-				"시사/교양"
-			],
+			"type": ["시사/교양"],
 			"title": "이쿠타 리라 하이스쿨 뮤지컬 여행기",
 			"originalTitle": "幾田りら DREAMS & MEMORIES",
 			"englishTitle": "Lilas Dreams & Memories",
 			"poster": "img-poster-157166.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202612/22/859ffe5f-f542-48a8-a0ab-dd2cf4e559b1.png",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/18/b9b181af-5a68-4737-9bba-a66b183dd7bb.png",
-			"genre": [
-				"다큐멘터리"
-			],
-			"platform": [
-				"disney-plus"
-			],
-			"country": [
-				"일본"
-			],
+			"genre": ["다큐멘터리"],
+			"platform": ["disney-plus"],
+			"country": ["일본"],
 			"keyword": [],
 			"ageRating": "all",
 			"releaseYear": 2026,
@@ -9027,9 +7847,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-157166.webp"
-				],
+				"posters": ["img-poster-157166.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202612/22/859ffe5f-f542-48a8-a0ab-dd2cf4e559b1.png"
@@ -9046,32 +7864,17 @@
 		},
 		{
 			"id": 46499,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "리플레이스먼트 킬러",
 			"originalTitle": "The Replacement Killers",
 			"englishTitle": "The Replacement Killers",
 			"poster": "img-poster-46499.jpg",
 			"backdrop": "img-still-46499-01.jpg",
 			"titleLogo": "img-title-logo-46499.png",
-			"genre": [
-				"액션"
-			],
-			"platform": [
-				"netflix",
-				"wavve",
-				"coupang-play"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"킬러",
-				"청부살인",
-				"쫓는자와쫓기는자",
-				"위조전문가"
-			],
+			"genre": ["액션"],
+			"platform": ["netflix", "wavve", "coupang-play"],
+			"country": ["미국"],
+			"keyword": ["킬러", "청부살인", "쫓는자와쫓기는자", "위조전문가"],
 			"ageRating": "19",
 			"releaseYear": 1998,
 			"releaseDate": "1998-01-24",
@@ -9131,13 +7934,9 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-46499.jpg"
-				],
+				"posters": ["img-poster-46499.jpg"],
 				"videos": [],
-				"images": [
-					"img-still-46499-01.jpg"
-				]
+				"images": ["img-still-46499-01.jpg"]
 			},
 			"offers": [
 				{
@@ -9174,31 +7973,17 @@
 		},
 		{
 			"id": 157058,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "젬스타",
 			"originalTitle": "Zemsta",
 			"englishTitle": null,
 			"poster": "img-poster-157058.webp",
 			"backdrop": "img-still-157058-01.jpg",
 			"titleLogo": "img-title-logo-157058.png",
-			"genre": [
-				"멜로/로맨스",
-				"코미디"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"폴란드"
-			],
-			"keyword": [
-				"복수극",
-				"여자들의우정",
-				"불륜",
-				"자기수용"
-			],
+			"genre": ["멜로/로맨스", "코미디"],
+			"platform": ["netflix"],
+			"country": ["폴란드"],
+			"keyword": ["복수극", "여자들의우정", "불륜", "자기수용"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": null,
@@ -9240,13 +8025,9 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-157058.webp"
-				],
+				"posters": ["img-poster-157058.webp"],
 				"videos": [],
-				"images": [
-					"img-still-157058-01.jpg"
-				]
+				"images": ["img-still-157058-01.jpg"]
 			},
 			"offers": [
 				{
@@ -9259,38 +8040,17 @@
 		},
 		{
 			"id": 38343,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "탑건",
 			"originalTitle": "Top Gun",
 			"englishTitle": "Top Gun",
 			"poster": "img-poster-38343.jpg",
 			"backdrop": "img-still-38343-01.jpg",
 			"titleLogo": "img-title-logo-38343.png",
-			"genre": [
-				"서사/드라마",
-				"액션"
-			],
-			"platform": [
-				"netflix",
-				"wavve",
-				"apple-tv",
-				"coupang-play"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"전투기조종사",
-				"공중전",
-				"냉전시대",
-				"숙명의라이벌",
-				"전우애",
-				"짜릿한",
-				"설레는",
-				"경쾌한"
-			],
+			"genre": ["서사/드라마", "액션"],
+			"platform": ["netflix", "wavve", "apple-tv", "coupang-play"],
+			"country": ["미국"],
+			"keyword": ["전투기조종사", "공중전", "냉전시대", "숙명의라이벌", "전우애", "짜릿한", "설레는", "경쾌한"],
 			"ageRating": "15",
 			"releaseYear": 1986,
 			"releaseDate": "1987-12-19",
@@ -9371,9 +8131,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-38343.jpg"
-				],
+				"posters": ["img-poster-38343.jpg"],
 				"videos": [
 					{
 						"title": null,
@@ -9436,37 +8194,17 @@
 		},
 		{
 			"id": 76722,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "탑건: 매버릭",
 			"originalTitle": "Top Gun: Maverick",
 			"englishTitle": "Top Gun: Maverick",
 			"poster": "img-poster-76722.webp",
 			"backdrop": "img-still-76722-01.webp",
 			"titleLogo": "img-title-logo-76722.png",
-			"genre": [
-				"서사/드라마",
-				"액션"
-			],
-			"platform": [
-				"netflix",
-				"apple-tv",
-				"wavve",
-				"coupang-play"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"파일럿",
-				"공중전",
-				"교관",
-				"멘토멘티",
-				"짜릿한",
-				"감동적인",
-				"숨막히는"
-			],
+			"genre": ["서사/드라마", "액션"],
+			"platform": ["netflix", "apple-tv", "wavve", "coupang-play"],
+			"country": ["미국"],
+			"keyword": ["파일럿", "공중전", "교관", "멘토멘티", "짜릿한", "감동적인", "숨막히는"],
 			"ageRating": "12",
 			"releaseYear": 2022,
 			"releaseDate": "2022-06-22",
@@ -9547,9 +8285,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-76722.webp"
-				],
+				"posters": ["img-poster-76722.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -9632,39 +8368,17 @@
 		},
 		{
 			"id": 144327,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "드라큘라: 러브 테일",
 			"originalTitle": "Dracula: A Love Tale",
 			"englishTitle": "Dracula: A Love Tale",
 			"poster": "img-poster-144327.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202607/13/96a26905-28f0-40b1-a704-4aa96cc37492.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202606/29/8ab1a8f0-7e90-4b37-866e-3b8b637606f7.png",
-			"genre": [
-				"공포(호러)",
-				"서사/드라마",
-				"판타지"
-			],
-			"platform": [
-				"watcha",
-				"coupang-play",
-				"wavve"
-			],
-			"country": [
-				"영국",
-				"프랑스"
-			],
-			"keyword": [
-				"비극적로맨스",
-				"뱀파이어",
-				"금지된사랑",
-				"불로불사",
-				"19세기",
-				"가슴아픈",
-				"설레는",
-				"광기어린"
-			],
+			"genre": ["공포(호러)", "서사/드라마", "판타지"],
+			"platform": ["watcha", "coupang-play", "wavve"],
+			"country": ["영국", "프랑스"],
+			"keyword": ["비극적로맨스", "뱀파이어", "금지된사랑", "불로불사", "19세기", "가슴아픈", "설레는", "광기어린"],
 			"ageRating": "15",
 			"releaseYear": 2025,
 			"releaseDate": "2026-08-26",
@@ -9739,9 +8453,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-144327.webp"
-				],
+				"posters": ["img-poster-144327.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -9798,32 +8510,17 @@
 		},
 		{
 			"id": 155171,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "보통의 아이",
 			"originalTitle": "ふつうの子ども",
 			"englishTitle": null,
 			"poster": "img-poster-155171.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202609/29/f616287b-bef5-4b1b-8f1d-631d1bff4c1d.webp",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202609/30/c7cb29a7-d155-4b12-b118-37c5c6b70f33.webp",
-			"genre": [
-				"코미디"
-			],
-			"platform": [
-				"watcha",
-				"coupang-play",
-				"wavve"
-			],
-			"country": [
-				"일본"
-			],
-			"keyword": [
-				"초등학생",
-				"성장",
-				"짝사랑",
-				"삼각관계"
-			],
+			"genre": ["코미디"],
+			"platform": ["watcha", "coupang-play", "wavve"],
+			"country": ["일본"],
+			"keyword": ["초등학생", "성장", "짝사랑", "삼각관계"],
 			"ageRating": "all",
 			"releaseYear": 2025,
 			"releaseDate": null,
@@ -9889,9 +8586,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-155171.webp"
-				],
+				"posters": ["img-poster-155171.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202609/29/f616287b-bef5-4b1b-8f1d-631d1bff4c1d.webp",
@@ -9942,24 +8637,16 @@
 		},
 		{
 			"id": 156910,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "가브리엘 이글레시아스: 텍사스 플러피",
 			"originalTitle": null,
 			"englishTitle": "Gabriel Iglesias: Lone Star Fluffy",
 			"poster": "https://image.tmdb.org/t/p/w780/kZpPVfPFPVl83ucJz3qGzf49WRK.jpg",
 			"backdrop": null,
 			"titleLogo": null,
-			"genre": [
-				"코미디"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"미국"
-			],
+			"genre": ["코미디"],
+			"platform": ["netflix"],
+			"country": ["미국"],
 			"keyword": [],
 			"ageRating": "19",
 			"releaseYear": 2026,
@@ -9996,9 +8683,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"https://image.tmdb.org/t/p/w780/kZpPVfPFPVl83ucJz3qGzf49WRK.jpg"
-				],
+				"posters": ["https://image.tmdb.org/t/p/w780/kZpPVfPFPVl83ucJz3qGzf49WRK.jpg"],
 				"videos": [],
 				"images": []
 			},
@@ -10013,31 +8698,17 @@
 		},
 		{
 			"id": 157131,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "우린 아직 미완성",
 			"originalTitle": "अधूरे हम अधूरे तुम",
 			"englishTitle": "Adhure Hum Adhure Tum",
 			"poster": "img-poster-157131.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202612/18/a421ac2b-45ec-4890-8a5a-25da15ba6119.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/17/f8f8b5fd-a96d-4524-8f22-894fbc6550ff.png",
-			"genre": [
-				"멜로/로맨스",
-				"코미디"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"인도"
-			],
-			"keyword": [
-				"불륜",
-				"운동선수",
-				"코치",
-				"크리켓"
-			],
+			"genre": ["멜로/로맨스", "코미디"],
+			"platform": ["netflix"],
+			"country": ["인도"],
+			"keyword": ["불륜", "운동선수", "코치", "크리켓"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-12-24",
@@ -10103,9 +8774,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-157131.webp"
-				],
+				"posters": ["img-poster-157131.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202612/18/a421ac2b-45ec-4890-8a5a-25da15ba6119.jpg"
@@ -10122,30 +8791,17 @@
 		},
 		{
 			"id": 147898,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "크로스 2",
 			"originalTitle": "크로스 2",
 			"englishTitle": "MISSION: CROSS 2",
 			"poster": "img-poster-147898.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202601/21/16abd54e-5bb9-4b08-be00-961141cfe186.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/22/428075a1-627a-4870-98a1-0282ceda0733.png",
-			"genre": [
-				"액션"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"부부",
-				"전직요원",
-				"형사",
-				"문화재밀반출"
-			],
+			"genre": ["액션"],
+			"platform": ["netflix"],
+			"country": ["한국"],
+			"keyword": ["부부", "전직요원", "형사", "문화재밀반출"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-12-25",
@@ -10246,24 +8902,16 @@
 		},
 		{
 			"id": 156429,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "아쿠아맨",
 			"originalTitle": "アクアマン",
 			"englishTitle": "Aquaman",
 			"poster": "img-poster-156429.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202611/17/633e3a5a-92d2-4b53-be7f-7f55c8f7c59d.webp",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/18/776544b2-9545-4374-84ab-b536e59a376e.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"wavve"
-			],
-			"country": [
-				"일본"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["wavve"],
+			"country": ["일본"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2026,
@@ -10312,9 +8960,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-156429.webp"
-				],
+				"posters": ["img-poster-156429.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202611/17/633e3a5a-92d2-4b53-be7f-7f55c8f7c59d.webp"
@@ -10331,32 +8977,17 @@
 		},
 		{
 			"id": 156928,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "너의 그라운드",
 			"originalTitle": "너의 그라운드",
 			"englishTitle": "Your Ground",
 			"poster": "img-poster-156928.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202612/08/ac08b76b-1633-47f6-833d-b319eb4bca64.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/08/3a2f6b2a-27b1-4b76-be00-885880a9a103.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"tving",
-				"wavve"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"운동선수",
-				"스포츠",
-				"에이전트",
-				"재기",
-				"신분을넘은사랑"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["tving", "wavve"],
+			"country": ["한국"],
+			"keyword": ["운동선수", "스포츠", "에이전트", "재기", "신분을넘은사랑"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": null,
@@ -10416,9 +9047,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-156928.webp"
-				],
+				"posters": ["img-poster-156928.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202612/08/ac08b76b-1633-47f6-833d-b319eb4bca64.jpg"
@@ -10441,31 +9070,17 @@
 		},
 		{
 			"id": 156835,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "더 킹스 트러스트",
 			"originalTitle": "The Trust",
 			"englishTitle": "The King, His Trust and Me",
 			"poster": "img-poster-156835.webp",
 			"backdrop": "https://image.tmdb.org/t/p/w1280/aWMl2Rg6CSirhiEHpL4knp6gJAk.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/07/8f646b66-88f5-413d-b462-dc09422fd2d9.png",
-			"genre": [
-				"다큐멘터리"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"미국",
-				"영국"
-			],
-			"keyword": [
-				"청년자립지원",
-				"인생역전",
-				"자선가",
-				"실화기반"
-			],
+			"genre": ["다큐멘터리"],
+			"platform": ["netflix"],
+			"country": ["미국", "영국"],
+			"keyword": ["청년자립지원", "인생역전", "자선가", "실화기반"],
 			"ageRating": "12",
 			"releaseYear": 2026,
 			"releaseDate": null,
@@ -10501,9 +9116,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-156835.webp"
-				],
+				"posters": ["img-poster-156835.webp"],
 				"videos": [],
 				"images": []
 			},
@@ -10518,40 +9131,17 @@
 		},
 		{
 			"id": 2050,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "다크 나이트",
 			"originalTitle": "The Dark Knight",
 			"englishTitle": "The Dark Knight",
 			"poster": "img-poster-2050.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202309/13/f91bcc41-3b72-46ec-913a-e6a99148803a.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/a9fac2b6-c94c-47f2-a247-831a48d5bfae.png",
-			"genre": [
-				"범죄",
-				"서사/드라마",
-				"스릴러",
-				"액션"
-			],
-			"platform": [
-				"netflix",
-				"wavve",
-				"apple-tv",
-				"coupang-play"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"만화원작",
-				"슈퍼히어로",
-				"사이코패스",
-				"숙명의라이벌",
-				"자경단",
-				"어두운",
-				"숨막히는",
-				"불편한"
-			],
+			"genre": ["범죄", "서사/드라마", "스릴러", "액션"],
+			"platform": ["netflix", "wavve", "apple-tv", "coupang-play"],
+			"country": ["미국"],
+			"keyword": ["만화원작", "슈퍼히어로", "사이코패스", "숙명의라이벌", "자경단", "어두운", "숨막히는", "불편한"],
 			"ageRating": "15",
 			"releaseYear": 2008,
 			"releaseDate": "2008-08-06",
@@ -10632,9 +9222,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-2050.webp"
-				],
+				"posters": ["img-poster-2050.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -10701,39 +9289,17 @@
 		},
 		{
 			"id": 5426,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "배트맨 비긴즈",
 			"originalTitle": "Batman Begins",
 			"englishTitle": "Batman Begins",
 			"poster": "img-poster-5426.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202309/13/f9d19092-1ca8-401b-a5c8-da64d5846823.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/8116f29b-0817-4e7c-9453-e70d9fca194f.png",
-			"genre": [
-				"서사/드라마",
-				"액션",
-				"어드벤처"
-			],
-			"platform": [
-				"netflix",
-				"wavve",
-				"coupang-play",
-				"apple-tv"
-			],
-			"country": [
-				"미국",
-				"영국"
-			],
-			"keyword": [
-				"슈퍼히어로",
-				"만화원작",
-				"복수",
-				"억만장자",
-				"능력각성",
-				"진중한",
-				"불안한"
-			],
+			"genre": ["서사/드라마", "액션", "어드벤처"],
+			"platform": ["netflix", "wavve", "coupang-play", "apple-tv"],
+			"country": ["미국", "영국"],
+			"keyword": ["슈퍼히어로", "만화원작", "복수", "억만장자", "능력각성", "진중한", "불안한"],
 			"ageRating": "12",
 			"releaseYear": 2005,
 			"releaseDate": "2005-06-24",
@@ -10805,9 +9371,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-5426.webp"
-				],
+				"posters": ["img-poster-5426.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -10879,24 +9443,16 @@
 		},
 		{
 			"id": 156676,
-			"type": [
-				"예능"
-			],
+			"type": ["예능"],
 			"title": "오즈 펄먼: 마음을 읽는 마술",
 			"originalTitle": "Oz Pearlman: Magic of the Mind",
 			"englishTitle": "Oz Pearlman: Magic of the Mind",
 			"poster": "img-poster-156676.webp",
 			"backdrop": "img-still-156676-01.webp",
 			"titleLogo": "img-title-logo-156676.png",
-			"genre": [
-				"스탠드업 코미디"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"미국"
-			],
+			"genre": ["스탠드업 코미디"],
+			"platform": ["netflix"],
+			"country": ["미국"],
 			"keyword": [],
 			"ageRating": "12",
 			"releaseYear": 2026,
@@ -10933,13 +9489,9 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-156676.webp"
-				],
+				"posters": ["img-poster-156676.webp"],
 				"videos": [],
-				"images": [
-					"img-still-156676-01.webp"
-				]
+				"images": ["img-still-156676-01.webp"]
 			},
 			"offers": [
 				{
@@ -10952,31 +9504,17 @@
 		},
 		{
 			"id": 156814,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "재규어: 위대한 모험",
 			"originalTitle": "Marcha das Onças",
 			"englishTitle": "March of the Jaguars",
 			"poster": "img-poster-156814.webp",
 			"backdrop": "img-still-156814-01.jpg",
 			"titleLogo": "img-title-logo-156814.png",
-			"genre": [
-				"다큐멘터리"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"브라질",
-				"프랑스"
-			],
-			"keyword": [
-				"야생동물",
-				"생존",
-				"습지",
-				"서식지파괴"
-			],
+			"genre": ["다큐멘터리"],
+			"platform": ["netflix"],
+			"country": ["브라질", "프랑스"],
+			"keyword": ["야생동물", "생존", "습지", "서식지파괴"],
 			"ageRating": "12",
 			"releaseYear": 2026,
 			"releaseDate": null,
@@ -11012,13 +9550,9 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-156814.webp"
-				],
+				"posters": ["img-poster-156814.webp"],
 				"videos": [],
-				"images": [
-					"img-still-156814-01.jpg"
-				]
+				"images": ["img-still-156814-01.jpg"]
 			},
 			"offers": [
 				{
@@ -11031,31 +9565,17 @@
 		},
 		{
 			"id": 156973,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "21일간 7대륙을 달린 남자",
 			"originalTitle": "Breaking Spencer Matthews",
 			"englishTitle": "Breaking Spencer Matthews",
 			"poster": "img-poster-156973.webp",
 			"backdrop": "img-still-156973-01.webp",
 			"titleLogo": null,
-			"genre": [
-				"다큐멘터리"
-			],
-			"platform": [
-				"disney-plus"
-			],
-			"country": [
-				"영국"
-			],
-			"keyword": [
-				"운동선수",
-				"극한도전",
-				"정체성찾기",
-				"알코올의존",
-				"상실과애도"
-			],
+			"genre": ["다큐멘터리"],
+			"platform": ["disney-plus"],
+			"country": ["영국"],
+			"keyword": ["운동선수", "극한도전", "정체성찾기", "알코올의존", "상실과애도"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": null,
@@ -11097,13 +9617,9 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-156973.webp"
-				],
+				"posters": ["img-poster-156973.webp"],
 				"videos": [],
-				"images": [
-					"img-still-156973-01.webp"
-				]
+				"images": ["img-still-156973-01.webp"]
 			},
 			"offers": [
 				{
@@ -11116,32 +9632,17 @@
 		},
 		{
 			"id": 86864,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "컨피던스 맨 JP",
 			"originalTitle": "コンフィデンスマンJP",
 			"englishTitle": "The Confidence Man JP",
 			"poster": "img-poster-86864.jpg",
 			"backdrop": "img-still-86864-01.jpg",
 			"titleLogo": "img-title-logo-86864.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"wavve",
-				"tving",
-				"disney-plus"
-			],
-			"country": [
-				"일본"
-			],
-			"keyword": [
-				"사기꾼",
-				"사기극",
-				"권선징악",
-				"가해자vs피해자"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["wavve", "tving", "disney-plus"],
+			"country": ["일본"],
+			"keyword": ["사기꾼", "사기극", "권선징악", "가해자vs피해자"],
 			"ageRating": "15",
 			"releaseYear": 2018,
 			"releaseDate": "2018-04-09",
@@ -11207,13 +9708,9 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-86864.jpg"
-				],
+				"posters": ["img-poster-86864.jpg"],
 				"videos": [],
-				"images": [
-					"img-still-86864-01.jpg"
-				]
+				"images": ["img-still-86864-01.jpg"]
 			},
 			"offers": [
 				{
@@ -11238,30 +9735,16 @@
 		},
 		{
 			"id": 91253,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "갈릴레오 시즌 2",
 			"originalTitle": "ガリレオ",
 			"englishTitle": "Galileo Season 2",
 			"poster": "img-poster-91253.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/8fa0cb51-5079-4c64-857d-d53e29d8dc4b.png",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/aa63858c-1f70-4416-95a4-448053f42a83.png",
-			"genre": [
-				"미스터리",
-				"서사/드라마",
-				"코미디"
-			],
-			"platform": [
-				"tving",
-				"wavve",
-				"watcha",
-				"netflix",
-				"disney-plus"
-			],
-			"country": [
-				"일본"
-			],
+			"genre": ["미스터리", "서사/드라마", "코미디"],
+			"platform": ["tving", "wavve", "watcha", "netflix", "disney-plus"],
+			"country": ["일본"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2013,
@@ -11328,9 +9811,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-91253.jpg"
-				],
+				"posters": ["img-poster-91253.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/8fa0cb51-5079-4c64-857d-d53e29d8dc4b.png"
@@ -11371,31 +9852,17 @@
 		},
 		{
 			"id": 94139,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "메꽃 ~ 평일 오후 3시의 연인들 ~",
 			"originalTitle": "昼顔〜平日午後3時の恋人たち〜",
 			"englishTitle": null,
 			"poster": "img-poster-94139.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/e759f51d-2fc1-40c1-84b2-4490ad3f0d41.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202611/09/cbf8180d-069e-419e-8b37-eb876559a60f.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"netflix",
-				"disney-plus"
-			],
-			"country": [
-				"일본"
-			],
-			"keyword": [
-				"불륜",
-				"주부",
-				"불륜",
-				"리메이크"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["netflix", "disney-plus"],
+			"country": ["일본"],
+			"keyword": ["불륜", "주부", "불륜", "리메이크"],
 			"ageRating": "15",
 			"releaseYear": 2014,
 			"releaseDate": null,
@@ -11467,9 +9934,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-94139.jpg"
-				],
+				"posters": ["img-poster-94139.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/e759f51d-2fc1-40c1-84b2-4490ad3f0d41.jpg"
@@ -11492,29 +9957,16 @@
 		},
 		{
 			"id": 95738,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "롱 베케이션",
 			"originalTitle": "ロングバケーション",
 			"englishTitle": "Long Vacation",
 			"poster": "img-poster-95738.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/01f5cefb-0511-498d-b31a-570770233c2e.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/cf3ea931-bf44-44d4-9bf5-f679b79e037f.png",
-			"genre": [
-				"멜로/로맨스",
-				"서사/드라마"
-			],
-			"platform": [
-				"watcha",
-				"wavve",
-				"tving",
-				"netflix",
-				"disney-plus"
-			],
-			"country": [
-				"일본"
-			],
+			"genre": ["멜로/로맨스", "서사/드라마"],
+			"platform": ["watcha", "wavve", "tving", "netflix", "disney-plus"],
+			"country": ["일본"],
 			"keyword": [
 				"동거",
 				"나이차이",
@@ -11591,9 +10043,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-95738.jpg"
-				],
+				"posters": ["img-poster-95738.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/01f5cefb-0511-498d-b31a-570770233c2e.jpeg",
@@ -11642,35 +10092,17 @@
 		},
 		{
 			"id": 106428,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "갈릴레오 시즌 1",
 			"originalTitle": "ガリレオ",
 			"englishTitle": "Galileo Season 1",
 			"poster": "img-poster-106428.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/af69cf5c-9abd-45ef-96e7-60d033313ec3.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202602/19/25f34c69-83ea-4f24-be40-baafb2142311.png",
-			"genre": [
-				"서사/드라마"
-			],
-			"platform": [
-				"tving",
-				"wavve",
-				"watcha",
-				"netflix",
-				"disney-plus"
-			],
-			"country": [
-				"일본"
-			],
-			"keyword": [
-				"과학자",
-				"천재",
-				"범죄수사",
-				"버디",
-				"형사"
-			],
+			"genre": ["서사/드라마"],
+			"platform": ["tving", "wavve", "watcha", "netflix", "disney-plus"],
+			"country": ["일본"],
+			"keyword": ["과학자", "천재", "범죄수사", "버디", "형사"],
 			"ageRating": "15",
 			"releaseYear": 2007,
 			"releaseDate": "2007-10-15",
@@ -11742,9 +10174,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-106428.jpg"
-				],
+				"posters": ["img-poster-106428.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/af69cf5c-9abd-45ef-96e7-60d033313ec3.jpg"
@@ -11785,24 +10215,16 @@
 		},
 		{
 			"id": 156939,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "말하지 못한 이야기: 자이언트의 반란",
 			"originalTitle": "Untold: One Giant Upset",
 			"englishTitle": null,
 			"poster": "img-poster-156939.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202612/22/319ce2cc-b9d4-4a09-8e69-f8b8ffad4ee5.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/22/76624d8d-24eb-49a0-9c9b-0f17e088f065.png",
-			"genre": [
-				"다큐멘터리"
-			],
-			"platform": [
-				"netflix"
-			],
-			"country": [
-				"미국"
-			],
+			"genre": ["다큐멘터리"],
+			"platform": ["netflix"],
+			"country": ["미국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2026,
@@ -11839,9 +10261,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-156939.jpg"
-				],
+				"posters": ["img-poster-156939.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202612/22/319ce2cc-b9d4-4a09-8e69-f8b8ffad4ee5.jpg"
@@ -11858,39 +10278,17 @@
 		},
 		{
 			"id": 41009,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "찰리와 초콜릿 공장",
 			"originalTitle": "Charlie And The Chocolate Factory",
 			"englishTitle": "Charlie And The Chocolate Factory",
 			"poster": "img-poster-41009.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/33a8780d-101b-4c23-bf0c-91a7b35c5fd6.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/9aadd7db-165b-48f6-834f-20def0eee69c.png",
-			"genre": [
-				"뮤지컬",
-				"어드벤처",
-				"코미디",
-				"판타지"
-			],
-			"platform": [
-				"wavve",
-				"coupang-play",
-				"apple-tv",
-				"netflix"
-			],
-			"country": [
-				"미국",
-				"영국"
-			],
-			"keyword": [
-				"괴짜",
-				"초콜릿공장",
-				"소설원작",
-				"동화적인",
-				"신비로운",
-				"유쾌한"
-			],
+			"genre": ["뮤지컬", "어드벤처", "코미디", "판타지"],
+			"platform": ["wavve", "coupang-play", "apple-tv", "netflix"],
+			"country": ["미국", "영국"],
+			"keyword": ["괴짜", "초콜릿공장", "소설원작", "동화적인", "신비로운", "유쾌한"],
 			"ageRating": "all",
 			"releaseYear": 2005,
 			"releaseDate": "2005-09-16",
@@ -11956,9 +10354,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-41009.webp"
-				],
+				"posters": ["img-poster-41009.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -12015,38 +10411,17 @@
 		},
 		{
 			"id": 149594,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "브라이드!",
 			"originalTitle": "The Bride!",
 			"englishTitle": "The Bride!",
 			"poster": "img-poster-149594.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202602/25/f29a240e-bde3-4317-91b7-a4507123210e.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/22/245b2b18-d482-4567-ab73-29de9625f165.png",
-			"genre": [
-				"SF",
-				"공포(호러)",
-				"코미디"
-			],
-			"platform": [
-				"apple-tv",
-				"wavve",
-				"coupang-play"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"도주극",
-				"괴물",
-				"창조주와피조물",
-				"금지된사랑",
-				"과학자",
-				"기괴한",
-				"혼돈스러운",
-				"강렬한"
-			],
+			"genre": ["SF", "공포(호러)", "코미디"],
+			"platform": ["apple-tv", "wavve", "coupang-play"],
+			"country": ["미국"],
+			"keyword": ["도주극", "괴물", "창조주와피조물", "금지된사랑", "과학자", "기괴한", "혼돈스러운", "강렬한"],
 			"ageRating": "19",
 			"releaseYear": 2026,
 			"releaseDate": "2026-03-04",
@@ -12121,9 +10496,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-149594.jpg"
-				],
+				"posters": ["img-poster-149594.jpg"],
 				"videos": [
 					{
 						"title": null,
@@ -12162,22 +10535,15 @@
 		},
 		{
 			"id": 151414,
-			"type": [
-				"시사/교양"
-			],
+			"type": ["시사/교양"],
 			"title": "TJB 8뉴스",
 			"originalTitle": "TJB 8뉴스",
 			"englishTitle": null,
 			"poster": "img-poster-151414.webp",
 			"backdrop": null,
 			"titleLogo": null,
-			"genre": [
-				"교양",
-				"시사"
-			],
-			"platform": [
-				"wavve"
-			],
+			"genre": ["교양", "시사"],
+			"platform": ["wavve"],
 			"country": [],
 			"keyword": [],
 			"ageRating": "all",
@@ -12202,9 +10568,7 @@
 			"contentGuide": null,
 			"people": [],
 			"media": {
-				"posters": [
-					"img-poster-151414.webp"
-				],
+				"posters": ["img-poster-151414.webp"],
 				"videos": [],
 				"images": []
 			},
@@ -12219,25 +10583,16 @@
 		},
 		{
 			"id": 152199,
-			"type": [
-				"시사/교양"
-			],
+			"type": ["시사/교양"],
 			"title": "JTV 8뉴스",
 			"originalTitle": "JTV 8뉴스",
 			"englishTitle": null,
 			"poster": "img-poster-152199.webp",
 			"backdrop": null,
 			"titleLogo": null,
-			"genre": [
-				"교양",
-				"시사"
-			],
-			"platform": [
-				"wavve"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["교양", "시사"],
+			"platform": ["wavve"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "all",
 			"releaseYear": null,
@@ -12261,9 +10616,7 @@
 			"contentGuide": null,
 			"people": [],
 			"media": {
-				"posters": [
-					"img-poster-152199.webp"
-				],
+				"posters": ["img-poster-152199.webp"],
 				"videos": [],
 				"images": []
 			},
@@ -12278,25 +10631,16 @@
 		},
 		{
 			"id": 153336,
-			"type": [
-				"시사/교양"
-			],
+			"type": ["시사/교양"],
 			"title": "TBC 8뉴스",
 			"originalTitle": "TBC 8뉴스",
 			"englishTitle": null,
 			"poster": "img-poster-153336.webp",
 			"backdrop": null,
 			"titleLogo": null,
-			"genre": [
-				"교양",
-				"시사"
-			],
-			"platform": [
-				"wavve"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["교양", "시사"],
+			"platform": ["wavve"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "all",
 			"releaseYear": 2026,
@@ -12320,9 +10664,7 @@
 			"contentGuide": null,
 			"people": [],
 			"media": {
-				"posters": [
-					"img-poster-153336.webp"
-				],
+				"posters": ["img-poster-153336.webp"],
 				"videos": [],
 				"images": []
 			},
@@ -12337,39 +10679,17 @@
 		},
 		{
 			"id": 151989,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "인시디어스: 그들이 넘어왔다",
 			"originalTitle": "Insidious: Out of the Further",
 			"englishTitle": "Insidious: Out of the Further",
 			"poster": "img-poster-151989.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202607/31/f0ff0850-8819-4b71-9da1-0acc1c732236.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202604/15/5d21d97b-1a67-438b-ae17-7134b61e9237.png",
-			"genre": [
-				"공포(호러)",
-				"스릴러"
-			],
-			"platform": [
-				"coupang-play",
-				"apple-tv",
-				"wavve",
-				"netflix"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"사후세계",
-				"초자연현상",
-				"싱글맘",
-				"모녀관계",
-				"음산한",
-				"불안한",
-				"불편한",
-				"유쾌한",
-				"가슴아픈"
-			],
+			"genre": ["공포(호러)", "스릴러"],
+			"platform": ["coupang-play", "apple-tv", "wavve", "netflix"],
+			"country": ["미국"],
+			"keyword": ["사후세계", "초자연현상", "싱글맘", "모녀관계", "음산한", "불안한", "불편한", "유쾌한", "가슴아픈"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-08-20",
@@ -12444,9 +10764,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-151989.webp"
-				],
+				"posters": ["img-poster-151989.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -12529,25 +10847,16 @@
 		},
 		{
 			"id": 153713,
-			"type": [
-				"시사/교양"
-			],
+			"type": ["시사/교양"],
 			"title": "G1 8 뉴스",
 			"originalTitle": "G1 8 뉴스",
 			"englishTitle": null,
 			"poster": "img-poster-153713.webp",
 			"backdrop": null,
 			"titleLogo": null,
-			"genre": [
-				"교양",
-				"시사"
-			],
-			"platform": [
-				"wavve"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["교양", "시사"],
+			"platform": ["wavve"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "all",
 			"releaseYear": 2026,
@@ -12571,9 +10880,7 @@
 			"contentGuide": null,
 			"people": [],
 			"media": {
-				"posters": [
-					"img-poster-153713.webp"
-				],
+				"posters": ["img-poster-153713.webp"],
 				"videos": [],
 				"images": []
 			},
@@ -12588,42 +10895,17 @@
 		},
 		{
 			"id": 10141,
-			"type": [
-				"애니메이션",
-				"영화"
-			],
+			"type": ["애니메이션", "영화"],
 			"title": "쿵푸 팬더 3",
 			"originalTitle": "Kung Fu Panda 3",
 			"englishTitle": "Kung Fu Panda 3",
 			"poster": "img-poster-10141.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/3855d8a6-bd44-427d-ace0-72cb23aa8c4f.png",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/19/a7b7084f-bc68-4473-a94d-2ff3dde8c1ef.png",
-			"genre": [
-				"액션",
-				"어드벤처",
-				"코미디"
-			],
-			"platform": [
-				"wavve",
-				"apple-tv",
-				"netflix",
-				"watcha",
-				"coupang-play"
-			],
-			"country": [
-				"미국",
-				"중국"
-			],
-			"keyword": [
-				"무술수련",
-				"무술고수",
-				"의인화동물",
-				"부자관계",
-				"사제관계",
-				"유쾌한",
-				"경쾌한",
-				"감동적인"
-			],
+			"genre": ["액션", "어드벤처", "코미디"],
+			"platform": ["wavve", "apple-tv", "netflix", "watcha", "coupang-play"],
+			"country": ["미국", "중국"],
+			"keyword": ["무술수련", "무술고수", "의인화동물", "부자관계", "사제관계", "유쾌한", "경쾌한", "감동적인"],
 			"ageRating": "all",
 			"releaseYear": 2016,
 			"releaseDate": "2016-01-28",
@@ -12704,9 +10986,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-10141.webp"
-				],
+				"posters": ["img-poster-10141.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -12775,37 +11055,17 @@
 		},
 		{
 			"id": 11836,
-			"type": [
-				"애니메이션",
-				"영화"
-			],
+			"type": ["애니메이션", "영화"],
 			"title": "에반게리온: Q",
 			"originalTitle": "ヱヴァンゲリヲン新劇場版：Ｑ",
 			"englishTitle": "Neon Genesis Evangelion: Q",
 			"poster": "img-poster-11836.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/61e74b3f-ea43-449d-a57a-9ffb000370e7.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202612/09/6b8a5645-ff80-4573-b137-2635eb4077dd.png",
-			"genre": [
-				"SF",
-				"액션"
-			],
-			"platform": [
-				"laftel",
-				"watcha",
-				"coupang-play",
-				"netflix"
-			],
-			"country": [
-				"일본"
-			],
-			"keyword": [
-				"디스토피아",
-				"거대로봇",
-				"파일럿",
-				"재난",
-				"우울한",
-				"불안한"
-			],
+			"genre": ["SF", "액션"],
+			"platform": ["laftel", "watcha", "coupang-play", "netflix"],
+			"country": ["일본"],
+			"keyword": ["디스토피아", "거대로봇", "파일럿", "재난", "우울한", "불안한"],
 			"ageRating": "15",
 			"releaseYear": 2012,
 			"releaseDate": "2013-04-25",
@@ -12880,9 +11140,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-11836.webp"
-				],
+				"posters": ["img-poster-11836.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/61e74b3f-ea43-449d-a57a-9ffb000370e7.jpg",
@@ -12926,32 +11184,17 @@
 		},
 		{
 			"id": 153735,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "사랑이 온다",
 			"originalTitle": "사랑이 온다",
 			"englishTitle": "Love On The Menu",
 			"poster": "img-poster-153735.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202609/02/7470f7c3-9a78-4906-a490-61bd81a5cedc.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202607/24/3cc82822-c71c-4d00-8029-16829bf78a3e.webp",
-			"genre": [
-				"멜로/로맨스"
-			],
-			"platform": [
-				"wavve",
-				"coupang-play"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"헤어진연인",
-				"가족갈등",
-				"셰프",
-				"요리",
-				"가족애"
-			],
+			"genre": ["멜로/로맨스"],
+			"platform": ["wavve", "coupang-play"],
+			"country": ["한국"],
+			"keyword": ["헤어진연인", "가족갈등", "셰프", "요리", "가족애"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-07-25",
@@ -13023,9 +11266,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-153735.webp"
-				],
+				"posters": ["img-poster-153735.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -13058,30 +11299,17 @@
 		},
 		{
 			"id": 152344,
-			"type": [
-				"애니메이션",
-				"영화"
-			],
+			"type": ["애니메이션", "영화"],
 			"title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
 			"originalTitle": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
 			"englishTitle": null,
 			"poster": "img-poster-152344.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202611/10/03fdb7ff-b75f-477f-9c4f-22477b3d5ba1.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202610/30/aac908fd-79db-4854-9586-09b2d51ad622.png",
-			"genre": [
-				"애니메이션",
-				"코미디",
-				"판타지"
-			],
+			"genre": ["애니메이션", "코미디", "판타지"],
 			"platform": [],
-			"country": [
-				"일본"
-			],
-			"keyword": [
-				"만화원작",
-				"요괴퇴치",
-				"구출"
-			],
+			"country": ["일본"],
+			"keyword": ["만화원작", "요괴퇴치", "구출"],
 			"ageRating": "all",
 			"releaseYear": 2026,
 			"releaseDate": "2026-12-03",
@@ -13188,37 +11416,17 @@
 		},
 		{
 			"id": 80017,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "시그널",
 			"originalTitle": "시그널",
 			"englishTitle": "Signal",
 			"poster": "img-poster-80017.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/54d9fbc4-0be9-4fd9-923d-6f776f2f12d8.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202611/12/e1804958-62d6-4b27-b9a6-10ca2130fd2f.png",
-			"genre": [
-				"SF",
-				"스릴러",
-				"판타지"
-			],
-			"platform": [
-				"netflix",
-				"tving"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"미제사건",
-				"과거를바꾸다",
-				"프로파일러",
-				"연쇄살인",
-				"긴박한",
-				"짜릿한",
-				"가슴아픈",
-				"감동적인"
-			],
+			"genre": ["SF", "스릴러", "판타지"],
+			"platform": ["netflix", "tving"],
+			"country": ["한국"],
+			"keyword": ["미제사건", "과거를바꾸다", "프로파일러", "연쇄살인", "긴박한", "짜릿한", "가슴아픈", "감동적인"],
 			"ageRating": "15",
 			"releaseYear": 2016,
 			"releaseDate": "2016-01-22",
@@ -13290,9 +11498,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-80017.webp"
-				],
+				"posters": ["img-poster-80017.webp"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202307/12/54d9fbc4-0be9-4fd9-923d-6f776f2f12d8.jpg",
@@ -13319,30 +11525,17 @@
 		},
 		{
 			"id": 110919,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "어벤져스: 시크릿 워즈",
 			"originalTitle": "Avengers: Secret Wars",
 			"englishTitle": "Avengers: Secret Wars",
 			"poster": "img-poster-110919.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202310/04/32fd1509-33f3-4773-9777-66409715533a.jpeg",
 			"titleLogo": null,
-			"genre": [
-				"SF",
-				"액션",
-				"어드벤처"
-			],
+			"genre": ["SF", "액션", "어드벤처"],
 			"platform": [],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"슈퍼히어로",
-				"초능력자",
-				"만화원작",
-				"악당"
-			],
+			"country": ["미국"],
+			"keyword": ["슈퍼히어로", "초능력자", "만화원작", "악당"],
 			"ageRating": null,
 			"releaseYear": 2027,
 			"releaseDate": "2027-05-07",
@@ -13408,9 +11601,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-110919.jpg"
-				],
+				"posters": ["img-poster-110919.jpg"],
 				"videos": [],
 				"images": [
 					"https://file.kinolights.com/original/content_still_cut/202310/04/32fd1509-33f3-4773-9777-66409715533a.jpeg"
@@ -13420,37 +11611,17 @@
 		},
 		{
 			"id": 45025,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "스파이더맨",
 			"originalTitle": "Spider-Man",
 			"englishTitle": "Spider-Man",
 			"poster": "img-poster-45025.jpg",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/7b0d889f-7de9-49a1-a341-dd3ce82fbf9f.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/20/5cb160d5-d668-4f84-8afc-55a05307be07.png",
-			"genre": [
-				"SF",
-				"스릴러",
-				"액션",
-				"어드벤처"
-			],
-			"platform": [
-				"wavve",
-				"coupang-play",
-				"apple-tv",
-				"disney-plus"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"슈퍼히어로",
-				"능력각성",
-				"숙명의라이벌",
-				"설레는",
-				"경쾌한"
-			],
+			"genre": ["SF", "스릴러", "액션", "어드벤처"],
+			"platform": ["wavve", "coupang-play", "apple-tv", "disney-plus"],
+			"country": ["미국"],
+			"keyword": ["슈퍼히어로", "능력각성", "숙명의라이벌", "설레는", "경쾌한"],
 			"ageRating": "12",
 			"releaseYear": 2002,
 			"releaseDate": "2002-05-03",
@@ -13516,9 +11687,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-45025.jpg"
-				],
+				"posters": ["img-poster-45025.jpg"],
 				"videos": [
 					{
 						"title": null,
@@ -13575,24 +11744,16 @@
 		},
 		{
 			"id": 156152,
-			"type": [
-				"예능"
-			],
+			"type": ["예능"],
 			"title": "그냥사람친구",
 			"originalTitle": "그냥사람친구",
 			"englishTitle": null,
 			"poster": "img-poster-156152.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202612/03/a96f4d3a-9560-4b4f-93be-820ac11f312b.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202611/09/f2a14472-32cb-4c56-8df4-6f68189b3a70.png",
-			"genre": [
-				"리얼리티"
-			],
-			"platform": [
-				"tving"
-			],
-			"country": [
-				"한국"
-			],
+			"genre": ["리얼리티"],
+			"platform": ["tving"],
+			"country": ["한국"],
 			"keyword": [],
 			"ageRating": "15",
 			"releaseYear": 2026,
@@ -13665,9 +11826,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-156152.webp"
-				],
+				"posters": ["img-poster-156152.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -13692,38 +11851,17 @@
 		},
 		{
 			"id": 11455,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "이터널 선샤인",
 			"originalTitle": "Eternal Sunshine of the Spotless Mind",
 			"englishTitle": "Eternal Sunshine of the Spotless Mind",
 			"poster": "img-poster-11455.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/e4880239-a9fb-45fb-8639-a93feb745358.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202601/27/8a528361-7db7-4acf-b1e9-19f7231711a2.png",
-			"genre": [
-				"SF",
-				"멜로/로맨스",
-				"서사/드라마"
-			],
-			"platform": [
-				"wavve",
-				"apple-tv",
-				"coupang-play",
-				"watcha"
-			],
-			"country": [
-				"미국"
-			],
-			"keyword": [
-				"기억삭제",
-				"헤어진연인",
-				"사랑과상실",
-				"가슴아픈",
-				"감동적인",
-				"잔잔한",
-				"몽환적인"
-			],
+			"genre": ["SF", "멜로/로맨스", "서사/드라마"],
+			"platform": ["wavve", "apple-tv", "coupang-play", "watcha"],
+			"country": ["미국"],
+			"keyword": ["기억삭제", "헤어진연인", "사랑과상실", "가슴아픈", "감동적인", "잔잔한", "몽환적인"],
 			"ageRating": "15",
 			"releaseYear": 2005,
 			"releaseDate": "2005-11-10",
@@ -13789,9 +11927,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-11455.webp"
-				],
+				"posters": ["img-poster-11455.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -13854,30 +11990,16 @@
 		},
 		{
 			"id": 68086,
-			"type": [
-				"영화"
-			],
+			"type": ["영화"],
 			"title": "어벤져스: 엔드게임",
 			"originalTitle": "Avengers: Endgame",
 			"englishTitle": "Avengers: Endgame",
 			"poster": "img-poster-68086.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202307/12/c4262e30-c7d1-4fd1-9b73-6515ddd907d9.jpg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202602/05/519862e8-79be-492d-883e-84df61c54a58.png",
-			"genre": [
-				"SF",
-				"서사/드라마",
-				"액션",
-				"어드벤처"
-			],
-			"platform": [
-				"apple-tv",
-				"coupang-play",
-				"wavve",
-				"disney-plus"
-			],
-			"country": [
-				"미국"
-			],
+			"genre": ["SF", "서사/드라마", "액션", "어드벤처"],
+			"platform": ["apple-tv", "coupang-play", "wavve", "disney-plus"],
+			"country": ["미국"],
 			"keyword": [
 				"시간여행",
 				"슈퍼히어로",
@@ -13968,9 +12090,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-68086.webp"
-				],
+				"posters": ["img-poster-68086.webp"],
 				"videos": [
 					{
 						"title": null,
@@ -14015,34 +12135,17 @@
 		},
 		{
 			"id": 142750,
-			"type": [
-				"드라마"
-			],
+			"type": ["드라마"],
 			"title": "재혼 황후",
 			"originalTitle": "재혼 황후",
 			"englishTitle": "The Remarried Empress",
 			"poster": "img-poster-142750.webp",
 			"backdrop": "https://file.kinolights.com/original/content_still_cut/202609/28/f9033636-74f9-48ae-9e44-ab6f5841019b.jpeg",
 			"titleLogo": "https://file.kinolights.com/original/title_logo_kr/202607/27/6d7277e7-913d-4d31-a99a-f392316bffb4.png",
-			"genre": [
-				"멜로/로맨스",
-				"서사/드라마"
-			],
-			"platform": [
-				"disney-plus"
-			],
-			"country": [
-				"한국"
-			],
-			"keyword": [
-				"황후",
-				"궁중암투",
-				"삼각관계",
-				"웹소설원작",
-				"유쾌한",
-				"동화적인",
-				"오글거리는"
-			],
+			"genre": ["멜로/로맨스", "서사/드라마"],
+			"platform": ["disney-plus"],
+			"country": ["한국"],
+			"keyword": ["황후", "궁중암투", "삼각관계", "웹소설원작", "유쾌한", "동화적인", "오글거리는"],
 			"ageRating": "15",
 			"releaseYear": 2026,
 			"releaseDate": "2026-11-03",
@@ -14114,9 +12217,7 @@
 				}
 			],
 			"media": {
-				"posters": [
-					"img-poster-142750.webp"
-				],
+				"posters": ["img-poster-142750.webp"],
 				"videos": [
 					{
 						"title": null,

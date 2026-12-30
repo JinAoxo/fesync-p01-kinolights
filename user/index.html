@@ -1,333 +1,335 @@
 <!doctype html>
 <html lang="ko">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>키노라이츠</title>
-		<link rel="stylesheet" href="../assets/css/user/style.css" />
-		<link rel="stylesheet" href="../assets/plugins/slick/slick.css" />
-		<link rel="stylesheet" href="css/main.css" />
-	</head>
 
-	<body>
-		<!-- Header -->
-		<div data-include="_include/header.html"></div>
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>키노라이츠</title>
+	<link rel="stylesheet" href="../assets/css/user/style.css" />
+	<link rel="stylesheet" href="../assets/plugins/slick/slick.css" />
+	<link rel="stylesheet" href="css/main.css" />
+</head>
 
-		<!-- Main -->
-		<main id="main">
-			<!-- 0. 최상단 검색창 -->
-			<section class="main-search" aria-label="통합 검색">
-				<form class="search-form" action="#" method="get">
-					<div class="search-input-box">
-						<span class="search-icon">
-							<img src="../assets/images/user/icons/icon-search.svg" alt="" />
-						</span>
-						<input type="text" class="input-search" placeholder="작품, 인물을 검색해보세요" aria-label="작품, 인물명 검색" />
-					</div>
-					<button type="submit" class="btn-primary btn-search">검색</button>
-				</form>
-			</section>
+<body>
+	<!-- Header -->
+	<div data-include="_include/header.html"></div>
 
-			<!-- =========================================================
+	<!-- Main -->
+	<main id="main">
+		<!-- 0. 최상단 검색창 -->
+		<section class="main-search" aria-label="통합 검색">
+			<form class="search-form" action="#" method="get">
+				<div class="search-input-box">
+					<span class="search-icon">
+						<img src="../assets/images/user/icons/icon-search.svg" alt="" />
+					</span>
+					<input type="text" class="input-search" placeholder="작품, 인물을 검색해보세요" aria-label="작품, 인물명 검색" />
+				</div>
+				<button type="submit" class="btn-primary btn-search">검색</button>
+			</form>
+		</section>
+
+		<!-- =========================================================
 			     [위쪽 3열 구역 1] 구독 OTT 랭킹 (3개, 1:1 정사각형 + 버튼)
 			     ========================================================= -->
-			<section class="main-section">
-				<div class="section-header">
-					<h2 class="section-title">구독 OTT 랭킹</h2>
-					<a href="pages/ranking.html" class="btn-text">
-						<span>더보기</span>
-						<span class="icon-more"></span>
-					</a>
-				</div>
-
-				<div class="tab-list" role="tablist">
-					<button type="button" class="tab-btn is-active" role="tab" aria-selected="true">전체</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false">
-						<span class="tab-icon"><img src="../assets/images/user/icons/icon-box-office.svg" alt="" /></span>
-						<span>박스오피스</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="" /></span>
-						<span>넷플릭스</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-tving.svg" alt="" /></span>
-						<span>티빙</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-coupang-play.svg" alt="" /></span>
-						<span>쿠팡플레이</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-wavve.svg" alt="" /></span>
-						<span>웨이브</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" /></span>
-						<span>디즈니+</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-watcha.svg" alt="" /></span>
-						<span>왓챠</span>
-					</button>
-				</div>
-
-				<!-- 슬라이드: rankings.json 전체 랭킹 1~9위 + contents.json 작품 정보를 user/js/main.js로 출력 (slick) -->
-				<ul class="card-list-square slide-card slide-ranking"></ul>
-				<!-- 안내 문구: 불러오기 실패 -->
-				<p class="text-empty" role="status"></p>
-			</section>
-
-			<!-- 중간 프로모션 배너 (모바일에서는 숨김) -->
-			<section class="main-banner" aria-label="프로모션 배너">
-				<a href="#" class="banner-link">
-					<div class="banner-thumb">
-						<img src="../assets/images/main/d11.png" alt="더 똑똑한 추천은 키노라이츠 앱에서, 앱 다운로드" width="1018" height="110" />
-					</div>
+		<section class="main-section">
+			<div class="section-header">
+				<h2 class="section-title">구독 OTT 랭킹</h2>
+				<a href="pages/ranking.html" class="btn-text">
+					<span>더보기</span>
+					<span class="icon-more"></span>
 				</a>
-			</section>
+			</div>
 
-			<!-- =========================================================
+			<div class="tab-list" role="tablist">
+				<button type="button" class="tab-btn is-active" role="tab" aria-selected="true">전체</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false">
+					<span class="tab-icon"><img src="../assets/images/user/icons/icon-box-office.svg" alt="" /></span>
+					<span>박스오피스</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="" /></span>
+					<span>넷플릭스</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-tving.svg" alt="" /></span>
+					<span>티빙</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-coupang-play.svg" alt="" /></span>
+					<span>쿠팡플레이</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-wavve.svg" alt="" /></span>
+					<span>웨이브</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" /></span>
+					<span>디즈니+</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-watcha.svg" alt="" /></span>
+					<span>왓챠</span>
+				</button>
+			</div>
+
+			<!-- 슬라이드: rankings.json 전체 랭킹 1~9위 + contents.json 작품 정보를 user/js/main.js로 출력 (slick) -->
+			<ul class="card-list-square slide-card slide-ranking"></ul>
+			<!-- 안내 문구: 불러오기 실패 -->
+			<p class="text-empty" role="status"></p>
+		</section>
+
+		<!-- 중간 프로모션 배너 (모바일에서는 숨김) -->
+		<section class="main-banner" aria-label="프로모션 배너">
+			<a href="#" class="banner-link">
+				<div class="banner-thumb">
+					<img src="../assets/images/user/img-banner-app.webp" alt="더 똑똑한 추천은 키노라이츠 앱에서, 앱 다운로드" width="688" height="80" />
+				</div>
+			</a>
+		</section>
+
+		<!-- =========================================================
 			     [위쪽 3열 구역 2] 구독 OTT 독점 콘텐츠 (3개, 1:1 정사각형)
 			     ========================================================= -->
-			<section class="main-section">
-				<div class="section-header">
-					<h2 class="section-title">구독 OTT 독점 콘텐츠</h2>
-					<a href="pages/explore.html" class="btn-text">
-						<span>더보기</span>
-						<span class="icon-more"></span>
-					</a>
-				</div>
+		<section class="main-section">
+			<div class="section-header">
+				<h2 class="section-title">구독 OTT 독점 콘텐츠</h2>
+				<a href="pages/explore.html" class="btn-text">
+					<span>더보기</span>
+					<span class="icon-more"></span>
+				</a>
+			</div>
 
-				<div class="tab-list" role="tablist">
-					<button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-platform="netflix">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="" /></span>
-						<span>넷플릭스</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="tving">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-tving.svg" alt="" /></span>
-						<span>티빙</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="coupang-play">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-coupang-play.svg" alt="" /></span>
-						<span>쿠팡플레이</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="wavve">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-wavve.svg" alt="" /></span>
-						<span>웨이브</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="disney-plus">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" /></span>
-						<span>디즈니+</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="watcha">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-watcha.svg" alt="" /></span>
-						<span>왓챠</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="laftel">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-laftel.svg" alt="" /></span>
-						<span>라프텔</span>
-					</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="apple-tv">
-						<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-apple-tv.svg" alt="" /></span>
-						<span>Apple TV</span>
-					</button>
-				</div>
+			<div class="tab-list" role="tablist">
+				<button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-platform="netflix">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="" /></span>
+					<span>넷플릭스</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="tving">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-tving.svg" alt="" /></span>
+					<span>티빙</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="coupang-play">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-coupang-play.svg" alt="" /></span>
+					<span>쿠팡플레이</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="wavve">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-wavve.svg" alt="" /></span>
+					<span>웨이브</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="disney-plus">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-disney-plus.svg" alt="" /></span>
+					<span>디즈니+</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="watcha">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-watcha.svg" alt="" /></span>
+					<span>왓챠</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="laftel">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-laftel.svg" alt="" /></span>
+					<span>라프텔</span>
+				</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false" data-platform="apple-tv">
+					<span class="tab-icon"><img src="../assets/images/common/platform/icon-platform-apple-tv.svg" alt="" /></span>
+					<span>Apple TV</span>
+				</button>
+			</div>
 
-				<!-- 슬라이드: contents.json에서 선택한 OTT에서만 볼 수 있는 작품을 user/js/main.js로 출력 (slick) -->
-				<ul class="card-list-square slide-card slide-exclusive"></ul>
-				<!-- 안내 문구: 작품 없음, 불러오기 실패 -->
-				<p class="text-empty" role="status"></p>
-			</section>
+			<!-- 슬라이드: contents.json에서 선택한 OTT에서만 볼 수 있는 작품을 user/js/main.js로 출력 (slick) -->
+			<ul class="card-list-square slide-card slide-exclusive"></ul>
+			<!-- 안내 문구: 작품 없음, 불러오기 실패 -->
+			<p class="text-empty" role="status"></p>
+		</section>
 
-			<!-- =========================================================
+		<!-- =========================================================
 			     [위쪽 3열 구역 3] 종료 & 공개 예정작 (3개, 1:1 정사각형)
 			     ========================================================= -->
-			<section class="main-section">
-				<div class="section-header">
-					<h2 class="section-title">종료 &amp; 공개 예정작</h2>
-					<a href="pages/upcoming.html" class="btn-text">
-						<span>더보기</span>
-						<span class="icon-more"></span>
-					</a>
-				</div>
+		<section class="main-section">
+			<div class="section-header">
+				<h2 class="section-title">종료 &amp; 공개 예정작</h2>
+				<a href="pages/upcoming.html" class="btn-text">
+					<span>더보기</span>
+					<span class="icon-more"></span>
+				</a>
+			</div>
 
-				<div class="tab-list" role="tablist">
-					<button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-upcoming="end">종료 예정</button>
-					<button type="button" class="tab-btn" role="tab" aria-selected="false" data-upcoming="open">공개 예정</button>
-				</div>
+			<div class="tab-list" role="tablist">
+				<button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-upcoming="end">종료 예정</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false" data-upcoming="open">공개 예정</button>
+			</div>
 
-				<!-- 슬라이드: contents.json의 종료 예정작, 공개 예정작을 user/js/main.js로 출력 (slick) -->
-				<ul class="card-list-square slide-card slide-upcoming"></ul>
-				<!-- 안내 문구: 작품 없음, 불러오기 실패 -->
-				<p class="text-empty" role="status"></p>
-			</section>
+			<!-- 슬라이드: contents.json의 종료 예정작, 공개 예정작을 user/js/main.js로 출력 (slick) -->
+			<ul class="card-list-square slide-card slide-upcoming"></ul>
+			<!-- 안내 문구: 작품 없음, 불러오기 실패 -->
+			<p class="text-empty" role="status"></p>
+		</section>
 
-			<!-- =========================================================
+		<!-- =========================================================
 			     [아래쪽 6열 구역 1] 오늘 이거 볼까요 (6개, 2:3 세로 포스터)
 			     ========================================================= -->
-			<section class="main-section">
-				<div class="section-header">
-					<h2 class="section-title">오늘 이거 볼까요</h2>
-					<a href="pages/explore.html" class="btn-text">
-						<span>더보기</span>
-						<span class="icon-more"></span>
-					</a>
-				</div>
+		<section class="main-section">
+			<div class="section-header">
+				<h2 class="section-title">오늘 이거 볼까요</h2>
+				<a href="pages/explore.html" class="btn-text">
+					<span>더보기</span>
+					<span class="icon-more"></span>
+				</a>
+			</div>
 
-				<!-- contents.json의 전체 작품 중 6개를 user/js/main.js가 랜덤으로 출력 (모바일에서는 가로 스크롤) -->
-				<ul class="card-list-poster" data-poster="today"></ul>
-				<!-- 안내 문구: 불러오기 실패 -->
-				<p class="text-empty" role="status"></p>
-			</section>
+			<!-- contents.json의 전체 작품 중 6개를 user/js/main.js가 랜덤으로 출력 (모바일에서는 가로 스크롤) -->
+			<ul class="card-list-poster" data-poster="today"></ul>
+			<!-- 안내 문구: 불러오기 실패 -->
+			<p class="text-empty" role="status"></p>
+		</section>
 
-			<!-- =========================================================
+		<!-- =========================================================
 			     [아래쪽 6열 구역 2] 평가가 갈리는 콘텐츠 (6개, 2:3 세로 포스터)
 			     ========================================================= -->
-			<section class="main-section">
-				<div class="section-header">
-					<h2 class="section-title">평가가 갈리는 콘텐츠</h2>
-					<a href="pages/explore.html" class="btn-text">
-						<span>더보기</span>
-						<span class="icon-more"></span>
-					</a>
-				</div>
+		<section class="main-section">
+			<div class="section-header">
+				<h2 class="section-title">평가가 갈리는 콘텐츠</h2>
+				<a href="pages/explore.html" class="btn-text">
+					<span>더보기</span>
+					<span class="icon-more"></span>
+				</a>
+			</div>
 
-				<!-- contents.json의 평점이 중간 구간(33.3% 이상 66.6% 미만)인 작품 중 6개를 user/js/main.js가 랜덤으로 출력 (모바일에서는 가로 스크롤) -->
-				<ul class="card-list-poster" data-poster="mixed"></ul>
-				<!-- 안내 문구: 불러오기 실패 -->
-				<p class="text-empty" role="status"></p>
-			</section>
+			<!-- contents.json의 평점이 중간 구간(33.3% 이상 66.6% 미만)인 작품 중 6개를 user/js/main.js가 랜덤으로 출력 (모바일에서는 가로 스크롤) -->
+			<ul class="card-list-poster" data-poster="mixed"></ul>
+			<!-- 안내 문구: 불러오기 실패 -->
+			<p class="text-empty" role="status"></p>
+		</section>
 
-			<!-- =========================================================
+		<!-- =========================================================
 			     [아래쪽 6열 구역 3] 신작 콘텐츠 (6개, 2:3 세로 포스터)
 			     ========================================================= -->
-			<section class="main-section">
-				<div class="section-header">
-					<h2 class="section-title">신작 콘텐츠</h2>
-					<a href="pages/upcoming-new.html" class="btn-text">
-						<span>더보기</span>
-						<span class="icon-more"></span>
-					</a>
-				</div>
+		<section class="main-section">
+			<div class="section-header">
+				<h2 class="section-title">신작 콘텐츠</h2>
+				<a href="pages/upcoming-new.html" class="btn-text">
+					<span>더보기</span>
+					<span class="icon-more"></span>
+				</a>
+			</div>
 
-				<!-- contents.json의 신작 중 6개를 user/js/main.js가 랜덤으로 출력 (모바일에서는 가로 스크롤) -->
-				<ul class="card-list-poster" data-poster="new"></ul>
-				<!-- 안내 문구: 불러오기 실패 -->
-				<p class="text-empty" role="status"></p>
-			</section>
+			<!-- contents.json의 신작 중 6개를 user/js/main.js가 랜덤으로 출력 (모바일에서는 가로 스크롤) -->
+			<ul class="card-list-poster" data-poster="new"></ul>
+			<!-- 안내 문구: 불러오기 실패 -->
+			<p class="text-empty" role="status"></p>
+		</section>
 
-			<!-- =========================================================
+		<!-- =========================================================
 			     [맨 아래 구역] 키노라이츠 컬렉션 (8개, 4개씩 슬라이드)
 			     ========================================================= -->
-			<section class="main-section">
-				<div class="section-header">
-					<h2 class="section-title">키노라이츠 컬렉션</h2>
-					<a href="pages/collection.html" class="btn-text">
-						<span>더보기</span>
-						<span class="icon-more"></span>
-					</a>
-				</div>
-
-				<!-- collections.json의 컬렉션을 앞에서부터 8개까지 user/js/main.js가 출력 -->
-				<ul class="slide-card slide-collection"></ul>
-				<!-- 안내 문구: 컬렉션 없음, 불러오기 실패 -->
-				<p class="text-empty" role="status"></p>
-			</section>
-
-			<!-- 복제용 틀: 화면과 스크린리더에서 숨김(hidden), JS가 복사해서 JSON 값을 채움 -->
-			<!-- 틀의 기본 글자와 이미지는 웹 표준 검사용이며, JS가 실제 데이터로 바꿈 -->
-			<div class="wrap-template" hidden>
-				<ul>
-					<!-- 틀: 구독 OTT 랭킹 카드 -->
-					<li class="card-square card-ranking">
-						<a href="pages/detail.html" class="card-link">
-							<div class="square-thumb">
-								<!-- 첫 번째 스틸컷 + 작품 제목 로고 -->
-								<img src="../assets/images/common/poster/img-poster-empty.svg" alt="" class="img-still" />
-								<img src="../assets/images/common/logo-white.svg" alt="작품 제목" class="img-title" />
-								<span class="ranking-num"><img src="../assets/images/user/icons/icon-ranking-1.svg" alt="1위" /></span>
-								<span class="card-ott-badge"><img src="../assets/images/user/icons/icon-box-office.svg" alt="박스오피스" /></span>
-							</div>
-						</a>
-						<!-- 바로 볼 수 있는 OTT가 있으면 바로보기, 없으면 찜하기만 남김 -->
-						<a href="pages/detail.html" class="btn-watch">
-							<span class="watch-icon"><img src="../assets/images/user/icons/icon-play.svg" alt="" /></span>
-							<span>바로보기</span>
-						</a>
-						<button type="button" class="btn-wish">
-							<span class="wish-icon"><img src="../assets/images/user/icons/icon-bookmark.svg" alt="" /></span>
-							<span>찜하기</span>
-						</button>
-					</li>
-
-					<!-- 틀: 구독 OTT 독점 콘텐츠, 종료 & 공개 예정작 카드 (바로보기, 찜하기 없음) -->
-					<li class="card-square card-content">
-						<a href="pages/detail.html" class="card-link">
-							<div class="square-thumb">
-								<!-- 첫 번째 스틸컷 -->
-								<img src="../assets/images/common/poster/img-poster-empty.svg" alt="" class="img-still" />
-								<!-- 플랫폼 마크 + 종료·공개 날짜 (날짜는 종료 & 공개 예정작에만 표시, JS가 has-date 클래스를 추가) -->
-								<div class="card-badge">
-									<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
-									<span class="badge-date">오늘 종료</span>
-								</div>
-								<!-- 작품 제목 로고 (로고가 없는 작품은 JS가 제목 글자로 바꿈) + 평점 + 정보 -->
-								<div class="card-info">
-									<h3 class="card-title"><img src="../assets/images/common/logo-white.svg" alt="작품 제목" class="img-title" /></h3>
-									<!-- 평점 색상: rating-none(데이터 없음), rating-low(33.3% 미만), rating-mid(33.3% 이상), rating-high(66.6% 이상) 클래스를 JS가 추가 -->
-									<p class="card-score"><span class="sr-only">평점</span><span class="text-score">-</span></p>
-									<p class="card-meta">2026 · 영화 · 장르</p>
-								</div>
-							</div>
-						</a>
-					</li>
-
-					<!-- 틀: 포스터 카드 (오늘 이거 볼까요, 평가가 갈리는 콘텐츠, 신작 콘텐츠) -->
-					<li class="card-poster">
-						<a href="pages/detail.html" class="card-link">
-							<div class="card-thumb">
-								<img src="../assets/images/common/poster/img-poster-empty.svg" alt="" class="img-poster" />
-								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
-							</div>
-							<div class="card-info">
-								<h3 class="card-title">작품 제목</h3>
-								<p class="card-score"><span class="sr-only">평점</span><span class="text-score">-</span></p>
-							</div>
-						</a>
-					</li>
-
-					<!-- 틀: 키노라이츠 컬렉션 카드 (작품 상세의 '이 작품이 담긴 컬렉션'과 같은 카드) -->
-					<li class="card-collection">
-						<div class="img-cover"><img src="../assets/images/common/poster/img-poster-empty.svg" alt="" /></div>
-						<div class="group-text">
-							<h3 class="title-collection ellipsis">컬렉션 제목</h3>
-							<p class="text-owner">키노라이츠 · 작품 <span class="text-count">0</span></p>
-						</div>
-						<ul class="list-work"></ul>
-						<a href="pages/collection.html" class="btn-more">자세히 보기</a>
-					</li>
-
-					<!-- 틀: 컬렉션 안 작품 -->
-					<li class="card-work">
-						<a href="pages/detail.html">
-							<img src="../assets/images/common/poster/img-poster-empty.svg" alt="" />
-							<span class="group-text">
-								<strong class="text-name ellipsis">작품 제목</strong>
-								<span class="text-rating"><span class="sr-only">작품 평점</span><span class="text-score">-</span></span>
-							</span>
-						</a>
-					</li>
-				</ul>
+		<section class="main-section">
+			<div class="section-header">
+				<h2 class="section-title">키노라이츠 컬렉션</h2>
+				<a href="pages/collection.html" class="btn-text">
+					<span>더보기</span>
+					<span class="icon-more"></span>
+				</a>
 			</div>
-		</main>
 
-		<!-- Footer -->
-		<div data-include="_include/footer.html"></div>
-		<script src="../assets/js/include.js"></script>
-		<script src="js/common.js"></script>
-		<script src="../assets/plugins/jquery/jquery-3.7.1.min.js"></script>
-		<script src="../assets/plugins/slick/slick.min.js"></script>
-		<script src="js/main.js"></script>
-	</body>
+			<!-- collections.json의 컬렉션을 앞에서부터 8개까지 user/js/main.js가 출력 -->
+			<ul class="slide-card slide-collection"></ul>
+			<!-- 안내 문구: 컬렉션 없음, 불러오기 실패 -->
+			<p class="text-empty" role="status"></p>
+		</section>
+
+		<!-- 복제용 틀: 화면과 스크린리더에서 숨김(hidden), JS가 복사해서 JSON 값을 채움 -->
+		<!-- 틀의 기본 글자와 이미지는 웹 표준 검사용이며, JS가 실제 데이터로 바꿈 -->
+		<div class="wrap-template" hidden>
+			<ul>
+				<!-- 틀: 구독 OTT 랭킹 카드 -->
+				<li class="card-square card-ranking">
+					<a href="pages/detail.html" class="card-link">
+						<div class="square-thumb">
+							<!-- 첫 번째 스틸컷 + 작품 제목 로고 -->
+							<img src="../assets/images/common/poster/img-poster-empty.svg" alt="" class="img-still" />
+							<img src="../assets/images/common/logo-white.svg" alt="작품 제목" class="img-title" />
+							<span class="ranking-num"><img src="../assets/images/user/icons/icon-ranking-1.svg" alt="1위" /></span>
+							<span class="card-ott-badge"><img src="../assets/images/user/icons/icon-box-office.svg" alt="박스오피스" /></span>
+						</div>
+					</a>
+					<!-- 바로 볼 수 있는 OTT가 있으면 바로보기, 없으면 찜하기만 남김 -->
+					<a href="pages/detail.html" class="btn-watch">
+						<span class="watch-icon"><img src="../assets/images/user/icons/icon-play.svg" alt="" /></span>
+						<span>바로보기</span>
+					</a>
+					<button type="button" class="btn-wish">
+						<span class="wish-icon"><img src="../assets/images/user/icons/icon-bookmark.svg" alt="" /></span>
+						<span>찜하기</span>
+					</button>
+				</li>
+
+				<!-- 틀: 구독 OTT 독점 콘텐츠, 종료 & 공개 예정작 카드 (바로보기, 찜하기 없음) -->
+				<li class="card-square card-content">
+					<a href="pages/detail.html" class="card-link">
+						<div class="square-thumb">
+							<!-- 첫 번째 스틸컷 -->
+							<img src="../assets/images/common/poster/img-poster-empty.svg" alt="" class="img-still" />
+							<!-- 플랫폼 마크 + 종료·공개 날짜 (날짜는 종료 & 공개 예정작에만 표시, JS가 has-date 클래스를 추가) -->
+							<div class="card-badge">
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
+								<span class="badge-date">오늘 종료</span>
+							</div>
+							<!-- 작품 제목 로고 (로고가 없는 작품은 JS가 제목 글자로 바꿈) + 평점 + 정보 -->
+							<div class="card-info">
+								<h3 class="card-title"><img src="../assets/images/common/logo-white.svg" alt="작품 제목" class="img-title" /></h3>
+								<!-- 평점 색상: rating-none(데이터 없음), rating-low(33.3% 미만), rating-mid(33.3% 이상), rating-high(66.6% 이상) 클래스를 JS가 추가 -->
+								<p class="card-score"><span class="sr-only">평점</span><span class="text-score">-</span></p>
+								<p class="card-meta">2026 · 영화 · 장르</p>
+							</div>
+						</div>
+					</a>
+				</li>
+
+				<!-- 틀: 포스터 카드 (오늘 이거 볼까요, 평가가 갈리는 콘텐츠, 신작 콘텐츠) -->
+				<li class="card-poster">
+					<a href="pages/detail.html" class="card-link">
+						<div class="card-thumb">
+							<img src="../assets/images/common/poster/img-poster-empty.svg" alt="" class="img-poster" />
+							<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
+						</div>
+						<div class="card-info">
+							<h3 class="card-title">작품 제목</h3>
+							<p class="card-score"><span class="sr-only">평점</span><span class="text-score">-</span></p>
+						</div>
+					</a>
+				</li>
+
+				<!-- 틀: 키노라이츠 컬렉션 카드 (작품 상세의 '이 작품이 담긴 컬렉션'과 같은 카드) -->
+				<li class="card-collection">
+					<div class="img-cover"><img src="../assets/images/common/poster/img-poster-empty.svg" alt="" /></div>
+					<div class="group-text">
+						<h3 class="title-collection ellipsis">컬렉션 제목</h3>
+						<p class="text-owner">키노라이츠 · 작품 <span class="text-count">0</span></p>
+					</div>
+					<ul class="list-work"></ul>
+					<a href="pages/collection.html" class="btn-more">자세히 보기</a>
+				</li>
+
+				<!-- 틀: 컬렉션 안 작품 -->
+				<li class="card-work">
+					<a href="pages/detail.html">
+						<img src="../assets/images/common/poster/img-poster-empty.svg" alt="" />
+						<span class="group-text">
+							<strong class="text-name ellipsis">작품 제목</strong>
+							<span class="text-rating"><span class="sr-only">작품 평점</span><span class="text-score">-</span></span>
+						</span>
+					</a>
+				</li>
+			</ul>
+		</div>
+	</main>
+
+	<!-- Footer -->
+	<div data-include="_include/footer.html"></div>
+	<script src="../assets/js/include.js"></script>
+	<script src="js/common.js"></script>
+	<script src="../assets/plugins/jquery/jquery-3.7.1.min.js"></script>
+	<script src="../assets/plugins/slick/slick.min.js"></script>
+	<script src="js/main.js"></script>
+</body>
+
 </html>

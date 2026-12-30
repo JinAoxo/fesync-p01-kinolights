@@ -185,8 +185,7 @@ function createCard(item) {
 	node.querySelector(".title-card").textContent = item.title;
 	var rating = node.querySelector(".text-rating");
 	rating.classList.add(getRatingClass(item.rating));
-	rating.querySelector(".text-score").textContent =
-		item.rating === null ? "-" : item.rating.toFixed(1) + "%";
+	rating.querySelector(".text-score").textContent = item.rating === null ? "-" : item.rating.toFixed(1) + "%";
 	// 장르 정보가 없으면 작품 유형(영화, 드라마 등)을 대신 표시
 	node.querySelector(".text-genre").textContent = item.genre.length > 0 ? item.genre.join(", ") : item.type.join(", ");
 	platformIcon.src = PLATFORM_ICON_PATH + item.platform[0] + ".svg";

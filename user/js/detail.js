@@ -564,14 +564,24 @@ function fillCollection(page, content, contents) {
 	var list = find(area, ".list-collection");
 
 	content.genre.slice(0, 2).forEach(function (genre) {
-		addCollection(list, genre + " 작품 모음", content, contents.filter(function (item) {
-			return item.genre.includes(genre);
-		}));
+		addCollection(
+			list,
+			genre + " 작품 모음",
+			content,
+			contents.filter(function (item) {
+				return item.genre.includes(genre);
+			})
+		);
 	});
 
-	addCollection(list, content.type[0] + " 전체 모음", content, contents.filter(function (item) {
-		return item.type.includes(content.type[0]);
-	}));
+	addCollection(
+		list,
+		content.type[0] + " 전체 모음",
+		content,
+		contents.filter(function (item) {
+			return item.type.includes(content.type[0]);
+		})
+	);
 
 	area.hidden = list.children.length === 0;
 }

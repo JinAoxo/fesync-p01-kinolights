@@ -342,7 +342,9 @@
 	font-weight: var(--font-weight-semibold);
 
 	cursor: pointer;
-	transition: background-color var(--transition-fast), opacity var(--transition-fast);
+	transition:
+		background-color var(--transition-fast),
+		opacity var(--transition-fast);
 }
 
 .form-settings .btn-line {

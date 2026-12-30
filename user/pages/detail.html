@@ -20,9 +20,9 @@
 	<!-- 주석 안에 주석을 넣으면 중간에 끊기므로, 설명 주석은 태그 안이 아니라 영역 위에 작성 -->
 	<main id="main" class="page-detail">
 		<!-- 안내 문구: 작품을 찾지 못했거나 불러오기 실패 시 JS가 표시 -->
-		<p class="text-message" hidden></p>
+		<p class="text-message" hidden>안내 문구</p>
 
-		<!-- 작품 상세: 데이터를 채운 뒤 JS가 hidden을 해제 -->
+		<!-- 작품 상세: 데이터를 채운 뒤 JS가 hidden을 해제 (태그 안 기본 글자는 웹 표준 검사용, JS가 실제 데이터로 변경) -->
 		<div class="wrap-detail" hidden>
 			<!--
 				대표 영역: 배경 이미지, 제목, 요약 정보, 평점
@@ -34,16 +34,16 @@
 				<div class="box-summary">
 					<h2 class="title-content"><img class="img-title" src="../../assets/images/common/poster/img-poster-empty.svg" alt="" hidden /><span class="text-title">작품 제목</span></h2>
 					<ul class="list-meta">
-						<li class="text-age"></li>
-						<li class="text-year"></li>
-						<li class="text-type"></li>
-						<li class="text-time"></li>
-						<li class="text-genre"></li>
+						<li class="text-age">관람 등급</li>
+						<li class="text-year">공개 연도</li>
+						<li class="text-type">유형</li>
+						<li class="text-time">러닝타임</li>
+						<li class="text-genre">장르</li>
 					</ul>
 					<div class="group-rating">
-						<p class="text-rating"><span class="sr-only">작품 평점</span><span class="text-score"></span></p>
-						<p class="text-star"><span class="icon icon-star"></span><span class="sr-only">리뷰 평점</span><span class="text-score"></span></p>
-						<a href="#section-review" class="text-count"></a>
+						<p class="text-rating"><span class="sr-only">작품 평점</span><span class="text-score">-</span></p>
+						<p class="text-star"><span class="icon icon-star"></span><span class="sr-only">리뷰 평점</span><span class="text-score">-</span></p>
+						<a href="#section-review" class="text-count">리뷰 건수</a>
 					</div>
 				</div>
 			</section>
@@ -66,7 +66,7 @@
 			<!-- 기본정보 -->
 			<section class="section-detail area-info">
 				<h3 class="title-section">기본정보</h3>
-				<p class="text-synopsis ellipsis-3"></p>
+				<p class="text-synopsis ellipsis-3">작품 소개</p>
 				<ul class="list-keyword"></ul>
 				<button type="button" class="btn-more" aria-haspopup="dialog" aria-controls="modal-info" aria-expanded="false" data-modal-open="modal-info">더보기</button>
 			</section>
@@ -91,15 +91,15 @@
 				<dl class="list-score">
 					<div class="box-score">
 						<dt>리뷰 평점</dt>
-						<dd class="score-review"><span class="icon icon-star"></span><span class="text-score"></span></dd>
+						<dd class="score-review"><span class="icon icon-star"></span><span class="text-score">-</span></dd>
 					</div>
 					<div class="box-score">
 						<dt>로튼토마토</dt>
-						<dd class="score-tomato"><span class="text-score"></span></dd>
+						<dd class="score-tomato"><span class="text-score">-</span></dd>
 					</div>
 					<div class="box-score">
 						<dt>IMDb</dt>
-						<dd class="score-imdb"><span class="text-score"></span></dd>
+						<dd class="score-imdb"><span class="text-score">-</span></dd>
 					</div>
 				</dl>
 
@@ -149,22 +149,22 @@
 				</div>
 				<div class="wrap-guide">
 					<div class="box-level">
-						<p class="text-grade"><span class="text-age"></span><span class="text-name"></span></p>
+						<p class="text-grade"><span class="text-age">관람 등급</span><span class="text-name">등급 이름</span></p>
 						<ul class="list-level">
-							<li data-guide="subject"><span class="text-name">주제</span><span class="bar-level"></span><span class="text-level"></span></li>
-							<li data-guide="sexual"><span class="text-name">선정성</span><span class="bar-level"></span><span class="text-level"></span></li>
-							<li data-guide="violence"><span class="text-name">폭력성</span><span class="bar-level"></span><span class="text-level"></span></li>
-							<li data-guide="language"><span class="text-name">대사</span><span class="bar-level"></span><span class="text-level"></span></li>
-							<li data-guide="horror"><span class="text-name">공포</span><span class="bar-level"></span><span class="text-level"></span></li>
-							<li data-guide="drug"><span class="text-name">약물</span><span class="bar-level"></span><span class="text-level"></span></li>
-							<li data-guide="imitation"><span class="text-name">모방위험</span><span class="bar-level"></span><span class="text-level"></span></li>
+							<li data-guide="subject"><span class="text-name">주제</span><span class="bar-level"></span><span class="text-level">단계</span></li>
+							<li data-guide="sexual"><span class="text-name">선정성</span><span class="bar-level"></span><span class="text-level">단계</span></li>
+							<li data-guide="violence"><span class="text-name">폭력성</span><span class="bar-level"></span><span class="text-level">단계</span></li>
+							<li data-guide="language"><span class="text-name">대사</span><span class="bar-level"></span><span class="text-level">단계</span></li>
+							<li data-guide="horror"><span class="text-name">공포</span><span class="bar-level"></span><span class="text-level">단계</span></li>
+							<li data-guide="drug"><span class="text-name">약물</span><span class="bar-level"></span><span class="text-level">단계</span></li>
+							<li data-guide="imitation"><span class="text-name">모방위험</span><span class="bar-level"></span><span class="text-level">단계</span></li>
 						</ul>
 					</div>
 					<div class="box-reason">
 						<div class="box-spoiler">
 							<h4 class="title-reason">이런 내용이 포함돼요</h4>
 							<p class="text-spoiler">스포일러 주의!</p>
-							<p class="text-reason" hidden></p>
+							<p class="text-reason" hidden>포함 내용 설명</p>
 						</div>
 						<button type="button" class="btn-more btn-spoiler" aria-expanded="false">보기</button>
 					</div>
@@ -180,10 +180,10 @@
 			<aside class="section-detail area-watch">
 				<h3 class="title-section">보러가기</h3>
 				<div class="group-offer" role="group" aria-label="이용 방식 선택">
-					<button type="button" class="btn-offer" aria-pressed="false" data-offer="정액제">정액제 <span class="text-count"></span></button>
-					<button type="button" class="btn-offer" aria-pressed="false" data-offer="무료">무료 <span class="text-count"></span></button>
-					<button type="button" class="btn-offer" aria-pressed="false" data-offer="대여">대여 <span class="text-count"></span></button>
-					<button type="button" class="btn-offer" aria-pressed="false" data-offer="구매">구매 <span class="text-count"></span></button>
+					<button type="button" class="btn-offer" aria-pressed="false" data-offer="정액제">정액제 <span class="text-count">0</span></button>
+					<button type="button" class="btn-offer" aria-pressed="false" data-offer="무료">무료 <span class="text-count">0</span></button>
+					<button type="button" class="btn-offer" aria-pressed="false" data-offer="대여">대여 <span class="text-count">0</span></button>
+					<button type="button" class="btn-offer" aria-pressed="false" data-offer="구매">구매 <span class="text-count">0</span></button>
 				</div>
 				<ul class="list-watch"></ul>
 				<button type="button" class="btn-more btn-report">오류제보</button>
@@ -218,44 +218,44 @@
 				<h2 id="modal-info-title" class="title-modal">상세정보</h2>
 				<div class="img-poster"><img src="../../assets/images/common/poster/img-poster-empty.svg" alt="" /></div>
 				<h3 class="title-info text-title">작품 제목</h3>
-				<p class="text-synopsis"></p>
+				<p class="text-synopsis">작품 소개</p>
 				<h3 class="title-info">기본정보</h3>
 				<dl class="list-info">
 					<div data-info="title">
 						<dt>제목</dt>
-						<dd></dd>
+						<dd>-</dd>
 					</div>
 					<div data-info="originalTitle">
 						<dt>원제</dt>
-						<dd></dd>
+						<dd>-</dd>
 					</div>
 					<div data-info="englishTitle">
 						<dt>영문 제목</dt>
-						<dd></dd>
+						<dd>-</dd>
 					</div>
 					<div data-info="genre">
 						<dt>장르</dt>
-						<dd></dd>
+						<dd>-</dd>
 					</div>
 					<div data-info="releaseDate">
 						<dt>공개일</dt>
-						<dd></dd>
+						<dd>-</dd>
 					</div>
 					<div data-info="runningTime">
 						<dt>러닝타임</dt>
-						<dd></dd>
+						<dd>-</dd>
 					</div>
 					<div data-info="episodeCount">
 						<dt>회차</dt>
-						<dd></dd>
+						<dd>-</dd>
 					</div>
 					<div data-info="country">
 						<dt>제작국가</dt>
-						<dd></dd>
+						<dd>-</dd>
 					</div>
 					<div data-info="ageRating">
 						<dt>연령등급</dt>
-						<dd></dd>
+						<dd>-</dd>
 					</div>
 				</dl>
 				<button type="button" class="btn-modal-close" data-modal-close>

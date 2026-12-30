@@ -120,7 +120,7 @@
 }
 
 /* 링크 사이 구분 바 (장식용) */
-.list-account li+li::before {
+.list-account li + li::before {
 	display: inline-block;
 	width: 1px;
 	height: 12px;

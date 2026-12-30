@@ -257,7 +257,9 @@
 	position: absolute;
 	inset: 0;
 
-	background-image: linear-gradient(to top, var(--color-bg), transparent 40%), linear-gradient(to right, var(--color-bg), transparent 55%);
+	background-image:
+		linear-gradient(to top, var(--color-bg), transparent 40%),
+		linear-gradient(to right, var(--color-bg), transparent 55%);
 
 	content: "";
 }
@@ -360,7 +362,9 @@
 	font-size: var(--font-size-small);
 	color: var(--color-text-sub);
 
-	transition: background-color var(--transition-fast), color var(--transition-fast);
+	transition:
+		background-color var(--transition-fast),
+		color var(--transition-fast);
 }
 
 .btn-action:hover,
@@ -479,7 +483,9 @@
 
 /* ===== 리뷰 & 평점 ===== */
 .area-review {
-	scroll-margin-top: calc(var(--layout-header-height) + var(--spacing-24)); /* 링크로 이동했을 때 고정 헤더에 가리지 않도록 */
+	scroll-margin-top: calc(
+		var(--layout-header-height) + var(--spacing-24)
+	); /* 링크로 이동했을 때 고정 헤더에 가리지 않도록 */
 }
 
 .list-score {

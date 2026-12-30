@@ -374,7 +374,9 @@
 .slide-card .square-thumb::after {
 	position: absolute;
 	inset: 0;
-	background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), transparent 35%), linear-gradient(to top, var(--color-bg), transparent 50%);
+	background-image:
+		linear-gradient(to bottom, rgba(0, 0, 0, 0.6), transparent 35%),
+		linear-gradient(to top, var(--color-bg), transparent 50%);
 	content: "";
 }
 
@@ -514,7 +516,9 @@
 	border-radius: 50%;
 	color: #ffffff;
 	transform: translateY(-50%);
-	transition: background-color var(--transition-fast), opacity var(--transition-fast);
+	transition:
+		background-color var(--transition-fast),
+		opacity var(--transition-fast);
 }
 
 /* 랭킹: 카드 아래 버튼(40px + 간격 12px)을 뺀 이미지 가운데 */
@@ -590,7 +594,7 @@
 	display: block;
 	width: 100%;
 	height: 100%;
-	object-fit: cover; /* 비율 유지, 넘치는 좌우 빈 배경만 잘림 */
+	object-fit: cover;
 }
 
 /* ==========================================================================

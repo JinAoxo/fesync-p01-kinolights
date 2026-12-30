@@ -1,125 +1,122 @@
 <!doctype html>
 
 <html lang="ko">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>콘텐츠 등록 및 수정 | 키노라이츠</title>
-		<link rel="stylesheet" href="../../assets/css/admin/style.css" />
-		<link rel="stylesheet" href="../css/contents-form.css" />
-	</head>
 
-	<body>
-		<!-- Header -->
-		<div data-include="../_include/header.html"></div>
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>콘텐츠 등록 및 수정 | 키노라이츠</title>
+	<link rel="stylesheet" href="../../assets/css/admin/style.css" />
+	<link rel="stylesheet" href="../css/contents-form.css" />
+</head>
 
-		<!-- Sidebar -->
-		<div data-include="../_include/sidebar.html"></div>
+<body>
+	<!-- Header -->
+	<div data-include="../_include/header.html"></div>
 
-		<!-- Main -->
-		<main id="main">
-			<nav aria-label="현재 위치">
-				<ol class="list-breadcrumb">
-					<li>
-						<a href="../index.html">
-							<span class="icon-home"></span>
-							<span class="sr-only">대시보드</span>
-						</a>
-					</li>
-					<li><a href="./contents.html">콘텐츠 관리</a></li>
-					<li aria-current="page">콘텐츠 등록 및 수정</li>
-				</ol>
-			</nav>
+	<!-- Sidebar -->
+	<div data-include="../_include/sidebar.html"></div>
 
-			<div class="section title-page">
-				<span class="icon-title"></span>
-				<div>
-					<h2>콘텐츠 등록 및 수정</h2>
-					<p>영화 및 OTT 콘텐츠 정보를 등록하거나 수정할 수 있습니다.</p>
+	<!-- Main -->
+	<main id="main">
+		<nav aria-label="현재 위치">
+			<ol class="list-breadcrumb">
+				<li>
+					<a href="../index.html">
+						<span class="icon-home"></span>
+						<span class="sr-only">대시보드</span>
+					</a>
+				</li>
+				<li><a href="./contents.html">콘텐츠 관리</a></li>
+				<li aria-current="page">콘텐츠 등록 및 수정</li>
+			</ol>
+		</nav>
+
+		<div class="section title-page">
+			<span class="icon-title"></span>
+			<div>
+				<h2>콘텐츠 등록 및 수정</h2>
+				<p>영화 및 OTT 콘텐츠 정보를 등록하거나 수정할 수 있습니다.</p>
+			</div>
+		</div>
+
+		<form class="section box-form">
+			<div class="group-form">
+				<div class="box-upload">
+					<span class="icon-photo"></span>
+					<p class="text-upload">포스터 이미지 업로드</p>
+					<p class="text-guide">JPG, PNG (최대 10MB)</p>
+					<input type="file" id="poster" class="sr-only" accept=".jpg, .png" />
+					<label for="poster" class="btn-upload"> <span class="icon-upload"></span> 파일 선택</label>
+				</div>
+
+				<div class="group-input">
+					<div class="box-input">
+						<label for="title">제목 <span class="text-required">*</span></label>
+						<input type="text" id="title" placeholder="콘텐츠 제목을 입력하세요." required="required" />
+					</div>
+
+					<div class="group-row">
+						<div class="box-input">
+							<label class="genre">장르 <span class="text-required">*</span></label>
+							<select id="genre" required>
+								<option value="">장르를 선택하세요.</option>
+								<option>액션</option>
+								<option>드라마</option>
+								<option>로맨스</option>
+								<option>애니메이션</option>
+							</select>
+						</div>
+
+						<div class="box-input">
+							<label for="date">개봉일 <span class="text-required">*</span></label>
+							<div class="group-icon">
+								<span class="icon-calendar"></span>
+								<input type="text" id="date" placeholder="YYYY-MM-DD" required="required" />
+							</div>
+						</div>
+						<div class="box-input">
+							<label for="runtime">상영시간 <span class="text-required">*</span></label>
+							<div class="group-icon">
+								<span class="icon-clock"></span>
+								<input type="text" id="runtime" placeholder="예 ) 120분" required="required" />
+							</div>
+						</div>
+					</div>
+
+					<div class="box-input">
+						<label for="story">줄거리 <span class="text-required">*</span></label>
+						<textarea id="story" maxlenght="500" placeholder="콘텐츠의 줄거리를 입력하세요. (최대 500자)" required></textarea>
+						<p class="text-count">0 / 500</p>
+					</div>
 				</div>
 			</div>
 
-			<form class="section box-form">
-				<div class="group-form">
-					<div class="box-upload">
-						<span class="icon-photo"></span>
-						<p class="text-upload">포스터 이미지 업로드</p>
-						<p class="text-guide">JPG, PNG (최대 10MB)</p>
-						<input type="file" id="poster" class="sr-only" accept=".jpg, .png" />
-						<label for="poster" class="btn-upload"> <span class="icon-upload"></span> 파일 선택</label>
-					</div>
+			<div class="group-status" role="radiogroup" aria-labelledby="status">
+				<p id="status">공개 상태 <span class="text-required">*</span></p>
+				<label class="input-radio">
+					<input type="radio" name="status" value="public" checked="checked" />
+					공개
+				</label>
+				<label class="input-radio">
+					<input type="radio" name="status" value="private" />
+					비공개
+				</label>
+			</div>
 
-					<div class="group-input">
-						<div class="box-input">
-							<label for="title">제목 <span class="text-required">*</span></label>
-							<input type="text" id="title" placeholder="콘텐츠 제목을 입력하세요." required="required" />
-						</div>
-
-						<div class="group-row">
-							<div class="box-input">
-								<label class="genre">장르 <span class="text-required">*</span></label>
-								<select id="genre" required>
-									<option value="">장르를 선택하세요.</option>
-									<option>액션</option>
-									<option>드라마</option>
-									<option>로맨스</option>
-									<option>애니메이션</option>
-								</select>
-							</div>
-
-							<div class="box-input">
-								<label for="date">개봉일 <span class="text-required">*</span></label>
-								<div class="group-icon">
-									<span class="icon-calendar"></span>
-									<input type="text" id="date" placeholder="YYYY-MM-DD" required="required" />
-								</div>
-							</div>
-							<div class="box-input">
-								<label for="runtime">상영시간 <span class="text-required">*</span></label>
-								<div class="group-icon">
-									<span class="icon-clock"></span>
-									<input type="text" id="runtime" placeholder="예 ) 120분" required="required" />
-								</div>
-							</div>
-						</div>
-
-						<div class="box-input">
-							<label for="story">줄거리 <span class="text-required">*</span></label>
-							<textarea
-								id="story"
-								maxlenght="500"
-								placeholder="콘텐츠의 줄거리를 입력하세요. (최대 500자)"
-								required
-							></textarea>
-							<p class="text-count">0 / 500</p>
-						</div>
-					</div>
+			<div class="group-bottom">
+				<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span>삭제</button>
+				<div class="group-action">
+					<button type="button" class="btn-cancel">취소</button>
+					<button type="submit" class="btn-primary" aria-label="저장">
+						<span class="icon-device-floppy"></span>저장
+					</button>
 				</div>
+			</div>
+		</form>
+	</main>
 
-				<div class="group-status" role="radiogroup" aria-labelledby="status">
-					<p id="status">공개 상태 <span class="text-required">*</span></p>
-					<label class="input-radio">
-						<input type="radio" name="status" value="public" checked="checked" />
-						공개
-					</label>
-					<label class="input-radio">
-						<input type="radio" name="status" value="private" />
-						비공개
-					</label>
-				</div>
+	<script src="../../assets/js/include.js"></script>
+</body>
 
-				<div class="group-bottom">
-					<button type="button" class="btn-remove" aria-label="삭제"><span class="icon-trash"></span>삭제</button>
-					<div class="group-action">
-						<button type="button" class="btn-cancel">취소</button>
-						<button type="submit" class="btn-primary" aria-label="저장">
-							<span class="icon-device-floppy"></span>저장
-						</button>
-					</div>
-				</div>
-			</form>
-		</main>
-
-		<script src="../../assets/js/include.js"></script>
-	</body>
 </html>

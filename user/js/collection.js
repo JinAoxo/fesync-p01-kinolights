@@ -28,12 +28,7 @@ document.addEventListener("DOMContentLoaded", function () {
 				buttons.forEach(function (button) {
 					button.addEventListener("click", function () {
 						selectButton(buttons, button);
-						showCollections(
-							list,
-							collectionData.collections,
-							contentData.contents,
-							button.dataset.collection
-						);
+						showCollections(list, collectionData.collections, contentData.contents, button.dataset.collection);
 					});
 				});
 			});
