@@ -6,7 +6,7 @@
 
 .main-search {
 	display: flex;
-	justify-content: center;
+	justify-content: center; /* 검색창 정가운데 정렬 */
 	margin-top: var(--spacing-16);
 	margin-bottom: var(--spacing-40);
 }
@@ -82,7 +82,7 @@
 }
 
 /* ==========================================================================
-   [1. 각 구역 공통 제목 줄 + '더보기' 화살표 아이콘] (.main-section)
+   [1. 각 구역 공통 제목 줄 + '더보기' 화살표] (.main-section / .section-header)
    ========================================================================== */
 
 .main-section {
@@ -103,7 +103,6 @@
 	color: var(--color-text);
 }
 
-/* '더보기' 텍스트 + 오른쪽 화살표 아이콘 가로 정렬 */
 .btn-text {
 	display: inline-flex;
 	align-items: center;
@@ -151,7 +150,7 @@
 	color: var(--color-text);
 	background-color: var(--color-surface);
 	border: 1px solid var(--color-border);
-	border-radius: 999px;
+	border-radius: var(--radius-card);
 	cursor: pointer;
 	transition:
 		background-color var(--transition-fast),
@@ -159,7 +158,6 @@
 		border-color var(--transition-fast);
 }
 
-/* 버튼 안쪽 OTT 원형 아이콘 틀 (16px) */
 .tab-icon {
 	flex-shrink: 0;
 	width: var(--icon-size-small);
@@ -191,33 +189,36 @@
 }
 
 /* ==========================================================================
-   [3. 구독 OTT 랭킹 3열 큰 카드 + 바로보기 재생 아이콘] (.card-list-ranking)
+   [3. 위쪽 3열 구역 (구독 OTT 랭킹 / 독점 콘텐츠 / 종료·공개 예정작)]
+   - 가로 3칸 균등 배치 + 1:1 정사각형 비율(--ratio-square)
    ========================================================================== */
 
-.card-list-ranking {
+.card-list-square {
 	display: grid;
-	grid-template-columns: repeat(3, 1fr);
+	grid-template-columns: repeat(3, 1fr); /* 가로 3칸 */
 	gap: var(--spacing-16);
 	list-style: none;
 }
 
-.card-ranking {
+.card-square {
+	min-width: 0;
 	display: flex;
 	flex-direction: column;
 	gap: var(--spacing-12);
 }
 
-.ranking-thumb {
+/* 1:1 정사각형 이미지 상자 */
+.square-thumb {
 	position: relative;
 	width: 100%;
-	aspect-ratio: var(--ratio-square);
+	aspect-ratio: var(--ratio-square); /* 1:1 비율 고정 */
 	background-color: var(--color-surface);
 	border: 1px solid var(--color-border);
 	border-radius: var(--radius-card);
 	overflow: hidden;
 }
 
-.ranking-thumb img {
+.square-thumb img {
 	width: 100%;
 	height: 100%;
 	object-fit: cover;
@@ -225,20 +226,42 @@
 	transition: transform var(--transition-fast);
 }
 
-.card-link:hover .ranking-thumb img {
+.card-link:hover .square-thumb img {
 	transform: scale(1.03);
 }
 
+/* 상단 랭킹 1, 2, 3위 숫자 (선명한 흰색 --color-surface 적용) */
 .ranking-num {
 	position: absolute;
 	top: var(--spacing-12);
 	left: var(--spacing-16);
-	font-size: 48px;
+	font-size: var(--font-size-page-title);
 	font-weight: var(--font-weight-bold);
 	line-height: 1;
-	color: var(--color-surface);
+	color: var(--color-text);
 }
 
+/* 포스터 오른쪽 위 원형 OTT 뱃지 아이콘 (24px) */
+.card-ott-badge {
+	position: absolute;
+	top: var(--spacing-8);
+	right: var(--spacing-8);
+	width: var(--icon-size-base);
+	height: var(--icon-size-base);
+	aspect-ratio: var(--ratio-square);
+	border-radius: 50%;
+	overflow: hidden;
+	background-color: var(--color-surface);
+}
+
+.card-ott-badge img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+/* 랭킹 1, 3위 '바로보기' 버튼 */
 .btn-watch {
 	display: flex;
 	align-items: center;
@@ -259,7 +282,6 @@
 	opacity: 0.9;
 }
 
-/* '바로보기' 왼쪽 재생 아이콘 (16px) */
 .watch-icon {
 	flex-shrink: 0;
 	width: var(--icon-size-small);
@@ -269,13 +291,51 @@
 	justify-content: center;
 }
 
-/* 어두운/컬러 버튼 안에서 검은 SVG 아이콘이 하얗게 보이도록 반전 */
 .watch-icon img {
 	width: 100%;
 	height: 100%;
 	object-fit: contain;
 	display: block;
 	filter: brightness(0) invert(1);
+}
+
+/* 랭킹 2위 '찜하기' 버튼 */
+.btn-wish {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--spacing-8);
+	width: 100%;
+	height: 40px;
+	background-color: var(--color-surface);
+	color: var(--color-text);
+	font-family: var(--font-family-base);
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-semibold);
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-button);
+	cursor: pointer;
+	transition: border-color var(--transition-fast);
+}
+
+.btn-wish:hover {
+	border-color: var(--color-primary);
+}
+
+.wish-icon {
+	flex-shrink: 0;
+	width: var(--icon-size-small);
+	height: var(--icon-size-small);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.wish-icon img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	display: block;
 }
 
 /* ==========================================================================
@@ -307,12 +367,13 @@
 }
 
 /* ==========================================================================
-   [5. 하단 일반 포스터 목록 + 신호등(스마일/새드) 아이콘] (.card-list-poster)
+   [5. 아래쪽 6열 구역 (오늘 이거 볼래요 / 급상승 / 신작 콘텐츠)]
+   - 가로 6칸 균등 배치 + 2:3 세로 포스터 비율(--ratio-poster)
    ========================================================================== */
 
 .card-list-poster {
 	display: grid;
-	grid-template-columns: repeat(6, 1fr);
+	grid-template-columns: repeat(6, 1fr); /* 가로 6칸 */
 	gap: var(--spacing-16);
 	list-style: none;
 }
@@ -327,10 +388,11 @@
 	color: inherit;
 }
 
+/* 2:3 세로 포스터 상자 */
 .card-thumb {
 	position: relative;
 	width: 100%;
-	aspect-ratio: var(--ratio-poster);
+	aspect-ratio: var(--ratio-poster); /* 2:3 비율 고정 */
 	background-color: var(--color-surface);
 	border: 1px solid var(--color-border);
 	border-radius: var(--radius-card);
@@ -350,10 +412,11 @@
 	transform: scale(1.04);
 }
 
+/* 포스터 왼쪽 상단 종료 알림 표식 (오늘 종료, D-2 등) */
 .badge-danger {
 	position: absolute;
 	top: var(--spacing-8);
-	right: var(--spacing-8);
+	left: var(--spacing-8);
 	padding: var(--spacing-4) var(--spacing-8);
 	font-size: var(--font-size-caption);
 	font-weight: var(--font-weight-bold);
@@ -362,10 +425,12 @@
 	border-radius: var(--radius-button);
 }
 
+/* 포스터 아래쪽 텍스트 묶음 */
 .card-info {
 	display: flex;
 	flex-direction: column;
 	gap: var(--spacing-4);
+	margin-top: var(--spacing-8);
 }
 
 .card-title {
@@ -383,7 +448,6 @@
 	gap: var(--spacing-4);
 }
 
-/* 평점 왼쪽 신호등(스마일/새드) 아이콘 (16px) */
 .card-score img {
 	flex-shrink: 0;
 	width: var(--icon-size-small);
@@ -398,7 +462,6 @@
 	color: var(--color-primary);
 }
 
-/* 60% 미만 빨간불(새드)일 때 글자색 경고색으로 표시 */
 .badge-score.is-bad {
 	color: var(--color-danger);
 }

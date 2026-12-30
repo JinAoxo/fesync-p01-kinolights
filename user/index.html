@@ -14,7 +14,7 @@
 
 		<!-- Main -->
 		<main id="main">
-			<!-- 0. 최상단 검색창 (돋보기 아이콘 연결 완료) -->
+			<!-- 0. 최상단 검색창 -->
 			<section class="main-search" aria-label="통합 검색">
 				<form class="search-form" action="#" method="get">
 					<div class="search-input-box">
@@ -27,7 +27,9 @@
 				</form>
 			</section>
 
-			<!-- 1. 구독 OTT 랭킹 -->
+			<!-- =========================================================
+			     [위쪽 3열 구역 1] 구독 OTT 랭킹 (3개, 1:1 정사각형 + 버튼)
+			     ========================================================= -->
 			<section class="main-section">
 				<div class="section-header">
 					<h2 class="section-title">구독 OTT 랭킹</h2>
@@ -38,11 +40,7 @@
 				</div>
 
 				<div class="tab-list" role="tablist">
-					<button type="button" class="tab-btn" role="tab" aria-selected="false">전체</button>
-					<button type="button" class="tab-btn is-active" role="tab" aria-selected="true">
-						<!-- 이미지 추가 예정 -->
-						<span>구독 OTT</span>
-					</button>
+					<button type="button" class="tab-btn is-active" role="tab" aria-selected="true">전체</button>
 					<button type="button" class="tab-btn" role="tab" aria-selected="false">
 						<span class="tab-icon"><img src="../assets/images/user/icons/icon-box-office.svg" alt="" /></span>
 						<span>박스오피스</span>
@@ -73,12 +71,13 @@
 					</button>
 				</div>
 
-				<ul class="card-list-ranking">
-					<li class="card-ranking">
+				<ul class="card-list-square">
+					<li class="card-square">
 						<a href="detail.html" class="card-link">
-							<div class="ranking-thumb">
+							<div class="square-thumb">
 								<img src="../assets/images/main/d.png" alt="천천히 강렬하게" />
 								<span class="ranking-num">1</span>
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
 							</div>
 						</a>
 						<a href="detail.html" class="btn-watch">
@@ -87,24 +86,26 @@
 						</a>
 					</li>
 
-					<li class="card-ranking">
+					<li class="card-square">
 						<a href="detail.html" class="card-link">
-							<div class="ranking-thumb">
-								<img src="../assets/images/main/d.png" alt="기프트" />
+							<div class="square-thumb">
+								<img src="../assets/images/main/d.png" alt="어벤져스: 둠스데이" />
 								<span class="ranking-num">2</span>
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-disney-plus.svg" alt="디즈니+" /></span>
 							</div>
 						</a>
-						<a href="detail.html" class="btn-watch">
-							<span class="watch-icon"><img src="../assets/images/user/icons/icon-play.svg" alt="" /></span>
-							<span>바로보기</span>
-						</a>
+						<button type="button" class="btn-wish">
+							<span class="wish-icon"><img src="../assets/images/user/icons/icon-bookmark.svg" alt="" /></span>
+							<span>찜하기</span>
+						</button>
 					</li>
 
-					<li class="card-ranking">
+					<li class="card-square">
 						<a href="detail.html" class="card-link">
-							<div class="ranking-thumb">
-								<img src="../assets/images/main/d.png" alt="굿파트너 2" />
+							<div class="square-thumb">
+								<img src="../assets/images/main/d.png" alt="두번째 시그널" />
 								<span class="ranking-num">3</span>
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-tving.svg" alt="티빙" /></span>
 							</div>
 						</a>
 						<a href="detail.html" class="btn-watch">
@@ -115,7 +116,7 @@
 				</ul>
 			</section>
 
-			<!-- 2. 중간 프로모션 배너 -->
+			<!-- 중간 프로모션 배너 -->
 			<section class="main-banner" aria-label="프로모션 배너">
 				<a href="#" class="banner-link">
 					<div class="banner-thumb">
@@ -124,7 +125,9 @@
 				</a>
 			</section>
 
-		<!-- 3. 구독 OTT 독점 콘텐츠 -->
+			<!-- =========================================================
+			     [위쪽 3열 구역 2] 구독 OTT 독점 콘텐츠 (3개, 1:1 정사각형)
+			     ========================================================= -->
 			<section class="main-section">
 				<div class="section-header">
 					<h2 class="section-title">구독 OTT 독점 콘텐츠</h2>
@@ -169,11 +172,12 @@
 					</button>
 				</div>
 
-				<ul class="card-list-poster">
-					<li class="card-poster">
+				<ul class="card-list-square">
+					<li class="card-square">
 						<a href="detail.html" class="card-link">
-							<div class="card-thumb">
+							<div class="square-thumb">
 								<img src="../assets/images/main/d.png" alt="천천히 강렬하게" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
 							</div>
 							<div class="card-info">
 								<h3 class="card-title">천천히 강렬하게</h3>
@@ -186,42 +190,28 @@
 						</a>
 					</li>
 
-					<li class="card-poster">
+					<li class="card-square">
 						<a href="detail.html" class="card-link">
-							<div class="card-thumb">
-								<img src="../assets/images/main/d.png" alt="타인의 이름으로" />
+							<div class="square-thumb">
+								<img src="../assets/images/main/d.png" alt="핫 퍼슈트" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
 							</div>
 							<div class="card-info">
-								<h3 class="card-title">타인의 이름으로</h3>
+								<h3 class="card-title">핫 퍼슈트</h3>
 								<div class="card-score">
-									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
-									<span class="badge-score">83.3%</span>
+									<img src="../assets/images/user/icons/icon-sad.svg" alt="신호등" />
+									<span class="badge-score is-bad">38.2%</span>
 								</div>
-								<p class="card-meta">2026 · 영화 · 스릴러</p>
+								<p class="card-meta">2015 · 영화 · 액션, 코미디</p>
 							</div>
 						</a>
 					</li>
 
-					<li class="card-poster">
+					<li class="card-square">
 						<a href="detail.html" class="card-link">
-							<div class="card-thumb">
-								<img src="../assets/images/main/d.png" alt="레이 건" />
-							</div>
-							<div class="card-info">
-								<h3 class="card-title">레이 건</h3>
-								<div class="card-score">
-									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
-									<span class="badge-score">97.7%</span>
-								</div>
-								<p class="card-meta">2026 · 영화 · SF, 애니메이션</p>
-							</div>
-						</a>
-					</li>
-
-					<li class="card-poster">
-						<a href="detail.html" class="card-link">
-							<div class="card-thumb">
+							<div class="square-thumb">
 								<img src="../assets/images/main/d.png" alt="굿파트너 2" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
 							</div>
 							<div class="card-info">
 								<h3 class="card-title">굿파트너 2</h3>
@@ -233,48 +223,18 @@
 							</div>
 						</a>
 					</li>
-
-					<li class="card-poster">
-						<a href="detail.html" class="card-link">
-							<div class="card-thumb">
-								<img src="../assets/images/main/d.png" alt="푸른길" />
-							</div>
-							<div class="card-info">
-								<h3 class="card-title">푸른길</h3>
-								<div class="card-score">
-									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
-									<span class="badge-score">82.8%</span>
-								</div>
-								<p class="card-meta">2026 · 드라마 · 8부작 · 미스터리, 범죄</p>
-							</div>
-						</a>
-					</li>
-
-					<li class="card-poster">
-						<a href="detail.html" class="card-link">
-							<div class="card-thumb">
-								<img src="../assets/images/main/d.png" alt="쿵푸" />
-							</div>
-							<div class="card-info">
-								<h3 class="card-title">쿵푸</h3>
-								<div class="card-score">
-									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
-									<span class="badge-score">78.6%</span>
-								</div>
-								<p class="card-meta">2026 · 영화 · 서사/드라마, 액션</p>
-							</div>
-						</a>
-					</li>
 				</ul>
 			</section>
 
-			<!-- 4. 종료 & 공개 예정작 -->
+			<!-- =========================================================
+			     [위쪽 3열 구역 3] 종료 & 공개 예정작 (3개, 1:1 정사각형)
+			     ========================================================= -->
 			<section class="main-section">
 				<div class="section-header">
 					<h2 class="section-title">종료 &amp; 공개 예정작</h2>
 					<a href="#" class="btn-text">
 						<span>더보기</span>
-						<img src="../assets/images/user/icons/icon-chevron-right.svg" alt="" />
+							<img src="../assets/images/user/icons/icon-chevron-right.svg" alt="" />
 					</a>
 				</div>
 
@@ -283,20 +243,88 @@
 					<button type="button" class="tab-btn" role="tab" aria-selected="false">공개 예정</button>
 				</div>
 
+				<ul class="card-list-square">
+					<li class="card-square">
+						<a href="detail.html" class="card-link">
+							<div class="square-thumb">
+								<img src="../assets/images/main/d.png" alt="핫 퍼슈트" />
+								<span class="badge-danger">오늘 종료</span>
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">핫 퍼슈트</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-sad.svg" alt="신호등" />
+									<span class="badge-score is-bad">38.2%</span>
+								</div>
+								<p class="card-meta">2015 · 영화 · 액션, 코미디</p>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-square">
+						<a href="detail.html" class="card-link">
+							<div class="square-thumb">
+								<img src="../assets/images/main/d.png" alt="터보" />
+								<span class="badge-danger">내일 종료</span>
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">터보</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">76.5%</span>
+								</div>
+								<p class="card-meta">2013 · 영화 · 애니메이션, 가족</p>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-square">
+						<a href="detail.html" class="card-link">
+							<div class="square-thumb">
+								<img src="../assets/images/main/d.png" alt="사랑은 너무 복잡해" />
+								<span class="badge-danger">D-2</span>
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">사랑은 너무 복잡해</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">81.0%</span>
+								</div>
+								<p class="card-meta">2009 · 영화 · 멜로/로맨스, 코미디</p>
+							</div>
+						</a>
+					</li>
+				</ul>
+			</section>
+
+			<!-- =========================================================
+			     [아래쪽 6열 구역 1] 오늘 이거 볼래요 (6개, 2:3 세로 포스터)
+			     ========================================================= -->
+			<section class="main-section">
+				<div class="section-header">
+					<h2 class="section-title">오늘 이거 볼래요</h2>
+					<a href="#" class="btn-text">
+						<span>더보기</span>
+						<img src="../assets/images/user/icons/icon-chevron-right.svg" alt="" />
+					</a>
+				</div>
+
 				<ul class="card-list-poster">
 					<li class="card-poster">
 						<a href="detail.html" class="card-link">
 							<div class="card-thumb">
-								<img src="../assets/images/main/d.png" alt="더 퍼스트 슬램덩크" />
-								<span class="badge-danger">오늘 종료</span>
+								<img src="../assets/images/main/d.png" alt="노트북" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
 							</div>
 							<div class="card-info">
-								<h3 class="card-title">더 퍼스트 슬램덩크</h3>
+								<h3 class="card-title">노트북</h3>
 								<div class="card-score">
 									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
-									<span class="badge-score">96.6%</span>
+									<span class="badge-score">94.8%</span>
 								</div>
-								<p class="card-meta">2022 · 애니메이션 · 서사/드라마</p>
 							</div>
 						</a>
 					</li>
@@ -304,16 +332,15 @@
 					<li class="card-poster">
 						<a href="detail.html" class="card-link">
 							<div class="card-thumb">
-								<img src="../assets/images/main/d.png" alt="기생충" />
-								<span class="badge-danger">D-2</span>
+								<img src="../assets/images/main/d.png" alt="굿파트너 2" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-wavve.svg" alt="웨이브" /></span>
 							</div>
 							<div class="card-info">
-								<h3 class="card-title">기생충</h3>
+								<h3 class="card-title">굿파트너 2</h3>
 								<div class="card-score">
 									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
-									<span class="badge-score">95.2%</span>
+									<span class="badge-score">79.3%</span>
 								</div>
-								<p class="card-meta">2019 · 영화 · 드라마, 스릴러</p>
 							</div>
 						</a>
 					</li>
@@ -321,16 +348,15 @@
 					<li class="card-poster">
 						<a href="detail.html" class="card-link">
 							<div class="card-thumb">
-								<img src="../assets/images/main/d.png" alt="헤어질 결심" />
-								<span class="badge-danger">D-3</span>
+								<img src="../assets/images/main/d.png" alt="아이언맨 3" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-disney-plus.svg" alt="디즈니+" /></span>
 							</div>
 							<div class="card-info">
-								<h3 class="card-title">헤어질 결심</h3>
+								<h3 class="card-title">아이언맨 3</h3>
 								<div class="card-score">
 									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
-									<span class="badge-score">92.4%</span>
+									<span class="badge-score">91.2%</span>
 								</div>
-								<p class="card-meta">2022 · 영화 · 멜로/로맨스, 미스터리</p>
 							</div>
 						</a>
 					</li>
@@ -338,16 +364,78 @@
 					<li class="card-poster">
 						<a href="detail.html" class="card-link">
 							<div class="card-thumb">
-								<img src="../assets/images/main/d.png" alt="나의 붉은 고래" />
-								<span class="badge-danger">오늘 종료</span>
+								<img src="../assets/images/main/d.png" alt="글래디에이터 2" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-tving.svg" alt="티빙" /></span>
 							</div>
 							<div class="card-info">
-								<h3 class="card-title">나의 붉은 고래</h3>
+								<h3 class="card-title">글래디에이터 2</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">82.1%</span>
+								</div>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="사랑은 너무 복잡해" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">사랑은 너무 복잡해</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">81.0%</span>
+								</div>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="타인의 이름으로" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-watcha.svg" alt="왓챠" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">타인의 이름으로</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">83.3%</span>
+								</div>
+							</div>
+						</a>
+					</li>
+				</ul>
+			</section>
+
+			<!-- =========================================================
+			     [아래쪽 6열 구역 2] 화제가 급상승한 콘텐츠 (6개, 2:3 세로 포스터)
+			     ========================================================= -->
+			<section class="main-section">
+				<div class="section-header">
+					<h2 class="section-title">화제가 급상승한 콘텐츠</h2>
+					<a href="#" class="btn-text">
+						<span>더보기</span>
+						<img src="../assets/images/user/icons/icon-chevron-right.svg" alt="" />
+					</a>
+				</div>
+
+				<ul class="card-list-poster">
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="케이스 39" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">케이스 39</h3>
 								<div class="card-score">
 									<img src="../assets/images/user/icons/icon-sad.svg" alt="신호등" />
-									<span class="badge-score is-bad">43.2%</span>
+									<span class="badge-score is-bad">54.2%</span>
 								</div>
-								<p class="card-meta">2016 · 애니메이션 · 멜로/로맨스</p>
 							</div>
 						</a>
 					</li>
@@ -355,16 +443,190 @@
 					<li class="card-poster">
 						<a href="detail.html" class="card-link">
 							<div class="card-thumb">
-								<img src="../assets/images/main/d.png" alt="극적인 하룻밤" />
-								<span class="badge-danger">내일 종료</span>
+								<img src="../assets/images/main/d.png" alt="가석방" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-tving.svg" alt="티빙" /></span>
 							</div>
 							<div class="card-info">
-								<h3 class="card-title">극적인 하룻밤</h3>
+								<h3 class="card-title">가석방</h3>
 								<div class="card-score">
-									<img src="../assets/images/user/icons/icon-sad.svg" alt="신호등" />
-									<span class="badge-score is-bad">48.2%</span>
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">88.5%</span>
 								</div>
-								<p class="card-meta">2015 · 영화 · 멜로/로맨스, 코미디</p>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="살인청부업자" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-coupang-play.svg" alt="쿠팡플레이" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">살인청부업자</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">76.0%</span>
+								</div>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="쿵푸" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-disney-plus.svg" alt="디즈니+" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">쿵푸</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">78.6%</span>
+								</div>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="주먹왕 랄프 2" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-disney-plus.svg" alt="디즈니+" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">주먹왕 랄프 2</h3>
+								<div class="card-score">
+										<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">85.4%</span>
+								</div>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="킬러들의 시티" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">킬러들의 시티</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">81.9%</span>
+								</div>
+							</div>
+						</a>
+					</li>
+				</ul>
+			</section>
+
+			<!-- =========================================================
+			     [아래쪽 6열 구역 3] 신작 콘텐츠 (6개, 2:3 세로 포스터)
+			     ========================================================= -->
+			<section class="main-section">
+				<div class="section-header">
+					<h2 class="section-title">신작 콘텐츠</h2>
+					<a href="#" class="btn-text">
+						<span>더보기</span>
+						<img src="../assets/images/user/icons/icon-chevron-right.svg" alt="" />
+					</a>
+				</div>
+
+				<ul class="card-list-poster">
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="레이디 스코틀" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-netflix.svg" alt="넷플릭스" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">레이디 스코틀</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">89.1%</span>
+								</div>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="더 드라마" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-tving.svg" alt="티빙" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">더 드라마</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">90.4%</span>
+								</div>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="기프트" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-coupang-play.svg" alt="쿠팡플레이" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">기프트</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">81.5%</span>
+								</div>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="복수의 여신" />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-wavve.svg" alt="웨이브" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">복수의 여신</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">77.8%</span>
+								</div>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="아들이 죽고..." />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-disney-plus.svg" alt="디즈니+" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">아들이 죽고...</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">84.0%</span>
+								</div>
+							</div>
+						</a>
+					</li>
+
+					<li class="card-poster">
+						<a href="detail.html" class="card-link">
+							<div class="card-thumb">
+								<img src="../assets/images/main/d.png" alt="럭키 님이..." />
+								<span class="card-ott-badge"><img src="../assets/images/common/platform/icon-platform-watcha.svg" alt="왓챠" /></span>
+							</div>
+							<div class="card-info">
+								<h3 class="card-title">럭키 님이...</h3>
+								<div class="card-score">
+									<img src="../assets/images/user/icons/icon-smile.svg" alt="신호등" />
+									<span class="badge-score">86.2%</span>
+								</div>
 							</div>
 						</a>
 					</li>
@@ -372,6 +634,7 @@
 			</section>
 		</main>
 
+		<!-- Footer -->
 		<div data-include="_include/footer.html"></div>
 		<script src="../assets/js/include.js"></script>
 	</body>
