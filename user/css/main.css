@@ -7,7 +7,6 @@
 .main-search {
 	display: flex;
 	justify-content: center; /* 검색창 정가운데 정렬 */
-	margin-top: var(--spacing-16);
 	margin-bottom: var(--spacing-40);
 }
 
@@ -63,13 +62,17 @@
 	outline: none;
 }
 
+.input-search::placeholder {
+	color: var(--color-text-sub);
+}
+
 .btn-search {
 	height: 44px;
 	padding: 0 var(--spacing-24);
 	font-family: var(--font-family-base);
 	font-size: var(--font-size-small);
 	font-weight: var(--font-weight-semibold);
-	color: var(--color-surface);
+	color: #ffffff;
 	background-color: var(--color-primary);
 	border: 1px solid var(--color-primary);
 	border-radius: var(--radius-button);
@@ -87,6 +90,11 @@
 
 .main-section {
 	margin-bottom: var(--spacing-48);
+}
+
+/* 마지막 섹션(키노라이츠 컬렉션): 아래 여백 없음 */
+.main-section:last-of-type {
+	margin-bottom: 0;
 }
 
 .section-header {
@@ -114,19 +122,23 @@
 	transition: color var(--transition-fast);
 }
 
-.btn-text img {
+/* 화살표: SVG를 mask로 사용하고 글자색(currentColor)으로 채움 (hover 시 글자와 함께 색 변경) */
+.btn-text .icon-more {
+	flex-shrink: 0;
 	width: var(--icon-size-small);
 	height: var(--icon-size-small);
-	object-fit: contain;
-	display: block;
+	background-color: currentColor;
+	mask: url("../../assets/images/user/icons/icon-chevron-right.svg") no-repeat center / contain;
 }
 
-.btn-text:hover {
+.btn-text:hover,
+.btn-text:focus-visible {
 	color: var(--color-primary);
 }
 
 /* ==========================================================================
    [2. OTT 선택 버튼 줄 + 원형 아이콘] (.tab-list / .tab-btn / .tab-icon)
+   - 예정작 & 신작 페이지의 OTT 필터(.group-filter .btn-filter)와 같은 모양
    ========================================================================== */
 
 .tab-list {
@@ -139,29 +151,27 @@
 
 .tab-btn {
 	display: inline-flex;
+	flex-shrink: 0; /* 한 줄 배치에서 버튼이 줄어들지 않도록 */
 	align-items: center;
 	justify-content: center;
-	gap: var(--spacing-8);
-	padding: var(--spacing-8) var(--spacing-16);
+	gap: 6px;
+	padding: var(--spacing-4) var(--spacing-12);
 	font-family: var(--font-family-base);
 	font-size: var(--font-size-small);
 	font-weight: var(--font-weight-semibold);
-	line-height: 1;
+	white-space: nowrap;
 	color: var(--color-text);
 	background-color: var(--color-surface);
 	border: 1px solid var(--color-border);
-	border-radius: var(--radius-card);
+	border-radius: 999px;
 	cursor: pointer;
-	transition:
-		background-color var(--transition-fast),
-		color var(--transition-fast),
-		border-color var(--transition-fast);
+	transition: border-color var(--transition-fast);
 }
 
 .tab-icon {
 	flex-shrink: 0;
-	width: var(--icon-size-small);
-	height: var(--icon-size-small);
+	width: 20px;
+	height: 20px;
 	aspect-ratio: var(--ratio-square);
 	border-radius: 50%;
 	overflow: hidden;
@@ -177,15 +187,14 @@
 	display: block;
 }
 
-.tab-btn:hover {
-	border-color: var(--color-primary);
-	color: var(--color-primary);
+.tab-btn:hover,
+.tab-btn:focus-visible {
+	border-color: var(--color-text-sub);
 }
 
 .tab-btn.is-active {
 	background-color: var(--color-primary);
 	border-color: var(--color-primary);
-	color: var(--color-surface);
 }
 
 /* ==========================================================================
@@ -213,7 +222,6 @@
 	width: 100%;
 	aspect-ratio: var(--ratio-square); /* 1:1 비율 고정 */
 	background-color: var(--color-surface);
-	border: 1px solid var(--color-border);
 	border-radius: var(--radius-card);
 	overflow: hidden;
 }
@@ -226,19 +234,20 @@
 	transition: transform var(--transition-fast);
 }
 
-.card-link:hover .square-thumb img {
+.card-link:hover .square-thumb > img:first-child {
 	transform: scale(1.03);
 }
 
-/* 상단 랭킹 1, 2, 3위 숫자 (선명한 흰색 --color-surface 적용) */
+/* 순위 숫자 이미지 (높이 50px) */
 .ranking-num {
 	position: absolute;
 	top: var(--spacing-12);
-	left: var(--spacing-16);
-	font-size: var(--font-size-page-title);
-	font-weight: var(--font-weight-bold);
-	line-height: 1;
-	color: var(--color-text);
+	left: var(--spacing-12);
+}
+
+.ranking-num img {
+	width: auto;
+	height: 50px;
 }
 
 /* 포스터 오른쪽 위 원형 OTT 뱃지 아이콘 (24px) */
@@ -267,10 +276,11 @@
 	align-items: center;
 	justify-content: center;
 	gap: var(--spacing-8);
-	width: 100%;
+	align-self: center; /* 카드 가운데에 짧게 배치 */
+	width: 120px;
 	height: 40px;
 	background-color: var(--color-primary);
-	color: var(--color-surface);
+	color: #ffffff;
 	font-size: var(--font-size-small);
 	font-weight: var(--font-weight-semibold);
 	text-decoration: none;
@@ -305,7 +315,8 @@
 	align-items: center;
 	justify-content: center;
 	gap: var(--spacing-8);
-	width: 100%;
+	align-self: center; /* 카드 가운데에 짧게 배치 */
+	width: 120px;
 	height: 40px;
 	background-color: var(--color-surface);
 	color: var(--color-text);
@@ -336,6 +347,221 @@
 	height: 100%;
 	object-fit: contain;
 	display: block;
+	filter: brightness(0) invert(1); /* 검정 아이콘을 화이트로 표시 (.watch-icon과 같은 방식) */
+}
+
+/* 카드 슬라이드 공통: 구독 OTT 랭킹, 독점 콘텐츠, 종료 & 공개 예정작, 키노라이츠 컬렉션 (slick, user/js/main.js) */
+.slide-card.slick-slider {
+	display: block;
+}
+
+/* 카드 사이 간격 16px */
+.slide-card .slick-list {
+	margin: 0 -8px;
+}
+
+.slide-card .slick-slide {
+	display: flex;
+	margin: 0 8px;
+}
+
+/* 카드 모서리에 밝은 선이 비치지 않도록 페이지 배경색 사용 */
+.slide-card .square-thumb {
+	background-color: var(--color-bg);
+}
+
+/* 순위 숫자와 제목 로고가 잘 보이도록 위쪽과 아래쪽을 어둡게 */
+.slide-card .square-thumb::after {
+	position: absolute;
+	inset: 0;
+	background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), transparent 35%), linear-gradient(to top, var(--color-bg), transparent 50%);
+	content: "";
+}
+
+.slide-card .ranking-num,
+.slide-card .card-ott-badge {
+	z-index: 1;
+}
+
+/* 작품 제목 로고: 카드 아래쪽 가운데 (비율이 달라도 같은 영역 안에 맞춤) */
+.card-ranking .img-title {
+	position: absolute;
+	right: 0;
+	bottom: 8%;
+	left: 0;
+	z-index: 1;
+	width: 76%;
+	height: 24%;
+	margin: 0 auto;
+	object-fit: contain;
+	object-position: bottom;
+}
+
+/* 안내 문구 (불러오기 실패) */
+.main-section .text-empty {
+	text-align: center;
+	color: var(--color-text-sub);
+}
+
+.main-section .text-empty:not(:empty) {
+	padding: 80px 0;
+}
+
+/* 랭킹 카드의 플랫폼 마크: 32px */
+.card-ranking .card-ott-badge {
+	width: var(--icon-size-large);
+	height: var(--icon-size-large);
+}
+
+/* 제목 로고 + 평점 + 정보: 카드 아래쪽 가운데 */
+.card-content .card-info {
+	position: absolute;
+	right: 0;
+	bottom: var(--spacing-12);
+	left: 0;
+	z-index: 1;
+	align-items: center;
+	margin-top: 0;
+	padding: 0 var(--spacing-16);
+	text-align: center;
+}
+
+.card-content .card-title {
+	width: 100%;
+	margin-bottom: var(--spacing-4);
+	font-size: var(--font-size-section-title);
+}
+
+.card-content .img-title {
+	width: 70%;
+	height: 72px;
+	margin: 0 auto;
+	object-fit: contain;
+	object-position: bottom;
+}
+
+.card-content .card-meta {
+	max-width: 100%;
+	font-size: var(--font-size-small);
+	opacity: 1;
+}
+
+/* 플랫폼 마크: 랭킹 카드와 같은 32px, 오른쪽 위 */
+.card-content .card-badge {
+	position: absolute;
+	top: var(--spacing-8);
+	right: var(--spacing-8);
+	z-index: 1;
+}
+
+.card-content .card-ott-badge {
+	position: static;
+	display: block;
+	flex-shrink: 0;
+	width: var(--icon-size-large);
+	height: var(--icon-size-large);
+}
+
+/* 종료 & 공개 예정작: 왼쪽 위에 플랫폼 마크 + 날짜를 한 덩어리로 연결 (높이 28px) */
+.has-date .card-badge {
+	display: flex;
+	align-items: center;
+	right: auto;
+	left: var(--spacing-8);
+	height: 28px;
+	background-color: var(--color-surface);
+	border-radius: 999px;
+}
+
+.has-date .card-ott-badge {
+	width: 28px;
+	height: 28px;
+}
+
+.badge-date {
+	padding: 0 10px 0 6px;
+	font-size: var(--font-size-caption);
+	font-weight: var(--font-weight-bold);
+	line-height: 1;
+	white-space: nowrap;
+	color: #ffffff;
+}
+
+/* 정보가 겹치는 카드는 아래쪽을 더 어둡게 */
+.slide-card .card-content .square-thumb::after {
+	background-image: linear-gradient(to top, var(--color-bg) 12%, transparent 60%);
+}
+
+/* 작품이 3개보다 적을 때 왼쪽부터 배치 */
+.slide-card .slick-track {
+	margin-left: 0;
+}
+
+/* 컬렉션 대표 이미지: 원본 비율과 상관없이 높이 고정 (세로로 긴 이미지가 카드를 늘리지 않도록) */
+.slide-collection .img-cover {
+	height: 198px;
+	aspect-ratio: auto;
+}
+
+/* 이전·다음 버튼: 이미지 세로 가운데 */
+.slide-card .btn-slide {
+	position: absolute;
+	top: 50%;
+	z-index: 1;
+	width: 40px;
+	height: 40px;
+	background-color: rgba(0, 0, 0, 0.6);
+	border-radius: 50%;
+	color: #ffffff;
+	transform: translateY(-50%);
+	transition: background-color var(--transition-fast), opacity var(--transition-fast);
+}
+
+/* 랭킹: 카드 아래 버튼(40px + 간격 12px)을 뺀 이미지 가운데 */
+.slide-ranking .btn-slide {
+	top: calc((100% - 52px) / 2);
+}
+
+.slide-card .btn-slide:hover,
+.slide-card .btn-slide:focus-visible {
+	background-color: var(--color-primary);
+}
+
+.slide-card .btn-slide::before {
+	display: block;
+	width: var(--icon-size-base);
+	height: var(--icon-size-base);
+	margin: 0 auto;
+	background-color: currentColor;
+	content: "";
+}
+
+.slide-card .btn-prev {
+	left: var(--spacing-8);
+}
+
+.slide-card .btn-prev::before {
+	mask: url("../../assets/images/user/icons/icon-chevron-left.svg") no-repeat center / contain;
+}
+
+.slide-card .btn-next {
+	right: var(--spacing-8);
+}
+
+.slide-card .btn-next::before {
+	mask: url("../../assets/images/user/icons/icon-chevron-right.svg") no-repeat center / contain;
+}
+
+/* 마우스를 쓰는 화면: 슬라이드에 hover하면 양쪽 버튼 표시 (터치 화면은 hover가 없어 항상 표시) */
+@media (hover: hover) {
+	.slide-card .btn-slide {
+		opacity: 0;
+	}
+
+	.slide-card:hover .btn-slide,
+	.slide-card .btn-slide:focus-visible {
+		opacity: 1;
+	}
 }
 
 /* ==========================================================================
@@ -348,26 +574,27 @@
 
 .banner-link {
 	display: block;
+	max-width: 688px;
+	margin: 0 auto;
 }
 
 .banner-thumb {
 	width: 100%;
-	height: 112px;
-	background-color: var(--color-surface);
-	border: 1px solid var(--color-border);
+	height: 80px;
+	background-color: #2a2a2a; /* 배너 이미지 배경색: 이미지를 불러오기 전에도 같은 색으로 보이도록 */
 	border-radius: var(--radius-card);
 	overflow: hidden;
 }
 
 .banner-thumb img {
+	display: block;
 	width: 100%;
 	height: 100%;
-	object-fit: cover;
-	display: block;
+	object-fit: cover; /* 비율 유지, 넘치는 좌우 빈 배경만 잘림 */
 }
 
 /* ==========================================================================
-   [5. 아래쪽 6열 구역 (오늘 이거 볼래요 / 급상승 / 신작 콘텐츠)]
+   [5. 아래쪽 6열 구역 (오늘 이거 볼까요 / 평가가 갈리는 콘텐츠 / 신작 콘텐츠)]
    - 가로 6칸 균등 배치 + 2:3 세로 포스터 비율(--ratio-poster)
    ========================================================================== */
 
@@ -412,17 +639,12 @@
 	transform: scale(1.04);
 }
 
-/* 포스터 왼쪽 상단 종료 알림 표식 (오늘 종료, D-2 등) */
-.badge-danger {
-	position: absolute;
-	top: var(--spacing-8);
+/* 플랫폼 마크: 왼쪽 위 28px */
+.card-poster .card-ott-badge {
+	right: auto;
 	left: var(--spacing-8);
-	padding: var(--spacing-4) var(--spacing-8);
-	font-size: var(--font-size-caption);
-	font-weight: var(--font-weight-bold);
-	color: var(--color-surface);
-	background-color: var(--color-danger);
-	border-radius: var(--radius-button);
+	width: 28px;
+	height: 28px;
 }
 
 /* 포스터 아래쪽 텍스트 묶음 */
@@ -446,24 +668,33 @@
 	display: flex;
 	align-items: center;
 	gap: var(--spacing-4);
-}
-
-.card-score img {
-	flex-shrink: 0;
-	width: var(--icon-size-small);
-	height: var(--icon-size-small);
-	object-fit: contain;
-	display: block;
-}
-
-.badge-score {
 	font-size: var(--font-size-small);
 	font-weight: var(--font-weight-bold);
-	color: var(--color-primary);
 }
 
-.badge-score.is-bad {
+/* 평점 색상 점 (글자색과 같은 색, 다른 페이지 카드와 같은 기준) */
+.card-score::before {
+	width: 12px;
+	height: 12px;
+	background-color: currentColor;
+	border-radius: 50%;
+	content: "";
+}
+
+.rating-none {
+	color: var(--color-text-sub);
+}
+
+.rating-low {
 	color: var(--color-danger);
+}
+
+.rating-mid {
+	color: #fab005; /* 🟡 미확정: variables.css에 노랑 색상 변수 없음 */
+}
+
+.rating-high {
+	color: var(--color-primary);
 }
 
 .card-meta {
@@ -473,4 +704,37 @@
 	white-space: nowrap;
 	overflow: hidden;
 	text-overflow: ellipsis;
+}
+
+/* ==========================================================================
+   [6. 모바일] (768px 미만)
+   ========================================================================== */
+
+@media (width < 768px) {
+	/* OTT 선택 버튼: 한 줄 + 가로 스크롤 (예정작 & 신작 페이지와 같은 방식) */
+	.tab-list {
+		flex-wrap: nowrap;
+		overflow-x: auto;
+		scrollbar-width: none; /* 스크롤바 숨김 (터치로 가로 스크롤) */
+	}
+
+	/* 6개 포스터 목록: 한 줄 + 가로 스크롤 (카드 너비 고정 → 이미지 높이 모두 180px) */
+	.card-list-poster {
+		position: relative; /* 안쪽 .sr-only가 스크롤 영역 밖으로 나가 화면을 넓히지 않도록 */
+		grid-template-columns: repeat(6, 120px);
+		gap: var(--spacing-12);
+		overflow-x: auto;
+		scrollbar-width: none; /* 스크롤바 숨김 (터치로 가로 스크롤) */
+	}
+
+	/* 프로모션 배너 숨김 */
+	.main-banner {
+		display: none;
+	}
+
+	/* 순위 숫자 위치 */
+	.ranking-num {
+		top: var(--spacing-8);
+		left: var(--spacing-8);
+	}
 }
